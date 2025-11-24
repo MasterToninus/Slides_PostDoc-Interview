@@ -29,7 +29,8 @@
 \usepackage{textpos,eso-pic}
 \usepackage{fontawesome}
 \usepackage{stmaryrd}
-
+\usepackage{chronology}
+\usepackage{tabularx}
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
 \usetheme{toninus}
@@ -90,121 +91,149 @@
 \date[mib_25] % (optional, should be abbreviation of conference name)
 {	
 	{\vskip 1ex}
-	UniMib , February 06, 2025
+	UniCatt , November 28, 2025
 }
 
 
-%---------------------------------------------------------------------------------------------------------------------------------------------------
-%- D0cum3nt ----------------------------------------------------------------------------------------------------------------------------------
+%=======================================================================+
+%- D0cum3nt ------------------------------------------------------------%
 \begin{document}
-%------------------------------------------------------------------------------------------------
+%=======================================================================+
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+
+%-----------------------------------------------------------------------+
 \maketitle
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\begin{frame}[fragile]{Project title}
-\tikzstyle{every picture}+=[remember picture]
-	\begin{columns}
-    	\begin{column}{.45\textwidth}
-    		\onslide<2->{
-			\tikz[baseline]{
-		            \node[draw=orange!40,anchor=base,text width=5cm] (s1)
-		            {Generalization of symplectic geometry in which the symplectic form is generalized from a closed $2$-form to a closed $n+1$-form.};
-			}
-		}
-	\end{column}
-    	\begin{column}{.45\textwidth}
-    		\onslide<3->{
-			 \tikz[baseline]{
-		            \node[draw=blue!40,anchor=base, text width=5cm] (s2)
-		            {Higher analogue of moment maps in the context of group actions preserving the multisymplectic form.};
-			}
-		}
-	\end{column}
-	\end{columns}
+%-----------------------------------------------------------------------+
+\section{About me}
+%-----------------------------------------------------------------------+
 
-	\vfill
-
+%-----------------------------------------------------------------------+
+\begin{frame}[t]{Education} %Fragile -->workaround tikzcd
+	
 	\begin{center}
-		\large
-		 \tikz[baseline]{
-		            \node[fill=orange!20,anchor=base] (t1)
-		            {Multisymplectic manifolds};
-			}
-		 , 
-		 \tikz[baseline]{
-		            \node[fill=blue!20,anchor=base] (t2)
-		            {homotopy comomentum maps};
-		        } 
-		, 
-		\\
-		 \tikz[baseline]{
-	            \node[fill=green!20,anchor=base] (t3)
-	            {$L_\infty$-algebras};
-		}
-		, and
-		 \tikz[baseline]{
-	            \node[fill=red!20,anchor=base] (t4)
-	            {applications};
-		}		
+	\sffamily
+	\begin{chronology}[1]{2010}{2021}{4in}[\textwidth]]
+		%\eventspan {2010}{2015}{\textbf{Tenure East Region}}[green][.3][.6][b]
+%		\eventspan {2016}{\decimaldate{01}{4}{2021}}{Preparation}[red][.7][.05]
+%		\eventspan {2012}{\decimaldate{1}{11}{2013}}{Field Work}[brown][.6]
+		\onslide<1->{\eventpoint{\decimaldate{1}{11}{2010}}{\faGraduationCap B.Sc.}[red][1][.3]}
+		\onslide<2->{\eventpoint{\decimaldate{1}{11}{2015}}{\faGraduationCap M.Sc.}[red][1][.3]}
+		\onslide<3->{\eventpoint{\decimaldate{1}{04}{2021}}{\faGraduationCap Ph.D.}[red][1][.3]}
+		\onslide<3->{\eventspan {\decimaldate{1}{11}{2016}}{\decimaldate{30}{9}{2018}}{UCSC}[blue][.6][.05]}
+		\onslide<4->{\eventspan {\decimaldate{1}{10}{2018}}{\decimaldate{1}{4}{2021}}{KU Leuven}[green][.6][.05]}
+	\end{chronology}
+	\normalfont
 	\end{center}
-
+	
 	\vfill
+	\begin{tabularx}{\linewidth}{|c|c|c|X|X|X|}
+      \hline
+      \onslide<1->{ Triennale & Fisica & 2015 & \emph{Università di Milano Bicocca} &Franco Magri & Geometric Mechanics} \\
+      \hline
+	  \onslide<2->{
+	   Magistrale & Fisica & 2015 & \emph{Università di Milano Statale} &Claudio Dappiaggi & Algebraic Quantum Field Theory
+	   } \\
+	   \hline
+	   \onslide<3->{
+		Joint Ph.D. & Matematica & 2021 & \emph{Università Cattolica del Sacro Cuore} &Mauro Spera& Multisymplectic Geometry and Applications 
+	   }\\
+		\hline
+		\onslide<4->{
+		Joint Ph.D. & Matematica & 2021 & \emph{KU Leuven} & Marco Zambon& " 
+		}
+		\\
+		\hline
+	\end{tabularx}
 
-	\begin{columns}
-    	\begin{column}{.45\textwidth}
-    		\onslide<4->{
-	 		 \tikz[baseline]{
-	            \node[draw=green!40,anchor=base,text width=5cm] (s3)
-	            {Higher generalization of Lie algebras where the Jacobi identity is allowed only "up to homotopies".};
-	         }
-		}		   	
-		\end{column}
-    	\begin{column}{.45\textwidth}
-    		\onslide<5->{
-				\tikz[baseline]{
-	            \node[draw=red!40,anchor=base,text width=5cm] (s4)
-	            {Classical field theories, \\prequantization, \\geometric approach to Pdes, \\variational calculus, \\integrators ...};
-	           }	
-			}
-		\end{column}
-	\end{columns}
 
-	\begin{tikzpicture}[overlay]
-        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
-        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
-        \path[->,draw=green!40]<4-> (s3) edge [bend left] (t3);
-        \path[->,draw=red!40]<5-> (s4) edge [bend right] (t4);
-	\end{tikzpicture}
+%	\begin{itemize}
+%		\item Bachelor in Physics, \emph{Università di Milano Bicocca}, 2015, \\
+%		 Franco Magri (supervisor); Geometric Mechanics\\
+%		\item Master in Physics, \emph{Università di Milano Bicocca}, 2015, \\
+%		 Claudio Dappiaggi (supervisor); Algebraic Quantum Field Theory\\
+%		\item Ph.D. in Mathematics, joint \emph{Università Cattolica del Sacro Cuore} \& \emph{KU Leuven}, 2021, \\
+%		 Mauro Spera (supervisor); Marco Zambon (supervisor) Multisymplectic Geometry and Applications\\
+%	\end{itemize}
 
 
 \end{frame}
-\note[itemize]{
-	\item Provide a vague idea of the words that make up the title.
-	\item
-	\item Conventions:
-	\\- $M$ and $G$ are connected,
-	\\- actions $\theta:G \curvearrowright M$ are always smooth
-	\\- $\xi,\eta\in\mathfrak{g}$,
-	\\- for $\mu\in\Omega^*(M,\mathfrak{g}^*)$ and $\xi\in\mathfrak{g}$, write
-			\[
-				\mu_\xi := \langle\mu,\xi\rangle \;{\color{black!50}\in\Omega^*(M)}
-			\]
-			for the ``$\xi$th component'' of $\mu$.
-}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
+
+%-----------------------------------------------------------------------+
+
+\begin{frame}[t]{Research Experience} %Fragile -->workaround tikzcd
+
+	\begin{center}
+	\sffamily
+	\begin{chronology}[1]{2021}{2026}{4in}[\textwidth]]
+		%\eventspan {2010}{2015}{\textbf{Tenure East Region}}[green][.3][.6][b]
+%		\eventspan {2016}{\decimaldate{01}{4}{2021}}{Preparation}[red][.7][.05]
+%		\eventspan {2012}{\decimaldate{1}{11}{2013}}{Field Work}[brown][.6]
+		\onslide<1->{\eventpoint{\decimaldate{1}{04}{2021}}{Ph.D.}[red][1][.1]}
+		\eventspan {\decimaldate{1}{10}{2021}}{\decimaldate{30}{9}{2022}}{MPIM Bonn}[blue][.6][.05]
+		\eventspan {\decimaldate{1}{10}{2022}}{\decimaldate{30}{1}{2024}}{Unicatt Brescia}[green][.6][.05]
+		\eventspan {\decimaldate{1}{2}{2024}}{\decimaldate{31}{3}{2026}}{Sapienza Rome}[red][.6][.05]
+	\end{chronology}
+	\normalfont
+	\end{center}	
+
+	% raccontare dove sono stato, cosa ho fatto, con chi ho collaborato, con quali risultati
+	% Reseach stays 
+	% evidenziare i grant
+	\faMoney
+\faCreditCard
+\faDollar
+
+\end{frame}
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+
+%-----------------------------------------------------------------------+
+\begin{frame}[t]{Teaching Experience} %Fragile -->workaround tikzcd
+
+
+	\faBook
+\end{frame}
+%-----------------------------------------------------------------------+
+
+%-----------------------------------------------------------------------+
+\begin{frame}{Potential Contributions to the Department}
+
+\begin{itemize}
+    \item \textbf{Participation in competitive funding schemes}:
+    ERC (Starting / Consolidator) and national programs such as FIS~3.
+
+    \item \textbf{Support to the international PhD school} through
+    joint training activities and potential collaborations with:
+    \begin{itemize}
+        \item KU Leuven (Marco Zambon, Miquel Cueca Ten)
+        \item University of Notre Dame (Pavel Mnev, Katrina Barron)
+    \end{itemize}
+
+    \item \textbf{Expansion of the department's research network} by 
+    strengthening existing collaborations across Lyon, Rome, Leuven, Bonn, and Salerno.
+
+    \item \textbf{Organization of workshops and doctoral courses}
+    aimed at fostering interaction among early-career researchers and senior faculty.
+
+    \item \textbf{Contribution to teaching activities} within the
+    mathematics curriculum at both undergraduate and graduate level.
+\end{itemize}
+
+\end{frame}
+%-----------------------------------------------------------------------+
+
+%-----------------------------------------------------------------------+
 \section{Research Statement}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
+%-----------------------------------------------------------------------+
 \subsection{Framework}
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 % \checkpoint
 	\setcounter{tocdepth}{2}
 	\addtocounter{framenumber}{-1}
@@ -219,10 +248,10 @@
 		}	
 
 	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
 	\begin{center}
 		$-$ \emph{multisymplectic means \textbf{going higher} in the degree of $\omega$} $-$
@@ -255,10 +284,10 @@
 		\end{itemize}
 	\end{block}
 \end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Observables in \textbf{multisymplectic geometry}}
 	%
 	\begin{defblock}[Hamiltonian $(n-1)$-forms]
@@ -347,11 +376,11 @@
 		\end{column}	
 	\end{columns}
 \end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}[t]{Symmetries in \textbf{multisymplectic geometry}}
 	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  preserving the $n$-plectic form $\omega$,
 	\vfill
@@ -421,12 +450,12 @@
 		\end{column}	
 	\end{columns}		
 \end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsection{Results}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 % \checkpoint
 	\setcounter{tocdepth}{2}
 	\addtocounter{framenumber}{-1}
@@ -441,13 +470,13 @@
 		}	
 
 	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsubsection{JW Mauro}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 	\begin{frame}[t]{Applications to hydrodynamics and knot theory \small(J.w. M.Spera)}
 
 		\begin{columns}
@@ -534,15 +563,15 @@
 		\end{itemize}
 		%	
 	\end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+--
 
 
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsubsection{JW Leonid}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 	\begin{frame}[t]{Compact multisymp. actions on spheres \small (J.w. L.Ryvkin)}
 		%
 		\begin{columns}[T]
@@ -600,14 +629,14 @@
 	\end{itemize}	
 		
 \end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+--
 
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsubsection{JW Marco}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 	\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
 		\begin{columns}[T]
 			\begin{column}{0.2\textwidth}
@@ -665,13 +694,13 @@
 	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
 	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsubsection{JW LeoCas}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 	\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
 	%
 	\tikzstyle{every picture}+=[remember picture]
@@ -756,18 +785,18 @@
 	\end{tikzpicture}
 		
 \end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+--
 
 
 
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \section{Research Proposal}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsection{Ongoing projects}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 % \checkpoint
 	\setcounter{tocdepth}{2}
 	\addtocounter{framenumber}{-1}
@@ -782,11 +811,11 @@
 		}	
 
 	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
-%%-------------------------------------------------------------------------------------------------------------------------------------------------
+%%-----------------------------------------------------------------------+
 %\begin{frame}{Observables quantities in multisymplectic geometry}
 % Menziono i diversi workpackages e la timeline
 %\end{frame}
@@ -794,9 +823,9 @@
 %	\item  Research Line A
 %
 %}
-%%-------------------------------------------------------------------------------------------------------------------------------------------------
+%%-----------------------------------------------------------------------+
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Observables Algebras in $n$-plectic geometry}
 	%
 	\alert{There are at least two competing notions of "observables" in multisym. geo. :}
@@ -900,10 +929,10 @@ Construct a so-called \emph{weak $L_\infty$-algebra} structure encoding both $L_
 Compare the latter construction to other approaches to multisymplectic observables like \cite{Delgado2018b} and \cite{Herman2018a}.
 }
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{$L_\infty$-observables and the Covariant Phase Space}
 	%
 	\begin{columns}
@@ -952,11 +981,11 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
 
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Multicotangent bundle reduction}
 	\textbf{\color{UniGreen}Symplectic reduction:}~~
 	 Procedure associating to any (suitably regular) pair of symplectic manifold and Hamiltonian action another symplectic manifold of smaller dimension.
@@ -1008,7 +1037,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	\item 	\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
 
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
@@ -1022,7 +1051,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 %------------------------------------------------------------------------------------------------
 % Thank you! slide
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 	\begin{frame}{}
 		\vfill
 	  \centering 
@@ -1085,7 +1114,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 			\hfill
 		\end{columns}
 	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 %------------------------------------------------------------------------------------------------
@@ -1104,7 +1133,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}[fragile]{Lie $\infty$-algebra of Observables (higher observables) }
 	Let be $(M,\omega)$ a $n$-plectic manifold.
 	  	\vfill
@@ -1129,10 +1158,10 @@ Compare the latter construction to other approaches to multisymplectic observabl
 		%
 	\end{defblock}
   \end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}[fragile]{Homotopy comomentum maps}
 	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
 	\vfill
@@ -1173,7 +1202,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	}
 	\vfill
 \end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
@@ -1259,10 +1288,10 @@ Compare the latter construction to other approaches to multisymplectic observabl
 %------------------------------------------------------------------------------------------------
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \subsection{Multisymplectic singular reduction}
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Singular Reduction: Roadmap}
 	%
 	\begin{block}{Data:}
@@ -1302,10 +1331,10 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 \end{frame}
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}[shrink]{Smooth objects on a singular set}
 	Consider $N$ closed subset of $M$.
 	\vfill
@@ -1384,11 +1413,11 @@ Compare the latter construction to other approaches to multisymplectic observabl
  \item observe that if $N$ is a smooth embedded submanifold, one has that $\X(N)\cong \frac{X_N(M)}{I_\X}$  
 
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Reducible smooth objects \quad \small (w.r.t. $N$ and $\g\action M$)}
 	Consider $\g \action M$ by vector fields tangent to $N$ % \hfill( fond. distribution $\underline{\g}\subseteq \X_N(M)$)
 	\\
@@ -1460,9 +1489,9 @@ Compare the latter construction to other approaches to multisymplectic observabl
  $(\L_v u) f = \L_{[v,u]} f = \L_v\L_u f - \L_u\L_v f \in I_N$
  \item
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Singular reduction}
 	\begin{defpropblock}[Reducible $L_\infty$-observables]
 		Is the {\color{blue!70!black}$L_\infty$-subalgebra} of $L_\infty(M,\omega)$ given by
@@ -1546,9 +1575,9 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	}~.
 \end{displaymath}
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Singular reduction (Upshot and conclusions)}
 
 	\begin{itemize}
@@ -1587,7 +1616,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 \note[itemize]{
  \item
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 %------------------------------------------------------------------------------------------------
@@ -1680,7 +1709,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 \subsection{Old Scraps}
 
-%---------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+--
 \begin{frame}{Research proposal context: (multi)symplectic reduction}
 
 	\pause
@@ -1720,11 +1749,11 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 
 \end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+--
 
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 \begin{frame}{Multisymplectic prequantization}
 
 
@@ -1741,7 +1770,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	\item  Research Line C
 
 }
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
@@ -1762,7 +1791,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 %----------------------------------------------------------------------------------------------------------------------------------
 \end{document}
 %----------------------------------------------------------------------------------------------------------------------------------
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+%-----------------------------------------------------------------------+
 
 
 
