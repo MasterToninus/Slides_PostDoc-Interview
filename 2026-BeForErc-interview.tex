@@ -27,9 +27,15 @@
 \usepackage{./custom-style}
 \usepackage{./math}
 \usepackage{textpos,eso-pic}
-\usepackage{fontawesome}
+\usepackage{fontawesome5}
 \usepackage{stmaryrd}
+\usepackage{tikz}
+\usetikzlibrary{positioning,calc,shapes.geometric,arrows.meta}
+\usepackage{graphicx}
+\usepackage{booktabs}
 
+
+\graphicspath{{Pictures/}{Pictures/AI_Slop/}{Logos/}}
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
 \usetheme{toninus}
@@ -52,7 +58,11 @@
 			\tableofcontents[currentsection,currentsubsection]
 	\end{frame}
 }
-
+ 
+\newcommand{\takehome}[1]{%
+\begin{center}
+\fbox{\parbox{0.88\textwidth}{\centering\bfseries #1}}
+\end{center}}
 
 %- TEMP -----------------------------------------------------------------------------
 \newtcolorbox[auto counter,number within=section]{probox}[2][]{%
@@ -75,23 +85,23 @@
 
 
 %- T1tle P4g3 -------------------------------------------------------------------------------------------
-\title{\LARGE Research overview \vspace{-.5em}} 
-%\subtitle{}
-\author[AMM]{\large \href{https://antoniomiti.it}{Antonio Michele Miti}}
-\institute[SUR]{
-	Sapienza Università di Roma \\
-	Rome, Italy 	\\
+\title{\LARGE MultiPlexus}%\vspace{-.5em}}
+\subtitle{On the Multifaceted Aspects of $k$-Plectic Geometry for Classical Field Theories and Beyond}
+\author[Antonio M. Miti]{Antonio Michele Miti}
+\institute[Sapienza]{
+	Department of Mathematics \ ``Guido Castelnuovo'', Sapienza University of Rome 
+	\\
 	\vspace{.5em}
-  \begin{tabular}[h]{ccc}
-      \href{https://www.mat.uniroma1.it/en}{\includegraphics[width=6cm]{./Logos/Sur_logo}} & & 
-      \href{https://civis3i.univ-amu.fr/en/civis3i-alliance-programme}{\includegraphics[width=3cm]{Logos/Civis_logo}}
-  \end{tabular}    
+	\centering
+    \includegraphics[width=.35\linewidth]{title-geometry}
 }
-\date[mib_25] % (optional, should be abbreviation of conference name)
-{	
+\date[BE-FOR-ERC 2025]{
 	{\vskip 1ex}
-	UniMib , February 06, 2025
-}
+	BE-FOR-ERC 2025 selection interview
+	}
+
+
+
 
 
 %---------------------------------------------------------------------------------------------------------------------------------------------------
@@ -101,126 +111,332 @@
 
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \maketitle
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\begin{frame}[fragile]{Project title}
-\tikzstyle{every picture}+=[remember picture]
-	\begin{columns}
-    	\begin{column}{.45\textwidth}
-    		\onslide<2->{
-			\tikz[baseline]{
-		            \node[draw=orange!40,anchor=base,text width=5cm] (s1)
-		            {Generalization of symplectic geometry in which the symplectic form is generalized from a closed $2$-form to a closed $n+1$-form.};
-			}
-		}
-	\end{column}
-    	\begin{column}{.45\textwidth}
-    		\onslide<3->{
-			 \tikz[baseline]{
-		            \node[draw=blue!40,anchor=base, text width=5cm] (s2)
-		            {Higher analogue of moment maps in the context of group actions preserving the multisymplectic form.};
-			}
-		}
-	\end{column}
-	\end{columns}
-
-	\vfill
-
-	\begin{center}
-		\large
-		 \tikz[baseline]{
-		            \node[fill=orange!20,anchor=base] (t1)
-		            {Multisymplectic manifolds};
-			}
-		 , 
-		 \tikz[baseline]{
-		            \node[fill=blue!20,anchor=base] (t2)
-		            {homotopy comomentum maps};
-		        } 
-		, 
-		\\
-		 \tikz[baseline]{
-	            \node[fill=green!20,anchor=base] (t3)
-	            {$L_\infty$-algebras};
-		}
-		, and
-		 \tikz[baseline]{
-	            \node[fill=red!20,anchor=base] (t4)
-	            {applications};
-		}		
-	\end{center}
-
-	\vfill
-
-	\begin{columns}
-    	\begin{column}{.45\textwidth}
-    		\onslide<4->{
-	 		 \tikz[baseline]{
-	            \node[draw=green!40,anchor=base,text width=5cm] (s3)
-	            {Higher generalization of Lie algebras where the Jacobi identity is allowed only "up to homotopies".};
-	         }
-		}		   	
-		\end{column}
-    	\begin{column}{.45\textwidth}
-    		\onslide<5->{
-				\tikz[baseline]{
-	            \node[draw=red!40,anchor=base,text width=5cm] (s4)
-	            {Classical field theories, \\prequantization, \\geometric approach to Pdes, \\variational calculus, \\integrators ...};
-	           }	
-			}
-		\end{column}
-	\end{columns}
-
-	\begin{tikzpicture}[overlay]
-        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
-        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
-        \path[->,draw=green!40]<4-> (s3) edge [bend left] (t3);
-        \path[->,draw=red!40]<5-> (s4) edge [bend right] (t4);
-	\end{tikzpicture}
-
-
-\end{frame}
-\note[itemize]{
-	\item Provide a vague idea of the words that make up the title.
-	\item
-	\item Conventions:
-	\\- $M$ and $G$ are connected,
-	\\- actions $\theta:G \curvearrowright M$ are always smooth
-	\\- $\xi,\eta\in\mathfrak{g}$,
-	\\- for $\mu\in\Omega^*(M,\mathfrak{g}^*)$ and $\xi\in\mathfrak{g}$, write
-			\[
-				\mu_\xi := \langle\mu,\xi\rangle \;{\color{black!50}\in\Omega^*(M)}
-			\]
-			for the ``$\xi$th component'' of $\mu$.
+\note{
+Timing: 30 seconds.
+Introduce yourself, the acronym, and the three-part structure. State immediately that this is a BE-FOR-ERC project designed as an incubation phase for an ERC Starting Grant. Avoid technical details here. The key message is that the proposal is about building a coherent geometric language for classical field theory, with a clear one-year focus and a larger five-year vision.
+\\
+ \textbf{Core claim:} multisymplectic geometry can provide a unified language for fields, symmetries and observables.
 }
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{About me}
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\section{Research Statement}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsection{Framework}
+	\begin{block}{Academic trajectory}
+		\begin{itemize}
+			\item[\faGraduationCap] \textbf{2015} \quad\quad
+			\textbf{M.Sc. in Physics}, \emph{University of Milano}
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-% \checkpoint
-	\setcounter{tocdepth}{2}
-	\addtocounter{framenumber}{-1}
- 	\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,2.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{inquadramento generale dell’ambito scientifico in cui si colloca la propria attività di ricerca}}};
-		}	
+			\item[\faHammer] \textbf{2016} \quad\quad
+			\textbf{Java Programmer}, \emph{Internship, CST Tech}
 
-	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
+			\item[\faGraduationCap] \textbf{2017--2021} \quad
+			\textbf{Ph.D. in Mathematics}, \emph{KU Leuven \& Universit\`a Cattolica del Sacro Cuore}
 
+			\item[\faSearch] \textbf{2021--2022} \quad
+			\textbf{Postdoctoral researcher}, \emph{Max Planck Institute for Mathematics, Bonn}
+
+			\item[\faSearch] \textbf{2022--2024} \quad
+			\textbf{Postdoctoral researcher}, \emph{Universit\`a Cattolica del Sacro Cuore}
+
+			\item[\faSearch] \textbf{2024--2026} \quad
+			\textbf{MSCA CIVIS-3i Fellow}, \emph{Sapienza University of Rome}
+		\end{itemize}
+	\end{block}
+
+	\vfill
+
+\begin{center}
+	\includegraphics[width=2.35cm,height=0.85cm,keepaspectratio]{Logos/Ucsc_logo}
+	\hspace{0.65cm}
+	\includegraphics[width=2.15cm,height=0.85cm,keepaspectratio]{Logos/Kul_logo}
+	\hspace{0.65cm}
+	\includegraphics[width=2.35cm,height=0.85cm,keepaspectratio]{Logos/Mpim_logo}
+	\hspace{0.65cm}
+	\includegraphics[width=1.85cm,height=0.85cm,keepaspectratio]{Logos/Sur_logo}
+	\hspace{0.65cm}
+	\includegraphics[width=1.75cm,height=0.85cm,keepaspectratio]{Logos/Civis_logo}
+\end{center}
+
+\end{frame}
+%-------------------------------------------------------------------------------------------------------------------------------
+
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{The basic idea}
+\small
+
+\begin{block}{From mechanics to field theory}
+	\begin{center}
+	\begin{tabular}{@{}p{0.28\textwidth}p{0.28\textwidth}p{0.28\textwidth}@{}}
+		\centering\textbf{Particle Mechanics} &
+		\centering\textbf{Field theories} &
+		\centering\textbf{Observables}
+		\tabularnewline[0.4em]
+
+		\centering
+		Phase space with a symplectic form
+		&
+		\centering
+		Fields over spacetime with a multisymplectic structure
+		&
+		\centering
+		Quantities, symmetries and conservation laws
+		\tabularnewline[0.5em]
+
+		\centering
+		$(M,\omega)$
+		&
+		\centering
+		$(\mathcal M,\Omega)$
+		&
+		\centering
+		$L_\infty$-algebras
+	\end{tabular}
+	\end{center}
+\end{block}
+
+\vspace{0.6em}
+
+\begin{block}{Why geometry?}
+	\begin{itemize}
+		\item \textbf{Coordinate-free:} focuses on intrinsic structures.
+		\item \textbf{Covariant:} treats space and time on the same footing.
+		\item \textbf{Structural:} organizes symmetries, reductions and conserved quantities.
+	\end{itemize}
+\end{block}
+
+\vfill
+
+\begin{center}
+\fbox{
+	\begin{minipage}{0.86\textwidth}
+		\centering
+		\textbf{Take-home message:} geometry provides the language connecting fields, symmetries and observables.
+	\end{minipage}
+}
+\end{center}
+
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{Project overview}
+	\includestandalone[width=0.95\textwidth]{./Pictures/multiplexus-mindmap}
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+
+
+ %------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{Impact and application venues}
+\footnotesize
+
+\begin{columns}[T,onlytextwidth]
+
+%==============================================================
+% LEFT COLUMN
+%==============================================================
+\begin{column}{0.49\textwidth}
+
+\begin{block}{Quantum algorithms and many-qubit reduction}
+\centering
+
+\includegraphics[width=0.98\linewidth]{Pictures/AI_slop/quantum-apply.png}
+
+\vspace{0.5em}
+
+\begin{itemize}
+	\item \textbf{State space:} $\mathbb P(\mathcal H_n)=\mathbb{CP}^{2^n-1}$.
+	\item \textbf{Reduction:} isolate effective constrained dynamics.
+	\item \textbf{Testbed:} QEC, stabilizers, syndromes, gauge degrees of freedom.
+	\item \textbf{Exploratory layer:} multisymplectic structures and homotopy comomentum maps.
+\end{itemize}
+
+\end{block}
+
+\end{column}
+
+%==============================================================
+% RIGHT COLUMN
+%==============================================================
+\begin{column}{0.49\textwidth}
+
+\begin{block}{Geometric integrators and multisymplectic PDEs}
+\centering
+
+\includegraphics[width=0.85\linewidth]{Pictures/AI_slop/pde-apply.png}
+
+\vspace{0.5em}
+
+\begin{itemize}
+	\item \textbf{Dictionary:} associate a multisymplectic manifold to a PDE.
+	\item \textbf{Conserved quantities:} homotopy momentum maps and Noether-type structures.
+	\item \textbf{Numerics:} compare unreduced and reduced multisymplectic integrators.
+	\item \textbf{Applications:} hydrodynamics and climate-related models.
+\end{itemize}
+
+\end{block}
+
+\end{column}
+
+\end{columns}
+
+\vfill
+
+\begin{center}
+\fbox{
+	\begin{minipage}{0.806\textwidth}
+	\centering
+	\textbf{Common principle:} reduce complexity while preserving the geometric structure.
+	\end{minipage}
+}
+\end{center}
+
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{The 3-I dimension}
+\small
+
+\begin{columns}[T,onlytextwidth]
+
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faProjectDiagram\ Interdisciplinary}
+			\begin{itemize}
+				\item \textbf{Mathematics}: geometry, algebra, mathematical physics
+				\item \textbf{Physics}: classical fields, quantization
+				\item \textbf{Computer Science}: quantum algorithms
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faGlobeEurope\ International}
+			\begin{itemize}
+				\item \emph{Universit\'e Lyon 1}
+				\item \emph{Potsdam University}
+				\item \emph{Khalifa University}
+				\item \emph{CQT Singapore}
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faHandshake\ Intersectoral}
+			\begin{itemize}
+				\item Collaboration with \href{https://inveriant.com/}{\emph{Inveriant LTD}}
+				\item QEC applications
+				\item Bridge toward quantum technologies
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+\end{columns}
+
+\vfill
+
+\begin{center}
+	\fbox{
+		\begin{minipage}{0.86\textwidth}
+			\centering
+			\textbf{MultiPlexus:} higher geometry as a common language between fields, quantization and quantum information.
+		\end{minipage}
+	}
+\end{center}
+
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{The BE-FOR-ERC phase}
+\small
+
+\begin{columns}[T,onlytextwidth]
+
+	\begin{column}{0.48\textwidth}
+		\begin{block}{Poincar\'e groupoid}
+			\begin{itemize}
+				\item Replace global Poincar\'e symmetry by a \textbf{groupoid} adapted to curved spacetimes.
+				\item Encode local observer transformations and frame symmetries.
+				\item Study actions on jet bundles and multisymplectic structures.
+				\item Develop groupoid-valued momentum maps and reduction.
+			\end{itemize}
+		\end{block}
+
+		\centering
+		\includegraphics[width=0.82\linewidth]{Pictures/AI_slop/groupoid-covariance}
+	\end{column}
+
+	\begin{column}{0.48\textwidth}
+		\begin{block}{Higher Dirac structures}
+			\begin{itemize}
+				\item Use the BE-FOR-ERC year to prepare the higher-structure branch of the ERC.
+				\item Relate multisymplectic observables to \textbf{higher Courant} and \textbf{higher Dirac} structures.
+				\item Clarify how constraints, reduction and homotopy brackets interact.
+				\item Build the bridge toward derived and BV/BFV formulations.
+			\end{itemize}
+		\end{block}
+
+		\centering
+		\includegraphics[width=0.82\linewidth]{Pictures/AI_slop/erc-tree}
+	\end{column}
+
+\end{columns}
+
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+% Required in the preamble:
+% \usepackage{fontawesome5}
+
+
+
+
+
+%------------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{Why Sapienza?}
+\small
+
+\begin{center}
+	\includegraphics[width=0.62\linewidth]{Pictures/Why-Sapienza.png}
+\end{center}
+
+\vspace{0.35em}
+
+\begin{block}{A natural base for the ERC preparation}
+	\begin{itemize}
+		\item \textbf{Existing collaborations} within the Mathematics Department.
+		\item \textbf{Strong internal synergies} with other groups and departments.
+		\item \textbf{Geographical centrality} with respect to my Italian collaborators in \emph{Salerno} and \emph{Torino}.
+		\item \textbf{Proven support}: successful interaction with the International Research Office during my \emph{CIVIS-3i} fellowship.
+	\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+%------------------------------------------------------------------------------------------------
+% APPENDIX
+%------------------------------------------------------------------------------------------------
+\appendix
+\section{EXTRA}
+%\sectionpage
+\begin{frame}
+	\begin{center}
+	\Huge\emph{Backup Slides}
+	\end{center}
+\end{frame}
+\addtocounter{framenumber}{-1}
+%------------------------------------------------------------------------------------------------
 
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
@@ -424,377 +640,7 @@
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsection{Results}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-% \checkpoint
-	\setcounter{tocdepth}{2}
-	\addtocounter{framenumber}{-1}
- 	\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,3.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{esposizione dei contributi ritenuti più significativi}}};
-		}	
-
-	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsubsection{JW Mauro}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-	\begin{frame}[t]{Applications to hydrodynamics and knot theory \small(J.w. M.Spera)}
-
-		\begin{columns}
-			\begin{column}[T]{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{./Pictures/cover-JAMS}}
-			\end{column}		
-			\begin{column}[T]{0.8\textwidth}
-				\vspace{-.25em}
-				\begin{center}
-					\textbf{On some (multi)symplectic aspects of link invariants}, \\ 
-					\emph{AMM, Mauro Spera}, \href{https://arXiv.org/abs/1805.01696}{arxiv:1805.01696};\\
-					(Appeared in \emph{Journal of the Australian Mathematical Society})	
-				\end{center}			
-			\end{column}		
-		\end{columns}	
-		\extrarule
-	
-		\vfill
-		\begin{columns}
-			\begin{column}{.3\linewidth}
-				$G~=~SDiff_0(\mathbb{R}^3)$
-				\\
-				(volume-preserving diffeomorphisms)
-			\end{column}	
-			\pause
-			\begin{column}{.7\linewidth}
-				\begin{itemize}
-					\item Configuration space of an \emph{ideal fluid},
-					\item (Determining) ambient isotopies of knotted links (interpreted as singular vortices)
-				\end{itemize}
-			\end{column}
-		\end{columns}
-		%
-		\pause
-		\begin{columns}
-			\begin{column}{.45\linewidth}
-			  	\begin{displaymath}
-			  		\begin{split}
-			  		&\mathfrak{g}:= sdiff_0(\mathbb{R}^3) = \\
-			  		&\left\lbrace  X \in \mathfrak{X}(\mathbb{R}^3) ~\left\vert~ 
-			  		\substack{ div X = 0, \\ \textrm{\emph{ rapidly vanishing at }}\infty} \right\rbrace \right.
-			  		\end{split}
-			  	\end{displaymath}
-			\end{column}	
-			\pause
-			\begin{column}{.55\linewidth}
-				\begin{itemize}
-					\item Fluid velocities
-					\item Subalgebra of the  $\infty$-dim. "Lie algebra" of a $\infty$-dim "Lie group" $G$.
-				\end{itemize}
-			\end{column}
-		\end{columns}
-		\pause
-
-		\vfill
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-			}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Miti2018}
-			\tcblower
-			%
-			\centering
-			\vspace{-.5em}
-			Multisymplectic Lie algebra action $\mathfrak{g}= sdiff_0 \hookrightarrow  \mathfrak{X}(\mathbb{R}^3)$, \\
-			w.r.t $(\mathbb{R}^3,\nu = dx\wedge dy\wedge dz)$ 2-plectic mfd, \\
-			\alert{admits an HCMM}.
-			\vspace{-.5em}
-		\end{tcolorbox}	
-
-		%
-		\pause
-		\vfill
-		\begin{itemize}[<+->]%[<alert@+>]
-			\item[\CheckedBox]  Hydrodynamics interpretation: Rasetti-Regge currents as "momenta".
-			% is exhibited upon resorting to the Euler equation for perfect fluids.
-			\item[\CheckedBox]  Knot theory: reinterpretation of the (Massey) higher order linking numbers in terms of conserved quantities.
-			%\item[\CheckedBox]  Semiclassical interpretation of the HOMFLYPT polynomial.
-		\end{itemize}
-		%	
-	\end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsubsection{JW Leonid}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-	\begin{frame}[t]{Compact multisymp. actions on spheres \small (J.w. L.Ryvkin)}
-		%
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{./Pictures/cover-JSG}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\begin{center}
-					\textbf{Multisymplectic actions of compact Lie groups on spheres}, \\
-					\emph{AMM, Leonid Ryvkin}, \href{https://arxiv.org/abs/1906.08790}{arXiv:1906.08790};\\
-					(Appeared in \emph{Journal of Symplectic Geometry})	
-				\end{center}		
-			\end{column}		
-		\end{columns}				
-		\extrarule
-		\pause
-		\vspace{1em}
-		%
-		
-		Consider the multisymplectic manifold $(S^n,\omega)$ given by the $n$-dimensional sphere together with the standard volume.
-		\pause
-		
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-			}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Miti2019}
-			\tcblower
-			%
-			\centering
-			\vspace{-.5em}
-			Let $\vartheta:G\times S^n \to S^n$ be an effective, compact, multisymplectic action,
-				\begin{center}
-					\alert{$\vartheta$ admits HCMM $~\Leftrightarrow~$ $n$ is even or $\vartheta$ is not transitive}.
-				\end{center}
-			\vspace{-.5em}
-		\end{tcolorbox}	
-		%
-		\vfill
-		\pause
-	%
-	\begin{itemize}
-		\item[\CheckedBox]  Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form);
-		\item[\CheckedBox]  	Explicit construction for 
-	$SO(n)~\circlearrowleft~S^{n}$ and
-	$G_2~\circlearrowleft~(S^6,\phi)$;
-		\item[\CheckedBox]   Explicit expression for the first 2 components of HCMM for 
-			$SO(n+1)~\circlearrowleft~S^{n}$.
-		 %(Going higher can be set up as a computational problem. We sketched a prototype code in python.)
-	\end{itemize}	
-		
-\end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsubsection{JW Marco}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-	\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{./Pictures/cover_CICM}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				%
-				\centering
-				\textbf{Observables of multisymplectic manifolds\\ and higher Courant algebroids},
-				\\
-				\emph{AMM, Marco Zambon}; \href{https://arxiv.org/abs/2209.05836}{arxiv:2209.05836};\\
-				(Appeared in \emph{Communications in Contemporary Mathematics}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		\vspace{1em}
-		
-		\includestandalone[width=.95\textwidth]{../Pictures/Frame_BigDiagram_k-plectic}
-		
-		\vfill
-	\tcbset{colback=white,
-		colbacktitle=white,
-		colframe=blue!70!black,
-		boxrule=1pt,
-		colupper=blue!70!black,
-		arc=15pt,
-		}
-	\onslide<5->{
-	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-		Thm: \cite{Miti2021}
-		\tcblower
-		\vspace{-.5em}
-		\begin{itemize}
-			\item[-]<.-|alert@.>
-				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
-			\item[-]<8-|alert@+> The central square commutes. 		\vspace{-.5em}
-		\end{itemize}
-	\end{tcolorbox}	}
-		
-		
-\end{frame}
-\note[itemize]{
-	\item Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-	\item 	Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 
-	\item Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-	\item {... and also a Lie Algebroid}.
-	\item A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-	\item Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-	\item There is a natural isomorphism in the Lie Alg.oids category,
-	\item Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-	\item Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
-	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
-	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
-}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsubsection{JW LeoCas}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-	\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
-	%
-	\tikzstyle{every picture}+=[remember picture]
-	%
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{./Pictures/cover-Sigma}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\centering
-				\textbf{Reduction of $L_\infty$-algebras of observables\\ on multisymplectic manifolds},
-				\\
-				\emph{Casey Blacker, AMM, Leonid Ryvkin}; \href{https://arxiv.org/abs/2206.03137}{arxiv:2206.03137};\\
-				(Appeared in \emph{SIGMA}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		
-		\vfill
-		%
-		\begin{itemize}
-			\item \cite{Blacker2020}: multisymplectic analogue of MWM reduction.
-			\item What about the non regular case? \quad \alert{Observables reduction}
-		\end{itemize}		
-		\vfill
-		\pause
-		
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-		}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Blacker2022}
-			\tcblower
-			
-				Let $\g\curvearrowright M$ be a preserving  $\omega$  ($k$-plectic form) and $N\subset M$.\\[2pt]
-
-		The \emph{reduced observables}  $L_\infty$-algebra is
-		\begin{columns}
-			\begin{column}{.80\linewidth}
-			 	\begin{displaymath}
-			 		\Ham_\infty(M,\omega)_N = 
-			 		\frac{
-			 			\tikz[baseline]{
-			 				\node[fill=orange!20, ellipse, anchor=base] (t1) 
-			 				{$ \Ham_\infty(M,\omega)_{[N]}$};}
-			 		}{
-			 			\tikz[baseline]{
-			 				\node[fill=blue!20, ellipse,anchor=base] (t2)
-			 				{$I_{\Ham_\infty}(N)$};
-			 			}
-			 		}
-			 		~.
-			 	\end{displaymath}
-			\end{column}
-			\begin{column}{.3\linewidth}
-								\tikz[baseline]{
-		            				\node[draw=orange!40,anchor=base,text width=.95\linewidth] (s1)
-		            				{obs. \textbf{reducible}\\ along $N$,};
-								}
-				\\[4pt]
-								\tikz[baseline]{
-		            				\node[draw=blue!40,anchor=base,text width=.95\linewidth] (s2)
-		            				{obs. \textbf{vanishing}\\ along $N$.};
-								}
-			\end{column}
-		\end{columns}
-
-			
-			
-
-			
-		\end{tcolorbox}	
-		
-	\begin{tikzpicture}[overlay]
-        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
-        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
-	\end{tikzpicture}
-		
-\end{frame}
-%---------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-
-
-
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\section{Research Proposal}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-\subsection{Ongoing projects}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-% \checkpoint
-	\setcounter{tocdepth}{2}
-	\addtocounter{framenumber}{-1}
- 	\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,6.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{ Esposizione delle ricerche che si propone di portare avanti}}};
-		}	
-
-	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-%%-------------------------------------------------------------------------------------------------------------------------------------------------
-%\begin{frame}{Observables quantities in multisymplectic geometry}
-% Menziono i diversi workpackages e la timeline
-%\end{frame}
-%\note[itemize]{
-%	\item  Research Line A
-%
-%}
-%%-------------------------------------------------------------------------------------------------------------------------------------------------
+ 
 
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \begin{frame}{Observables Algebras in $n$-plectic geometry}
@@ -1014,95 +860,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 
 
-
-
-
-
-
-
-%------------------------------------------------------------------------------------------------
-% Thank you! slide
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-	\begin{frame}{}
-		\vfill
-	  \centering 
-	  {\Huge\color{red} 
-	  \emph{Thank you for your attention!}}
-		\vfill
-		%
-		\centering
-		\begin{columns}
-			\hfill
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}
-			\end{column}
-			\begin{column}{0.8\linewidth}
-				\centering
-				\textbf{On some (multi)symplectic aspects of link invariants},
-				\\
-				\emph{AMM, Mauro Spera}, \href{https://arXiv.org/abs/1805.01696}{arxiv:1805.01696};\\
-				(Appeared in \emph{Journal of the Australian Mathematical Society})	
-			\end{column}
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}			
-			\end{column}
-			\hfill
-		\end{columns}
-		\vfill
-		\begin{columns}
-			\hfill
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}
-			\end{column}
-			\begin{column}{0.8\linewidth}
-				\centering
-		\textbf{Derivation of the HOMFLYPT knot polynomial via helicity and geometric quantization},
-				\\
-		\emph{AMM, Mauro Spera}, \href{https://arxiv.org/abs/1910.13400}{arXiv:1910.13400};\\
-				(Appeared in \emph{Bollettino dell'Unione Matematica Italiana})	
-			\end{column}				
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}			
-			\end{column}
-			\hfill
-		\end{columns}
-		\vfill
-		\begin{columns}
-			\hfill
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}
-			\end{column}
-			\begin{column}{0.8\linewidth}
-				\centering
-				\textbf{Observables of multisymplectic manifolds and higher Courant algebroids},
-				\\
-				\emph{AMM, Marco Zambon};% \href{https://arXiv.org/abs/1805.01696}{arxiv:1805.01696};\\
-				(Appeared in \emph{Communications in Contemporary Mathematics})	
-			\end{column}
-			\begin{column}{0.05\linewidth}
-				\centering \includegraphics{beamericonarticle}			
-			\end{column}
-			\hfill
-		\end{columns}
-	\end{frame}
-%-------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-%------------------------------------------------------------------------------------------------
-% APPENDIX
-%------------------------------------------------------------------------------------------------
-\appendix
-\section{EXTRA}
-%\sectionpage
-\begin{frame}
-	\begin{center}
-	\Huge\emph{Backup Slides}
-	\end{center}
-\end{frame}
-\addtocounter{framenumber}{-1}
-%------------------------------------------------------------------------------------------------
-
-
+ 
 
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \begin{frame}[fragile]{Lie $\infty$-algebra of Observables (higher observables) }
@@ -1745,7 +1503,245 @@ Compare the latter construction to other approaches to multisymplectic observabl
 
 
 
+%------------------------------------------------
+\section{Introduction}
 
+\begin{frame}{1. Motivation: fields, symmetries, observables}
+\begin{columns}[T]
+  \begin{column}{0.57\textwidth}
+    \small
+    Classical field theory on curved spacetimes still lacks a framework that is simultaneously:
+    \begin{itemize}
+      \item \textbf{covariant}: no preferred time slicing;
+      \item \textbf{geometric}: close to symplectic mechanics;
+      \item \textbf{homotopical}: compatible with $L_\infty$-observables;
+      \item \textbf{local}: able to treat gauge and spacetime symmetries together.
+    \end{itemize}
+    \vspace{0.3em}
+    \textbf{MultiPlexus:} use $k$-plectic geometry, groupoids, homotopy momentum maps and reduction to close this gap.
+  \end{column}
+  \begin{column}{0.40\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{motivation-funnel}
+  \end{column}
+\end{columns}
+\takehome{One geometric language for fields, symmetries and observables.}
+\end{frame}
+\note{
+Timing: 60 seconds.
+Open with the problem, not with definitions. In ordinary mechanics, geometry is very efficient: symplectic forms encode dynamics, observables and symmetries. For fields, especially on curved spacetimes, the analogous picture is fragmented. Stress that the project is not just abstract generalization: it tries to make covariance, observables and conservation laws part of one structure. Mention that the key words are multisymplectic geometry, groupoids and homotopy momentum maps, but keep them as signposts.
+}
+
+%------------------------------------------------
+\begin{frame}{1. The geometric setting}
+\begin{columns}[T]
+  \begin{column}{0.52\textwidth}
+    \small
+    Symplectic mechanics starts from
+    \[
+      (M,\omega),\qquad \omega\in\Omega^2(M),\quad d\omega=0.
+    \]
+    Multisymplectic field theory replaces this by
+    \[
+      \omega\in\Omega^{k+1}(J^rE),\qquad d\omega=0,
+    \]
+    where $J^rE$ is a finite-order jet bundle of fields.
+    \vspace{0.5em}
+    \begin{block}{What this buys us}
+      A finite-dimensional, covariant encoding of variational dynamics, currents and conservation laws.
+    \end{block}
+  \end{column}
+  \begin{column}{0.44\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{geometric-setting}
+  \end{column}
+\end{columns}
+\end{frame}
+\note{
+Timing: 60 seconds.
+This is the only slide where a definition is needed. Explain it by analogy: symplectic geometry is the language of mechanics; multisymplectic geometry is one natural language for fields. Avoid going into non-degeneracy or the variational bicomplex unless asked. Say that jet bundles are finite-dimensional spaces keeping track of fields and derivatives. The visual should convey ``geometry over spacetime''. End with the practical point: it packages dynamics and conservation laws covariantly.
+}
+
+%------------------------------------------------
+\begin{frame}{1. The missing symmetry object}
+\begin{columns}[T]
+  \begin{column}{0.49\textwidth}
+    \small
+    Multisymplectic geometry already gives:
+    \begin{itemize}
+      \item $L_\infty$-algebras of observables;
+      \item homotopy momentum maps;
+      \item covariant Noether-type structures.
+    \end{itemize}
+    \vspace{0.3em}
+    \begin{alertblock}{Problem}
+      On curved spacetimes, global Poincare symmetry is replaced by local symmetry data.
+    \end{alertblock}
+    \textbf{Proposal:} use Lie groupoids as the symmetry objects acting on multisymplectic field data.
+  \end{column}
+  \begin{column}{0.47\textwidth}
+    \centering
+    \includegraphics[width=0.84\linewidth]{observables-linfty}
+    \vspace{0.4em}
+    \includegraphics[width=\linewidth]{groupoid-covariance}
+  \end{column}
+\end{columns}
+\takehome{Groupoids interpolate between global symmetries and local gauge symmetries.}
+\end{frame}
+\note{
+Timing: 75 seconds.
+Here the narrative becomes specific. Say: I already have tools for observables and homotopy moment maps, but standard symmetry actions are too rigid for curved spacetimes. The Poincare group works globally in Minkowski space; on a curved spacetime the right structure should remember local frames, local transformations and gauge-like behavior. This is exactly the role of Lie groupoids. The committee does not need technical definitions: use the slogan ``a groupoid is a symmetry structure whose transformations depend on the point''. End by saying this is the selected 12-month focus because it is both self-contained and strategic for ERC.
+}
+
+%------------------------------------------------
+\section{What I intend to do in the 12 months of postdoc}
+
+\begin{frame}{2. The 12-month BE-FOR-ERC plan}
+\begin{columns}[T]
+  \begin{column}{0.55\textwidth}
+    \small
+    \textbf{Focus: groupoid covariance in multisymplectic field theory}
+    \vspace{0.4em}
+    \begin{enumerate}
+      \item Build a \textbf{Poincare-type groupoid} on curved spacetimes.
+      \item Define \textbf{groupoid-valued momentum maps} and homotopy refinements.
+      \item Develop \textbf{multisymplectic reduction} under groupoid symmetries.
+      \item Test the framework on \textbf{natural gauge theories}, Noether identities and stress-energy tensors.
+    \end{enumerate}
+    \vspace{0.2em}
+    \textbf{Outcome:} a proof-of-concept branch for the ERC proposal.
+  \end{column}
+  \begin{column}{0.41\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{beforerc-galaxy}
+  \end{column}
+\end{columns}
+\end{frame}
+\note{
+Timing: 80 seconds.
+This is the operational core. Present the four bullets as a chronological plan, not as abstract tasks. First, define the symmetry object. Second, make it act on multisymplectic field theory through momentum maps. Third, reduce the geometry and observables. Fourth, test it on recognizable field-theoretic examples. Stress that the 12 months are focused: not the entire MultiPlexus programme, but a strategic part that can produce a paper and de-risk the ERC application.
+}
+
+%------------------------------------------------
+\begin{frame}{2. Methods and deliverables}
+\begin{columns}[T]
+  \begin{column}{0.36\textwidth}
+    \centering
+    \includegraphics[width=0.95\linewidth]{deliverables-target}
+  \end{column}
+  \begin{column}{0.60\textwidth}
+    \small
+    \textbf{Methods}
+    \begin{itemize}
+      \item Lie groupoids and Lie algebroids;
+      \item jet-bundle multisymplectic geometry;
+      \item $L_\infty$-observables and homotopy comomentum maps;
+      \item reduction of constrained geometric structures.
+    \end{itemize}
+    \vspace{0.3em}
+    \textbf{Deliverables}
+    \begin{itemize}
+      \item one substantial preprint;
+      \item explicit examples from gauge theory on curved backgrounds;
+      \item ERC work packages, risk analysis and implementation plan.
+    \end{itemize}
+  \end{column}
+\end{columns}
+\takehome{The postdoc turns a high-level idea into a validated ERC work package.}
+\end{frame}
+\note{
+Timing: 70 seconds.
+Make this slide reassuring. The project is ambitious, but it relies on methods already present in your profile: multisymplectic geometry, observables, homotopy moment maps, reduction. The novelty is their combination with groupoids. For the deliverables, be concrete: one preprint, examples, and a fully shaped ERC proposal. This is the slide where you show feasibility. Mention that the BE-FOR-ERC mechanism is used exactly as intended: to move from promising postdoctoral research to an ERC-ready plan.
+}
+
+%------------------------------------------------
+\section{The ERC project I would like to propose}
+
+\begin{frame}{3. ERC Starting Grant vision}
+\begin{columns}[T]
+  \begin{column}{0.50\textwidth}
+    \small
+    \textbf{MultiPlexus} will develop $k$-plectic geometry as a common framework for:
+    \begin{itemize}
+      \item higher geometric structures;
+      \item field-theoretic observables;
+      \item groupoid-covariant symmetries;
+      \item structure-preserving computation.
+    \end{itemize}
+    \vspace{0.3em}
+    The BE-FOR-ERC year develops the \textbf{groupoid-covariance branch}, which is the most urgent conceptual bottleneck.
+  \end{column}
+  \begin{column}{0.46\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{erc-tree}
+  \end{column}
+\end{columns}
+\end{frame}
+\note{
+Timing: 70 seconds.
+Shift from the 12-month project to the ERC. Say that the ERC project is not a longer version of the postdoc: it is a broader programme with several interacting research lines. The one-year fellowship builds the groupoid-covariance branch because it is new, central and strategically useful. Use the tree image: the trunk is multisymplectic geometry; the branches are higher structures, observables, groupoid symmetries and integrators. Stress coherence: the ERC is modular, but not a list of unrelated topics.
+}
+
+%------------------------------------------------
+\begin{frame}{3. Four ERC research lines}
+\small
+\begin{columns}[T]
+  \begin{column}{0.49\textwidth}
+    \begin{block}{RL1: Higher Courant algebroids}
+      Higher brackets, derived geometry, BV/BFV links.
+    \end{block}
+    \begin{block}{RL2: Field observables}
+      Local, microlocal and multilocal observables.
+    \end{block}
+    \begin{block}{RL3: Geometric integrators}
+      Structure-preserving schemes for multisymplectic PDEs.
+    \end{block}
+    \begin{block}{RL4: Groupoid symmetries}
+      The BE-FOR-ERC proof of concept.
+    \end{block}
+  \end{column}
+  \begin{column}{0.47\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{longterm-landscape}
+  \end{column}
+\end{columns}
+\takehome{A coherent ERC programme: foundations, observables, symmetries and applications.}
+\end{frame}
+\note{
+Timing: 80 seconds.
+Do not explain all four research lines in detail. Give one sentence each. RL1 provides the higher-geometric foundations. RL2 studies what the observables are. RL4 develops the symmetry principle. RL3 is the most visible application-oriented direction: geometric integrators for multisymplectic PDEs. This is also the right place to state, if useful, why you emphasize integrators rather than quantum algorithms: integrators are already intrinsic to multisymplectic PDEs and easier to integrate into the ERC without appearing as a side project. Quantum algorithms can remain a secondary, longer-term interface through geometry on projective Hilbert spaces.
+}
+
+%------------------------------------------------
+\begin{frame}{3. Final message}
+\begin{columns}[T]
+  \begin{column}{0.57\textwidth}
+    \small
+    \begin{block}{In one sentence}
+      MultiPlexus builds the geometric and homotopical structures needed to understand fields, symmetries and observables in a covariant way.
+    \end{block}
+    \vspace{0.3em}
+    \textbf{Why BE-FOR-ERC matters}
+    \begin{itemize}
+      \item focused 12-month mathematical target;
+      \item direct continuation of my recent research profile;
+      \item clear deliverable and ERC de-risking role;
+      \item scalable five-year programme with conceptual and applied branches.
+    \end{itemize}
+  \end{column}
+  \begin{column}{0.38\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{conclusion-knot}
+  \end{column}
+\end{columns}
+\takehome{Geometry connects. Symmetries guide. Structures persist.}
+\end{frame}
+\note{
+Timing: 45 seconds.
+Close without adding new material. Repeat the one-sentence project identity. Then explain why this fellowship is the right bridge: it gives time to obtain a concrete result, shape the ERC structure, and turn the project from a set of promising directions into a mature proposal. End with a calm final sentence: the project is ambitious, but it has a focused first step and a coherent long-term architecture.
+}
+
+%------------------------------------------------
 
 
 %------------------------------------------------------------------------------------------------

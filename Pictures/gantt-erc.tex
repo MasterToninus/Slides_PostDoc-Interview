@@ -1,0 +1,95 @@
+\documentclass[tikz, margin=5mm]{standalone}
+\usepackage{pgfgantt}
+\usepackage{xcolor}
+
+% --- Spacer invisibile tra righe del chart ---
+\newcommand{\ganttspacer}[1][0.08]{%
+  \ganttbar[
+    bar/.append style={draw=none, fill=none},
+    bar height=#1,
+    bar label node/.append style={text width=0pt, inner sep=0pt}
+  ]{}{1}{1} \\
+}
+
+\begin{document}
+
+\begin{ganttchart}[
+   vgrid={*{3}{gray, dotted}, *1{black, dashed}},
+   x unit=0.45cm,
+   y unit chart=0.35cm,   % <-- righe compatte
+   y unit title=0.6cm,
+   bar height=0.5,       % <-- barre più alte (default ≈ 0.2)
+   bar label font=\scriptsize,
+   group label font=\scriptsize\bfseries,
+   milestone label font=\scriptsize,
+   bar label node/.append style={text width=2.5cm, align=left},
+   group label node/.append style={text width=2.5cm, align=left},
+   milestone label node/.append style={text width=2.5cm, align=left},
+]{1}{20}
+
+
+  \gantttitle{I A.Y.}{4}
+  \gantttitle{II A.Y.}{4}
+  \gantttitle{III A.Y.}{4}   
+  \gantttitle{IV A.Y.}{4}
+  \gantttitle{V A.Y.}{4}
+    \\
+    \gantttitle{I S.}{2}
+    \gantttitle{II S.}{2} 
+    \gantttitle{I S.}{2}
+    \gantttitle{II S.}{2} 
+    \gantttitle{I S.}{2}
+    \gantttitle{II S.}{2}
+    \gantttitle{I S.}{2}
+    \gantttitle{II S.}{2}
+    \gantttitle{I S.}{2}
+    \gantttitle{II S.}{2} 
+    \\
+  
+
+  % ===== RL 01 : Higher Courant =====
+  \ganttgroup[group/.append style={fill=blue!40}]{RL 01}{1}{10} \\
+  \ganttbar[bar/.append style={fill=blue!15}]{RL 01 — WP1}{ 1}{5} \\
+  \ganttbar[bar/.append style={fill=blue!15}]{RL 01 — WP2}{6}{10} \\
+  
+
+  % ===== RL 02 : Field Observables =====
+  \ganttgroup[group/.append style={fill=green!40}]{RL 02}{5}{16} \\
+  \ganttbar[bar/.append style={fill=green!15}]{RL 02 — WP1}{ 9}{12} \\
+  \ganttbar[bar/.append style={fill=green!15}]{RL 02 — WP2}{13}{16} \\
+
+  % ===== RL 03 : Multisymplectic symmetries in Integrators =====
+ \ganttgroup[group/.append style={fill=orange!40}]{RL 03}{7}{20} \\
+  \ganttbar[bar/.append style={fill=orange!15}]{RL 03 — WP1}{7}{12} \\
+  \ganttbar[bar/.append style={fill=orange!15}]{RL 03 — WP2}{17}{20} \\
+
+ % ===== RL 04 : groupoid symmetries in LFT =====
+ \ganttgroup[group/.append style={fill=red!40}]{RL 04}{9}{20} \\
+  \ganttbar[bar/.append style={fill=red!15}]{RL 04 — WP1}{ 13}{16} \\
+
+
+  \ganttspacer
+  % ===== ERC =====
+  \ganttgroup[group/.append style={fill=purple!40}]{ERC admin.}{1}{20} \\
+  \ganttmilestone[milestone/.append style={fill=purple!40}]{1\textsuperscript{st} PostDoc call}{1} 
+  \\
+  \ganttbar[bar/.append style={fill=purple!15}]{1\textsuperscript{st} Postdoc }{3}{10} 
+  \ganttbar[bar/.append style={fill=purple!15}]{1\textsuperscript{st} Postdoc }{11}{18}
+  \\
+  \ganttmilestone[milestone/.append style={fill=purple!40}]{1\textsuperscript{st} PhD call}{3} 
+  \\
+  \ganttbar[bar/.append style={fill=purple!15}]{1\textsuperscript{st} PhD student }{5}{16} 
+  \\  
+  \ganttmilestone[milestone/.append style={fill=purple!40}]{2\textsuperscript{nd} PostDoc call}{5} 
+  \\
+  \ganttbar[bar/.append style={fill=purple!15}]{2\textsuperscript{nd} Postdoc }{7}{14}
+  \ganttbar[bar/.append style={fill=purple!15}]{}{15}{18}
+  \\
+  \ganttmilestone[milestone/.append style={fill=purple!40}]{2\textsuperscript{nd} PhD call}{7} 
+  \\
+  \ganttbar[bar/.append style={fill=purple!15}]{2\textsuperscript{nd} PhD student }{9}{20} 
+  \\ 
+
+\end{ganttchart}
+
+\end{document}
