@@ -1,0 +1,23 @@
+name: Check section transitions
+on: push
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          latexmk -pdf -shell-escape -interaction=nonstopmode -halt-on-error Corpus-interview.tex > build.log || { tail -60 build.log; exit 1; }
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=txtwrite -dTextFormat=3 -sOutputFile='page-%04d.txt' Corpus-interview.pdf
+          python3 - <<'PY'
+          from pathlib import Path
+          pages = [' '.join(p.read_text(encoding='utf-8-sig').split()) for p in sorted(Path('.').glob('page-*.txt'))]
+          titles = ['Candidate Resume', 'Research Context', 'Results', 'Research proposal', 'Fitness with the host group']
+          transitions = [(i, p) for i, p in enumerate(pages) if i and p in titles and not pages[i-1]]
+          print(transitions)
+          assert [p for i, p in transitions] == titles
+          assert all(pages[i+1] for i, p in transitions)
+          PY
