@@ -1,0 +1,27 @@
+name: Render section dividers
+on: push
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          latexmk -pdf -shell-escape -interaction=nonstopmode -halt-on-error Corpus-interview.tex > build.log || { tail -60 build.log; exit 1; }
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=txtwrite -dTextFormat=3 -sOutputFile='page-%04d.txt' Corpus-interview.pdf
+          page=$(python3 - <<'PY'
+          from pathlib import Path
+          pages = [' '.join(p.read_text(encoding='utf-8-sig').split()) for p in sorted(Path('.').glob('page-*.txt'))]
+          for n,title in enumerate(['Candidate Resume','Research Context','Results','Research proposal','Fitness with the host group'], 1):
+              i = pages.index(f'Section {n} {title}')
+              assert not pages[i-1] and pages[i+1]
+          print(i+1)
+          PY
+          )
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=jpeg -dJPEGQ=90 -dFirstPage=$page -dLastPage=$page -r150 -sOutputFile=divider.jpg Corpus-interview.pdf
+          echo BEGIN_IMAGE
+          base64 -w 1000 divider.jpg
+          echo END_IMAGE
