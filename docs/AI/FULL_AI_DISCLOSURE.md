@@ -14,6 +14,7 @@ Working record of observed or retrospectively documented uses. For dates, tools 
 | Assemble the generic opening frame | Antonio / Codex | AI-0007. Author requested one cover with the MultiPlexus illustration | Reuses the existing AI-assisted title artwork. Eight historical title pages remain available in the archived sources. |
 | Organise the corpus into five interview sections | Antonio / Codex | AI-0008. Section names and sequence supplied by the author | Classified and moved existing frames with their notes and provenance. Added editable interview date and location to the generic cover. Scientific text retained. |
 | Adapt the section checkpoint | Antonio / Codex | AI-0009. Author specified the blank slide and section title | Technical Beamer change in the corpus. |
+| Document selection-specific preparation records | Antonio / Codex | AI-0010. Author specified the directory and naming pattern | Repository instructions and directory guide. |
 
 ## Historical reconstruction
 
