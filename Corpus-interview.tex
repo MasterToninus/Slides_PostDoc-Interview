@@ -2,7 +2,7 @@
 %| NOTE: Open-ended thematic collection of editable interview frames.
 %|       File: Corpus-interview.tex
 %| DATE: 2026-12-10 (initial thematic assembly)
-%|       2026-12-10 (generic cover consolidated)
+%|       2026-12-10 (generic cover consolidated; organised in five interview sections)
 %| Author: Antonio Michele Miti (historical slide content)
 %| Credits: Codex assembled archived frames, including AI-assisted Sapienza 2026 material.
 %|          See source comments and docs/AI/FULL_AI_DISCLOSURE.md.
@@ -89,7 +89,9 @@
 
 \title{Research overview}
 \author{Antonio Michele Miti}
-\date{}
+% Set these two fields when preparing a specific interview.
+\date{Interview date}
+\newcommand{\interviewlocation}{Interview location}
 \begin{document}
 
 % Generic cover. Illustration from the MultiPlexus interview (Sapienza, 2026).
@@ -99,11 +101,13 @@
   \vspace{0.25cm}
   {\usebeamerfont{author}\insertauthor\par}
   \vspace{0.4cm}
-  \includegraphics[width=0.82\paperwidth,height=0.63\paperheight,keepaspectratio]{Pictures/AI_Slop/title-geometry.png}
+  \includegraphics[width=0.82\paperwidth,height=0.57\paperheight,keepaspectratio]{Pictures/AI_Slop/title-geometry.png}\par
+  \vspace{0.20cm}
+  {\usebeamerfont{date}\insertdate\enspace\textperiodcentered\enspace\interviewlocation\par}
 \end{frame}
 
-\section{Outlines}
-
+% Source: 2022-UniBo-interview.tex, item 2
+\outline
 
 % Source: 2023-UniTO-interview.tex, item 2
 % Source: 2023-UniTO-interview.tex, item 5
@@ -121,56 +125,7 @@
 % Source: 2023-UniMiB-interview.tex, item 12
 \checkpoint
 
-
-% Source: 2025-UCSC-interview.tex, item 6
-% Source: 2025-UniMiB-interview.tex, item 3
-% Source: 2023-Sapienza-interview.tex, item 3
-\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,2.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{inquadramento generale dell’ambito scientifico in cui si colloca la propria attività di ricerca}}};
-		}	
-
-	\end{frame}
-
-% Source: 2025-UCSC-interview.tex, item 10
-% Source: 2025-UniMiB-interview.tex, item 7
-% Source: 2023-Sapienza-interview.tex, item 7
-\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,3.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{esposizione dei contributi ritenuti più significativi}}};
-		}	
-
-	\end{frame}
-
-% Source: 2025-UCSC-interview.tex, item 15
-% Source: 2025-UniMiB-interview.tex, item 12
-% Source: 2023-Sapienza-interview.tex, item 12
-\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-			
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=gray!1,draw=gray!30,anchor=base]
-            	 (base) at ($(current page.north east)-(3.5,6.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{ Esposizione delle ricerche che si propone di portare avanti}}};
-		}	
-
-	\end{frame}
-
-% Source: 2022-UniBo-interview.tex, item 2
-\outline
-
-\section{Academic profile and teaching}
+\section{Candidate Resume}
 
 % Source: 2023-UniTO-interview.tex, item 3
 \begin{frame}[t]
@@ -333,77 +288,22 @@
 
 \end{frame}
 
-\section{Geometry and research background}
+\section{Research Context}
 
-% Source: 2023-UniTO-interview.tex, item 7
-% Source: 2025-UCSC-interview.tex, item 7
-% Source: 2025-UniMiB-interview.tex, item 4
-% Source: 2026-Sapienza-interview.tex, item 10
-% Source: 2023-Sapienza-interview.tex, item 4
-% Source: 2023-UniMiB-interview.tex, item 4
-\begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
-	\begin{center}
-		$-$ \emph{multisymplectic means \textbf{going higher} in the degree of $\omega$} $-$
-	\end{center}
-	\pause
-	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)} \cite{Cantrun2017}]
-		\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
-	\end{defblock}
-	%
-	\vfill
-	%
-	%
-	\pause
-	\begin{block}{Examples:}
-		\begin{itemize}
-			\item[$\bullet$] 1-plectic $=$ symplectic
-			\item[$\bullet$] Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
-			\item[$\bullet$] The multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.
-		\end{itemize}
-	\end{block}			 
-%
-	\pause
-	\begin{block}{Historical motivation}
-		Mechanics: geometrical foundations of \textit{(first-order)} field theories.
-		\begin{itemize}
-		 \item[•] Kijowski, W. Tulczyjew \cite{Kijowski1979}; %(1979)
-		 \item[•] Cariñena, Crampin, Ibort \cite{Carinena1991b};% (1991)
-		 \item[•] Gotay, Isenberg, Marsden, Montgomery \cite{Gimmsy1};%(1998)
-		 \\ $\cdots$
-		\end{itemize}
-	\end{block}
-\end{frame}
+% Source: 2025-UCSC-interview.tex, item 6
+% Source: 2025-UniMiB-interview.tex, item 3
+% Source: 2023-Sapienza-interview.tex, item 3
+\begin{frame}[t]{Outline}
+			\tableofcontents[currentsection,currentsubsection]
+			
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=gray!1,draw=gray!30,anchor=base]
+            	 (base) at ($(current page.north east)-(3.5,2.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{inquadramento generale dell’ambito scientifico in cui si colloca la propria attività di ricerca}}};
+		}	
 
-
-% Source: 2026-Sapienza-interview.tex, item 31
-\begin{frame}{1. The geometric setting}
-\begin{columns}[T]
-  \begin{column}{0.52\textwidth}
-    \small
-    Symplectic mechanics starts from
-    \[
-      (M,\omega),\qquad \omega\in\Omega^2(M),\quad d\omega=0.
-    \]
-    Multisymplectic field theory replaces this by
-    \[
-      \omega\in\Omega^{k+1}(J^rE),\qquad d\omega=0,
-    \]
-    where $J^rE$ is a finite-order jet bundle of fields.
-    \vspace{0.5em}
-    \begin{block}{What this buys us}
-      A finite-dimensional, covariant encoding of variational dynamics, currents and conservation laws.
-    \end{block}
-  \end{column}
-  \begin{column}{0.44\textwidth}
-    \centering
-    \includegraphics[width=\linewidth]{geometric-setting}
-  \end{column}
-\end{columns}
-\end{frame}
-\note{
-Timing: 60 seconds.
-This is the only slide where a definition is needed. Explain it by analogy: symplectic geometry is the language of mechanics; multisymplectic geometry is one natural language for fields. Avoid going into non-degeneracy or the variational bicomplex unless asked. Say that jet bundles are finite-dimensional spaces keeping track of fields and derivatives. The visual should convey ``geometry over spacetime''. End with the practical point: it packages dynamics and conservation laws covariantly.
-}
+	\end{frame}
 
 % Source: 2021-CTU-interview.tex, item 2
 \begin{frame}[fragile]{Recent Research Focus}
@@ -463,6 +363,155 @@ This is the only slide where a definition is needed. Explain it by analogy: symp
 %			Framework: \alert{\emph{Geometric Mechanics}}
 %		\end{center}
 %	}
+\end{frame}
+
+% Source: supplementary-frames.tex, item 1
+\begin{frame}{Symplectic geometry}
+\begin{columns}[T]
+	\begin{column}{.50\linewidth}
+		\centering
+		\textit{ "geometric approach" to mechanics \dots}
+		%
+		\begin{columns}
+			\begin{column}{.50\linewidth}
+				\begin{center}
+					\includegraphics[width=0.8\linewidth]{Pictures/pendulum13}			
+				\end{center}
+			\end{column}	
+			\begin{column}{.50\linewidth}
+				\begin{center}
+					\includegraphics[width=0.45\linewidth]{Pictures/pendulum-phase-space}			
+				\end{center}
+			\end{column}	
+		\end{columns}
+		%
+		\begin{defblock}[Symplectic Manifold]
+			\includestandalone[width=0.95\textwidth]{Pictures/figure-sym}	
+		\end{defblock}
+		%
+		\begin{exblock}[$M = T^\ast Q$ is symplectic]
+			$\omega = d \theta $ with
+			$$ \left.\theta\right\vert_{(q,p)} (v) = p (\pi_\ast v) ~.$$
+		\end{exblock}
+	\end{column}
+	\vrule{}
+	\pause
+	\begin{column}{.50\linewidth}
+		\centering
+		\textit{ "algebraic approach" to mechanics \dots}
+		\vspace{1em}	
+		\begin{defblock}[Classical Observables]
+			Unital, associative, commutative algebra $C^\infty(M)$.
+		\end{defblock}
+		%
+		\vspace{1em}
+		\pause
+		\begin{defblock}[Hamiltonian vector fields]
+			$v_f \in \mathfrak{X}(M)$ such that:
+			$$\iota_{v_f} \omega = -df \quad \text{(exact)}$$ %$\in B^1(M)$
+			\small$v_f$ = \emph{Ham.v.f. pertaining to $f\in C^\infty(M)$}.
+		\end{defblock}
+		%
+		\begin{defblock}[Poisson Algebra of Observables]
+			$C^\infty(M)$ is a Poisson algebra with
+			$$\{f,g\} = \iota_{v_g} \iota_{v_f} \omega = \omega(v_f,v_g) ~.$$
+		\end{defblock}
+	\end{column}
+\end{columns}
+\end{frame}
+\note[itemize]{
+	\footnotesize
+
+	\item We work in the framework of multisymplectic geometry which is one of the possible generalizations of the well-established field of symplectic geometry.
+	
+	\item To recall what symplectic geometry is let me assume a particular point of view: mechanics.
+	\\
+	Idea:"
+	Symplectic geometry is a branch of differential geometry studying symplectic manifolds; it originated as a formalization of the mathematical apparatus of classical mechanics and geometric optics."{\href{https://ncatlab.org/nlab/show/symplectic+geometry}{nlab}}
+	
+	Namely, a sym. mfd. is the geometric structure encoding the phase space of conservative, ordinary, classical, mechanical systems.
+	
+	\item $\theta$ = \emph{tautological 1-form}.
+		$\theta$ evaluated at $p\in T^*Q$ in the fibre of $q\in Q$ and contracted with $v$ coincides with the form $p$ evaluated at $q$ and contracted with the push forward of $v$.
+	
+	\item We identify a special class of vector fields.
+		Out of them one can define a Lie bracket.
+	
+	\item Poisson is a Lie algebra with the extra property of compatibility with the associative product (Leibniz rule)
+}
+
+% Source: 2023-UniTO-interview.tex, item 7
+% Source: 2025-UCSC-interview.tex, item 7
+% Source: 2025-UniMiB-interview.tex, item 4
+% Source: 2026-Sapienza-interview.tex, item 10
+% Source: 2023-Sapienza-interview.tex, item 4
+% Source: 2023-UniMiB-interview.tex, item 4
+\begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
+	\begin{center}
+		$-$ \emph{multisymplectic means \textbf{going higher} in the degree of $\omega$} $-$
+	\end{center}
+	\pause
+	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)} \cite{Cantrun2017}]
+		\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
+	\end{defblock}
+	%
+	\vfill
+	%
+	%
+	\pause
+	\begin{block}{Examples:}
+		\begin{itemize}
+			\item[$\bullet$] 1-plectic $=$ symplectic
+			\item[$\bullet$] Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
+			\item[$\bullet$] The multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.
+		\end{itemize}
+	\end{block}			 
+%
+	\pause
+	\begin{block}{Historical motivation}
+		Mechanics: geometrical foundations of \textit{(first-order)} field theories.
+		\begin{itemize}
+		 \item[•] Kijowski, W. Tulczyjew \cite{Kijowski1979}; %(1979)
+		 \item[•] Cariñena, Crampin, Ibort \cite{Carinena1991b};% (1991)
+		 \item[•] Gotay, Isenberg, Marsden, Montgomery \cite{Gimmsy1};%(1998)
+		 \\ $\cdots$
+		\end{itemize}
+	\end{block}
+\end{frame}
+
+% Source: 2022-UCSC-interview.tex, item 3
+\begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
+	\begin{center}
+		$-$ \emph{multisymplectic means \textbf{going higher} in the degree of $\omega$} $-$
+	\end{center}
+	\vfill
+	\pause
+	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)} \cite{Cantrun2017}]
+		\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
+	\end{defblock}
+	%
+	\vfill
+	%
+	%
+	\pause
+	\begin{block}{Examples:}
+		\begin{itemize}
+			\item[$\bullet$] 1-plectic $=$ symplectic
+			\item[$\bullet$] Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
+			\item[$\bullet$] The multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.
+		\end{itemize}
+	\end{block}			 
+%
+	\pause
+	\begin{block}{Historical motivation}
+		Mechanics: geometrical foundations of \textit{(first-order)} field theories.
+		\begin{itemize}
+		 \item[•] Kijowski, W. Tulczyjew \cite{Kijowski1979}; %(1979)
+		 \item[•] Cariñena, Crampin, Ibort \cite{Carinena1991b};% (1991)
+		 \item[•] Gotay, Isenberg, Marsden, Montgomery \cite{Gimmsy1};%(1998)
+		 \\ $\cdots$
+		\end{itemize}
+	\end{block}
 \end{frame}
 
 % Source: 2021-CTU-interview.tex, item 5
@@ -631,119 +680,6 @@ have a natural interpretation as 2-plectic manifolds.
 
 }
 
-
-% Source: 2022-UCSC-interview.tex, item 3
-\begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
-	\begin{center}
-		$-$ \emph{multisymplectic means \textbf{going higher} in the degree of $\omega$} $-$
-	\end{center}
-	\vfill
-	\pause
-	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)} \cite{Cantrun2017}]
-		\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
-	\end{defblock}
-	%
-	\vfill
-	%
-	%
-	\pause
-	\begin{block}{Examples:}
-		\begin{itemize}
-			\item[$\bullet$] 1-plectic $=$ symplectic
-			\item[$\bullet$] Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
-			\item[$\bullet$] The multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.
-		\end{itemize}
-	\end{block}			 
-%
-	\pause
-	\begin{block}{Historical motivation}
-		Mechanics: geometrical foundations of \textit{(first-order)} field theories.
-		\begin{itemize}
-		 \item[•] Kijowski, W. Tulczyjew \cite{Kijowski1979}; %(1979)
-		 \item[•] Cariñena, Crampin, Ibort \cite{Carinena1991b};% (1991)
-		 \item[•] Gotay, Isenberg, Marsden, Montgomery \cite{Gimmsy1};%(1998)
-		 \\ $\cdots$
-		\end{itemize}
-	\end{block}
-\end{frame}
-
-% Source: supplementary-frames.tex, item 1
-\begin{frame}{Symplectic geometry}
-\begin{columns}[T]
-	\begin{column}{.50\linewidth}
-		\centering
-		\textit{ "geometric approach" to mechanics \dots}
-		%
-		\begin{columns}
-			\begin{column}{.50\linewidth}
-				\begin{center}
-					\includegraphics[width=0.8\linewidth]{Pictures/pendulum13}			
-				\end{center}
-			\end{column}	
-			\begin{column}{.50\linewidth}
-				\begin{center}
-					\includegraphics[width=0.45\linewidth]{Pictures/pendulum-phase-space}			
-				\end{center}
-			\end{column}	
-		\end{columns}
-		%
-		\begin{defblock}[Symplectic Manifold]
-			\includestandalone[width=0.95\textwidth]{Pictures/figure-sym}	
-		\end{defblock}
-		%
-		\begin{exblock}[$M = T^\ast Q$ is symplectic]
-			$\omega = d \theta $ with
-			$$ \left.\theta\right\vert_{(q,p)} (v) = p (\pi_\ast v) ~.$$
-		\end{exblock}
-	\end{column}
-	\vrule{}
-	\pause
-	\begin{column}{.50\linewidth}
-		\centering
-		\textit{ "algebraic approach" to mechanics \dots}
-		\vspace{1em}	
-		\begin{defblock}[Classical Observables]
-			Unital, associative, commutative algebra $C^\infty(M)$.
-		\end{defblock}
-		%
-		\vspace{1em}
-		\pause
-		\begin{defblock}[Hamiltonian vector fields]
-			$v_f \in \mathfrak{X}(M)$ such that:
-			$$\iota_{v_f} \omega = -df \quad \text{(exact)}$$ %$\in B^1(M)$
-			\small$v_f$ = \emph{Ham.v.f. pertaining to $f\in C^\infty(M)$}.
-		\end{defblock}
-		%
-		\begin{defblock}[Poisson Algebra of Observables]
-			$C^\infty(M)$ is a Poisson algebra with
-			$$\{f,g\} = \iota_{v_g} \iota_{v_f} \omega = \omega(v_f,v_g) ~.$$
-		\end{defblock}
-	\end{column}
-\end{columns}
-\end{frame}
-\note[itemize]{
-	\footnotesize
-
-	\item We work in the framework of multisymplectic geometry which is one of the possible generalizations of the well-established field of symplectic geometry.
-	
-	\item To recall what symplectic geometry is let me assume a particular point of view: mechanics.
-	\\
-	Idea:"
-	Symplectic geometry is a branch of differential geometry studying symplectic manifolds; it originated as a formalization of the mathematical apparatus of classical mechanics and geometric optics."{\href{https://ncatlab.org/nlab/show/symplectic+geometry}{nlab}}
-	
-	Namely, a sym. mfd. is the geometric structure encoding the phase space of conservative, ordinary, classical, mechanical systems.
-	
-	\item $\theta$ = \emph{tautological 1-form}.
-		$\theta$ evaluated at $p\in T^*Q$ in the fibre of $q\in Q$ and contracted with $v$ coincides with the form $p$ evaluated at $q$ and contracted with the push forward of $v$.
-	
-	\item We identify a special class of vector fields.
-		Out of them one can define a Lie bracket.
-	
-	\item Poisson is a Lie algebra with the extra property of compatibility with the associative product (Leibniz rule)
-}
-
-\section{Observables, gauge transformations and higher algebroids}
-
 % Source: 2023-UniTO-interview.tex, item 8
 % Source: 2025-UCSC-interview.tex, item 8
 % Source: 2025-UniMiB-interview.tex, item 5
@@ -840,139 +776,6 @@ have a natural interpretation as 2-plectic manifolds.
 	\end{columns}
 \end{frame}
 
-% Source: 2021-EIMI-interview.tex, item 9
-\begin{frame}{Diagram for gauge transformations in symplectic geometry}
-	%
-	\vfill
-	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
-	%
-	\begin{itemize}
-		\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-		\item<3-> ... and also a Lie Algebroid.
-		\item<4-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-		\item<5-> There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$;
-		\item<6-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-		\item<7-> There is a natural isomorphism in the Lie Alg.oids category,
-		\item<8-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ , \alert{the central square commutes!}.
-	\end{itemize}
-	%
-\end{frame}
-\note[itemize]{
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-}
-
-
-% Source: 2023-UniTO-interview.tex, item 11
-% Source: 2025-UCSC-interview.tex, item 16
-% Source: 2025-UniMiB-interview.tex, item 13
-% Source: 2026-Sapienza-interview.tex, item 13
-% Source: 2023-Sapienza-interview.tex, item 13
-% Source: 2023-UniMiB-interview.tex, item 13
-\begin{frame}{Observables Algebras in $n$-plectic geometry}
-	%
-	\alert{There are at least two competing notions of "observables" in multisym. geo. :}
-	%
-	\vspace{-1em}
-	\begin{columns}[T]
-		\pause
-		\setlength{\belowdisplayskip}{5pt}
-		\begin{column}{.50\linewidth}
-			%
-			\begin{thmblock}[Observables $L_\infty$-algebra]
-				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
-				\vspace{-.5em}
-				\begin{displaymath}
-					\lbrace \sigma_1, \sigma_2 \rbrace =			
-					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
-				\end{displaymath}			
-				can be "completed" to a \\ $L_\infty-algebra$.
-			\end{thmblock}
-			%
-			\pause
-			\begin{itemize}
-				\item[\cmark] Skew-symmetric;
-				\item[\xmark] multiplication of observables;
-				\item[\xmark] Jacobi equation;
-				%\\ \hspace*{4.25em} full-fledged Jacobi equation;
-				\item[\smark] Jacobi equation \emph{up to homotopies}.
-			\end{itemize}				
-		\end{column}	
-		%
-		\onslide<1->{\vrule{}}
-		%
-		\pause
-		\begin{column}{.50\linewidth}
-			\begin{thmblock}[Observables Leibniz algebra]
-				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
-				\vspace{-.5em}
-			\begin{displaymath}
-				\llbracket \sigma_1, \sigma_2 \rrbracket =
-				~ \mathcal{L}_{\vHam_1} \sigma_2
-				~.					
-			\end{displaymath}		
-				can be "completed" to a \\ DG-Leibniz algebra.
-			\end{thmblock}	
-			%
-			\pause
-			\begin{itemize}
-				\item[\xmark] Skew-symmetric;
-				\item[\xmark] multiplication of observables;
-				\item[\cmark] Jacobi equation;
-				\item[\smark] Skew-symmetric \emph{up to homotopies}.
-			\end{itemize}	
-		\end{column}	
-	\end{columns}
-	
-	\vfill
-	\pause
-	
-	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ What is the \emph{"correct"} notion of observables?}
-		\begin{itemize}
-			\item[\cmark] How does $Leib(M,\omega)$ in the previous pentagonal diagram?
-			\item[\smark] Does $L_\infty(M,\omega)$ relate with the $L_\infty$-extension of $Leib(M,\omega)$ provided by \cite{Lavau2020} ?
-			\item[\smark] Are they two different aspects of a third, more general, algebraic structure (e.g. \emph{weak $L_\infty$-algebras provided by \cite{Dehling2017})}
-		\end{itemize}
-	\end{probox}		
-	
-\end{frame}
-\note[itemize]{
- \item See \cite[\S 7.2]{Rogers2010} about the comparison of these two algebraic structures.
- \item Notice that the failure of skew-symmetricity is measured by
- \begin{align*}
- 	A(\sigma_1,\sigma_2) 
- 	=&~
- 	 2~\llbracket \sigma_1, \sigma_2\rrbracket +  \llbracket \sigma_2, \sigma_1\rrbracket
- 	 \\
- 	 =&~ d \circ\langle\sigma_1,\sigma_2\rangle_+
- \end{align*}
- (Compare with the \href{https://en.wikipedia.org/wiki/Courant_bracket\#Dorfman_bracket}{Dorfmann bracket}.)
- 
- \item Notice that the antisymmetrization of $\llbracket \cdot, \cdot \rrbracket$ equates $\lbrace \cdot,\cdot \rbrace$ modulo homotopy:
- \begin{align*}
-  \llbracket \sigma_1,\sigma_2 \rrbracket  \circ 	\mathcal{A}
-  =&~
-  \frac{\mathcal{L}_{\vHam_1}\sigma_2 - \mathcal{L}_{\vHam_2}\sigma_1}{2} 
-  \\
-  =&~ 
-  \frac{1}{2}( d (\iota_{\vHam_1}{\sigma_2} - \iota_{\vHam_2}{\sigma_1} )
-  +\frac{1}{2}(-\iota_{\vHam_1}\iota_{\vHam_2}\omega + \iota_{\vHam_2}\iota_{\vHam_1}\omega) 
-  \\
-  =&~
-  \lbrace \sigma_1, \sigma_2 \rbrace + d \circ \langle\sigma_1,\sigma_2\rangle_-
-  \\
-  =&~
-  [\sigma_1,\sigma_2]_\omega
- \end{align*}
- where the last bracket is given by the Vinogradov algebroid Binary bracket.
- \item GOALS: \textit{
-Explicitly construct a morphism, inside the category of Lie infinity algebras, between $L_\infty(M,\omega)$ and the \emph{$L_\infty$-extension} of $Leib(M,\omega)$.
-Discuss the functoriality of the two $L_\infty$-algebras considered above and the naturality of the sought morphism connecting each other.
-Construct a so-called \emph{weak $L_\infty$-algebra} structure encoding both $L_\infty(M,\omega)$ and $Leib(M,\omega)$.
-Compare the latter construction to other approaches to multisymplectic observables like \cite{Delgado2018b} and \cite{Herman2018a}.
-}
-}
-
 % Source: 2023-UniTO-interview.tex, item 17
 % Source: 2025-UCSC-interview.tex, item 21
 % Source: 2025-UniMiB-interview.tex, item 18
@@ -1004,127 +807,6 @@ Compare the latter construction to other approaches to multisymplectic observabl
 		%
 	\end{defblock}
   \end{frame}
-
-% Source: 2023-UniTO-interview.tex, item 34
-% Source: 2023-Sapienza-interview.tex, item 10
-% Source: 2023-UniMiB-interview.tex, item 10
-\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Selecta-honest}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				%
-				\centering
-				\textbf{Observables of multisymplectic manifolds\\ and higher Courant algebroids},
-				\\
-				\emph{AMM, Marco Zambon}; \href{https://arxiv.org/abs/2209.05836}{arxiv:2209.05836};\\
-				(Submitted to \emph{Selecta Mathematica}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		\vspace{1em}
-		
-		\includestandalone[width=.95\textwidth]{Pictures/frame-bigdiagram-k-plectic}
-		
-		\vfill
-	\tcbset{colback=white,
-		colbacktitle=white,
-		colframe=blue!70!black,
-		boxrule=1pt,
-		colupper=blue!70!black,
-		arc=15pt,
-		}
-	\onslide<5->{
-	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-		Thm: \cite{Miti2021}
-		\tcblower
-		\vspace{-.5em}
-		\begin{itemize}
-			\item[-]<.-|alert@.>
-				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
-			\item[-]<8-|alert@+> The central square commutes. 		\vspace{-.5em}
-		\end{itemize}
-	\end{tcolorbox}	}
-		
-		
-\end{frame}
-\note[itemize]{
-	\item Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-	\item 	Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 
-	\item Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-	\item {... and also a Lie Algebroid}.
-	\item A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-	\item Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-	\item There is a natural isomorphism in the Lie Alg.oids category,
-	\item Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-	\item Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
-	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
-	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
-}
-
-% Source: 2025-UCSC-interview.tex, item 13
-% Source: 2025-UniMiB-interview.tex, item 10
-\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover_CICM}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				%
-				\centering
-				\textbf{Observables of multisymplectic manifolds\\ and higher Courant algebroids},
-				\\
-				\emph{AMM, Marco Zambon}; \href{https://arxiv.org/abs/2209.05836}{arxiv:2209.05836};\\
-				(Appeared in \emph{Communications in Contemporary Mathematics}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		\vspace{1em}
-		
-		\includestandalone[width=.95\textwidth]{Pictures/frame-bigdiagram-k-plectic}
-		
-		\vfill
-	\tcbset{colback=white,
-		colbacktitle=white,
-		colframe=blue!70!black,
-		boxrule=1pt,
-		colupper=blue!70!black,
-		arc=15pt,
-		}
-	\onslide<5->{
-	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-		Thm: \cite{Miti2021}
-		\tcblower
-		\vspace{-.5em}
-		\begin{itemize}
-			\item[-]<.-|alert@.>
-				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
-			\item[-]<8-|alert@+> The central square commutes. 		\vspace{-.5em}
-		\end{itemize}
-	\end{tcolorbox}	}
-		
-		
-\end{frame}
-\note[itemize]{
-	\item Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-	\item 	Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 
-	\item Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-	\item {... and also a Lie Algebroid}.
-	\item A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-	\item Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-	\item There is a natural isomorphism in the Lie Alg.oids category,
-	\item Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-	\item Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
-	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
-	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
-}
 
 % Source: 2021-CTU-interview.tex, item 6
 % Source: 2022-UniBo-interview.tex, item 4
@@ -1187,124 +869,6 @@ Compare the latter construction to other approaches to multisymplectic observabl
   \item higher observables is Special instance of a more general object  called $L\-\infty$ Algebra...
  }
 
-% Source: 2021-CTU-interview.tex, item 10
-% Source: 2022-UniBo-interview.tex, item 8
-\begin{frame}[fragile]{Relation to higher Courant algebroids (Joint with M. Zambon)}
-	%
-	Consider $(M,\omega)$ \alert{symplectic mfd.}
-	\only<3-11>{ and \alert{prequantizable} ($S^1$-bundle $P$, connection $\theta$)}
-	\vfill
-	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
-	%
-	\begin{minipage}[t][2cm][t]{\textwidth}
-	\begin{itemize}
-		\only<1-6>{
-			\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-			\item<4-> .\alert<+>{... and also a Lie Algebroid}.
-			\item<5-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-		}
-		\only<7-11>{
-		\item<7-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-		\item<9-> There is a natural isomorphism in the Lie Alg.oids category,
-		\item<11-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
-		}
-		\item<12-> Neglect the prequantization...
-		\vspace{-1em} 
-			\begin{displaymath}
-				\begin{tikzcd}
-					\Psi~:&[-1em] C^{\infty}(M)_\omega \ar[r,"\Psi"]& \Gamma(TM\oplus \mathbb{R})_\omega
-					\\[-2em]
-					& f \ar[r,mapsto] & \binom{\mathscr{v}_f}{f}
-				\end{tikzcd}
-			\end{displaymath}
-	\end{itemize}
-	\end{minipage}
-	\vfill
-	\tcbset{colback=white,
-	colbacktitle=white,
-	colframe=red!70!black,
-	boxrule=1pt,
-	colupper=red!70!black,
-	arc=15pt,
-	}
-	\begin{minipage}[t][2cm][t]{\textwidth}
-	\only<6>{ 
-		\begin{tcolorbox}
-			There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$\\
-			\underline{independent from the prequantization $(P,\theta)$}.
-		\end{tcolorbox}
-	}
-	\only<11>{ 
-		\begin{tcolorbox}
-			\centering The central diagram commutes!
-		\end{tcolorbox}
-	}
-	\only<12>{
-		\begin{tcolorbox}	
-			\centering The central pentagon commutes!
-		\end{tcolorbox}	
-		
-	\begin{center}
-		\alert{
-		\faQuestionCircle \qquad
-			{What happens in the higher (n-plectic) case?}	
-		\qquad \faQuestionCircle		
-		}
-	\end{center}		
-		
-	}
-	\end{minipage}
-	%
-\end{frame}
-\note[itemize]{
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-}
-
-% Source: 2021-CTU-interview.tex, item 11
-% Source: 2022-UniBo-interview.tex, item 9
-\begin{frame}{Relation to higher Courant algebroids (Joint with M. Zambon)}
-	Consider now $\omega$ \alert{multisymplectic}
-	\vfill
-	%
-	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
-	%
-	\vfill
-	%
-	
-	\onslide<1->{
-	\begin{itemize}
-		\item<3-> Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
-		\item<4->  Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
-	\end{itemize}
-	
-	
-	}
-	\vfill
-	\tcbset{colback=white,
-		colbacktitle=white,
-		colframe=blue!70!black,
-		boxrule=1pt,
-		colupper=blue!70!black,
-		arc=15pt,
-		}
-	\onslide<5->{
-	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-		Thm: \cite{Miti2021}
-		\tcblower
-		\begin{itemize}
-			\item<.-|alert@.>
-				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
-			\item<8-|alert@+> The central square commutes.
-		\end{itemize}
-	\end{tcolorbox}	}
-	
-
-\end{frame}
-\note[itemize]{
-	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
-}
-
 % Source: 2021-EIMI-interview.tex, item 2
 \begin{frame}[fragile,t]{Lie $\infty$-algebra of Observables }
 	Consider $(M,\omega)$, $n$-plectic manifold,
@@ -1345,79 +909,54 @@ Compare the latter construction to other approaches to multisymplectic observabl
  	and the usual coefficient follows as $ (-)^{\frac{k(k-1)}{2}} = -\varsigma(k-1) = (-)^{k+1} \varsigma(k)$.
  }
 
-% Source: 2021-EIMI-interview.tex, item 10
-\begin{frame}{Higher versions (Joint work with M. Zambon)}
-	Consider now $\omega$ multisymplectic...
-	\vfill
-	%
-	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
+% Source: 2021-EIMI-interview.tex, item 9
+\begin{frame}{Diagram for gauge transformations in symplectic geometry}
 	%
 	\vfill
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
 	%
-	\onslide<9->
-	\textbf{Results:}
 	\begin{itemize}
-		\item[\CheckedBox] Diagram in the case $n=2$ (2-plectic manifolds and Courant algebroids)
-		\item[\CheckedBox] Transgression to the diagram $n=2$ to a symplectic commutative diagram on loops.
-		\item[\CheckedBox] Explicit construction of $\mathbf{\color{red!60!black}\rightarrow}$ when $k\leq 4$ and commutativity.
-		\item[$\square$] Explicit construction of $\mathbf{\color{red!60!black}\rightarrow}$ when $k\geq 5$.
+		\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
+		\item<3-> ... and also a Lie Algebroid.
+		\item<4-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
+		\item<5-> There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$;
+		\item<6-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
+		\item<7-> There is a natural isomorphism in the Lie Alg.oids category,
+		\item<8-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ , \alert{the central square commutes!}.
 	\end{itemize}
+	%
 \end{frame}
 \note[itemize]{
-	\item
+	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
+	\item Vertical maps are also known as \emph{Gauge transformations}
 }
 
-% Source: 2022-UniBo-interview.tex, item 12
-\begin{frame}[fragile]{Relation to higher Courant algebroids (Joint with M. Zambon)}
-
-\begin{displaymath}
-	\begin{tikzcd}
-		&
-		C^{\infty}(M)_\omega \ar[rr,dashed] \ar[dr,sloped,"\text{Preq}_\theta","\sim"']
-		&
-		&
-		\Gamma(TM\oplus\mathbb{R})_\omega \ar[dd,sloped,"\sim"]
-		\\
-		\mathfrak{g} \ar[ur,"J^\ast"]\ar[dr,"\tilde{J}^\ast"']
-		&
-		&
-		Q(P,\theta) \ar[ur,hook]\ar[dr,hook]
-		&
-		\\
-		&
-		C^{\infty}(M)_{\tilde{\omega}} \ar[rr,dashed] \ar[ur,sloped,"\text{Preq}_\theta"',"\sim"]
-		&
-		&
-		\Gamma(TM\oplus\mathbb{R})_{\tilde{\omega}}		
-	\end{tikzcd}
-\end{displaymath}
-
-
-\begin{displaymath}
-	\begin{tikzcd}
-		&
-		L_{\infty}(M,\omega) \ar[rr,dashed] 
-		&
-		&
-		L_\infty(E^n,\omega) \ar[dd,sloped,"\sim"]
-		\\
-		\mathfrak{g} \ar[ur,"(\tilde{f})"]\ar[dr,"(f)"']
-		&
-		&
-		\phantom{		Q(P,\theta)}
-		&
-		\\
-		&
-		L_{\infty}(M,\tilde{\omega}) \ar[rr,dashed] 
-		&
-		&
-		L_\infty(E^n,\tilde{\omega})	
-	\end{tikzcd}
-\end{displaymath}
-
+% Source: supplementary-frames.tex, item 5
+\begin{frame}{Geometry of symmetries}\label{frame:geometrysymmetries}
+	Basic mechanical structures are encoded in geometry. but there is another complementary geometrical property that's natural in physics: symmetry!
+	\begin{alertblock}{Upshot}
+		Continous symmetries are described by actions of a Lie group on $M$.
+	\end{alertblock}
+	\begin{block}{Noether}
+		Presence of symmetries $\quad \Rightarrow \quad$ existence of conserved quantities.
+	\end{block}	
+	\begin{block}{Key concept:}
+		Noether current are encoded in a \emph{moment map}  $\mu :M \rightarrow \mathfrak{g}^*$ (the dual of the comoment map $f$. 
+	\end{block}
+  \begin{columns}[T]
+   	\begin{column}{.6\textwidth}
+			\begin{block}{Symplectic reduction:}
+			\begin{itemize}
+				\item System dynamics should be restricted to level set of conserved observables in order to efficiently store dynamical properties.
+				\item Under certain assumptions, $\mu^{-1}( 0 )/G$ is a symplectic manifold with an "induced" symplectic structure.
+			\end{itemize}
+			\end{block}
+    \end{column}
+    \begin{column}{.4\textwidth}	
+			\includegraphics[width=\textwidth]{Pictures/Reduction} 
+  	\end{column}
+	\end{columns}			
 \end{frame}
-
-\section{Symmetries and homotopy comomentum maps}
 
 % Source: 2023-UniTO-interview.tex, item 9
 % Source: 2025-UCSC-interview.tex, item 9
@@ -1496,155 +1035,6 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	\end{columns}		
 \end{frame}
 
-% Source: 2023-UniTO-interview.tex, item 18
-% Source: 2025-UCSC-interview.tex, item 22
-% Source: 2025-UniMiB-interview.tex, item 19
-% Source: 2026-Sapienza-interview.tex, item 17
-% Source: 2022-UCSC-interview.tex, item 12
-% Source: 2023-Sapienza-interview.tex, item 19
-% Source: 2023-UniMiB-interview.tex, item 19
-\begin{frame}[fragile]{Homotopy comomentum maps}
-	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
-	\vfill
-	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)} \cite{Callies2016}]
-			\includestandalone{Pictures/frame-lifting}
-	\end{defblock}
-	\onslide<4->{
-	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
-			%
-			HCMM is a sequence of (graded-skew) multilinear maps:
-			\begin{displaymath}
-				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L^{1-k} \subseteq \Omega^{n-k}(M) 
-				~\big\vert~ 0\leq k \leq n+1  \big\rbrace
-			\end{displaymath}
-			\emph{fulfilling:}%\emph{such that:}
-			\begin{itemize}
-				\item<5-> $f_0 = 0 $, $f_{n+1} = 0$
-				\item<6-> $d f_k (p) = f_{k-1} (
-				\tikz[baseline,remember picture]{\node[rounded corners,
-                        fill=green!5,draw=green!30,anchor=base]            
-            			(target) {$\partial $ };
-            	}				
-				p)  - (-1)^{\frac{k(k+1)}{2}} \iota(v_p) \omega 
-				\qquad\scriptstyle \forall p \in \Lambda^k(\mathfrak{g}),\; \forall k=1,\dots n+1$
-			\end{itemize}
-		\onslide<7->{
-			\tikz[overlay,remember picture]
-			{
-				\node[rounded corners,
-	                 draw=green!30,anchor=base]            
-	            	 (base) at ($(current page.east)-(3,3)$) [rotate=-0,align=center] {\footnotesize{\hyperlink{frame:CE-complex}{\emph{Chevalley-Eilenberg boundary op.}}}};
-			}	
-		\begin{tikzpicture}[overlay,remember picture]
-	    	\path[->] (base.west) edge[bend right,green](target.north east);
-	    \end{tikzpicture}
-	    }
-	\end{lemblock}	
-	}
-	\vfill
-\end{frame}
-
-% Source: 2023-UniTO-interview.tex, item 33
-% Source: 2025-UCSC-interview.tex, item 12
-% Source: 2025-UniMiB-interview.tex, item 9
-% Source: 2023-Sapienza-interview.tex, item 9
-% Source: 2023-UniMiB-interview.tex, item 9
-\begin{frame}[t]{Compact multisymp. actions on spheres \small (J.w. L.Ryvkin)}
-		%
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\begin{center}
-					\textbf{Multisymplectic actions of compact Lie groups on spheres}, \\
-					\emph{AMM, Leonid Ryvkin}, \href{https://arxiv.org/abs/1906.08790}{arXiv:1906.08790};\\
-					(Appeared in \emph{Journal of Symplectic Geometry})	
-				\end{center}		
-			\end{column}		
-		\end{columns}				
-		\extrarule
-		\pause
-		\vspace{1em}
-		%
-		
-		Consider the multisymplectic manifold $(S^n,\omega)$ given by the $n$-dimensional sphere together with the standard volume.
-		\pause
-		
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-			}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Miti2019}
-			\tcblower
-			%
-			\centering
-			\vspace{-.5em}
-			Let $\vartheta:G\times S^n \to S^n$ be an effective, compact, multisymplectic action,
-				\begin{center}
-					\alert{$\vartheta$ admits HCMM $~\Leftrightarrow~$ $n$ is even or $\vartheta$ is not transitive}.
-				\end{center}
-			\vspace{-.5em}
-		\end{tcolorbox}	
-		%
-		\vfill
-		\pause
-	%
-	\begin{itemize}
-		\item[\CheckedBox]  Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form);
-		\item[\CheckedBox]  	Explicit construction for 
-	$SO(n)~\circlearrowleft~S^{n}$ and
-	$G_2~\circlearrowleft~(S^6,\phi)$;
-		\item[\CheckedBox]   Explicit expression for the first 2 components of HCMM for 
-			$SO(n+1)~\circlearrowleft~S^{n}$.
-		 %(Going higher can be set up as a computational problem. We sketched a prototype code in python.)
-	\end{itemize}	
-		
-\end{frame}
-
-% Source: 2021-CTU-interview.tex, item 7
-% Source: 2022-UniBo-interview.tex, item 5
-\begin{frame}[fragile]{Homotopy comomentum maps}
-	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
-	\vfill
-	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)}]
-		\ifHandout
-			\includestandalone{Pictures/figure-lifting}
-		\else
-			\includestandalone{Pictures/frame-lifting}
-		\fi					
-	\end{defblock}
-	\vfill
-	\onslide<4->{
-	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
-			%
-			HCMM is a sequence of (graded-skew) multilinear maps:
-			\begin{displaymath}
-				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L^{1-k} \subseteq \Omega^{n-k}(M) 
-				~\big\vert~ 0\leq k \leq n+1  \big\rbrace
-			\end{displaymath}
-			\emph{fulfilling:}%\emph{such that:}
-			\begin{itemize}
-				\item<5-> $f_0 = 0 $, $f_{n+1} = 0$
-				\item<6-> $d f_k (p) = f_{k-1} (\partial p)  - (-1)^{\frac{k(k+1)}{2}} \iota(v_p) \omega 
-				\qquad\scriptstyle \forall p \in \Lambda^k(\mathfrak{g}),\; \forall k=1,\dots n+1$
-			\end{itemize}
-		\end{lemblock}	
-	}
-
-\end{frame}
-\note[itemize]{
-	\item  An infinitesimal symmetry is a lie algebra morphism such that $\mathcal{L}_{v_x} \omega = 0 ~ \forall x \in \mathfrak{g}$.
-	\\ (It is also call an infinitesimal multisymplectic action and $v_x$ is the infinitesimal generator of the action, corresponding to $x \in \mathfrak g$.) 
-	\item Essentially, admitting a comoment maps mean that $v$ acts via Hamiltonian vector fields.
-	\item In mechanical terms, a moment map is a tool associated with a Hamiltonian action of a Lie group on a symplectic manifold, used to construct conserved quantities for the action.(see \ref{frame:HCMMandConserved} in appendix.
-}
-
 % Source: 2021-EIMI-interview.tex, item 3
 \begin{frame}{Comoment maps}
 	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  preserving the $n$-plectic form $\omega$,
@@ -1705,6 +1095,138 @@ Compare the latter construction to other approaches to multisymplectic observabl
 	
 }
 
+% Source: 2023-UniTO-interview.tex, item 18
+% Source: 2025-UCSC-interview.tex, item 22
+% Source: 2025-UniMiB-interview.tex, item 19
+% Source: 2026-Sapienza-interview.tex, item 17
+% Source: 2022-UCSC-interview.tex, item 12
+% Source: 2023-Sapienza-interview.tex, item 19
+% Source: 2023-UniMiB-interview.tex, item 19
+\begin{frame}[fragile]{Homotopy comomentum maps}
+	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
+	\vfill
+	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)} \cite{Callies2016}]
+			\includestandalone{Pictures/frame-lifting}
+	\end{defblock}
+	\onslide<4->{
+	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
+			%
+			HCMM is a sequence of (graded-skew) multilinear maps:
+			\begin{displaymath}
+				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L^{1-k} \subseteq \Omega^{n-k}(M) 
+				~\big\vert~ 0\leq k \leq n+1  \big\rbrace
+			\end{displaymath}
+			\emph{fulfilling:}%\emph{such that:}
+			\begin{itemize}
+				\item<5-> $f_0 = 0 $, $f_{n+1} = 0$
+				\item<6-> $d f_k (p) = f_{k-1} (
+				\tikz[baseline,remember picture]{\node[rounded corners,
+                        fill=green!5,draw=green!30,anchor=base]            
+            			(target) {$\partial $ };
+            	}				
+				p)  - (-1)^{\frac{k(k+1)}{2}} \iota(v_p) \omega 
+				\qquad\scriptstyle \forall p \in \Lambda^k(\mathfrak{g}),\; \forall k=1,\dots n+1$
+			\end{itemize}
+		\onslide<7->{
+			\tikz[overlay,remember picture]
+			{
+				\node[rounded corners,
+	                 draw=green!30,anchor=base]            
+	            	 (base) at ($(current page.east)-(3,3)$) [rotate=-0,align=center] {\footnotesize{\hyperlink{frame:CE-complex}{\emph{Chevalley-Eilenberg boundary op.}}}};
+			}	
+		\begin{tikzpicture}[overlay,remember picture]
+	    	\path[->] (base.west) edge[bend right,green](target.north east);
+	    \end{tikzpicture}
+	    }
+	\end{lemblock}	
+	}
+	\vfill
+\end{frame}
+
+% Source: 2021-CTU-interview.tex, item 7
+% Source: 2022-UniBo-interview.tex, item 5
+\begin{frame}[fragile]{Homotopy comomentum maps}
+	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
+	\vfill
+	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)}]
+		\ifHandout
+			\includestandalone{Pictures/figure-lifting}
+		\else
+			\includestandalone{Pictures/frame-lifting}
+		\fi					
+	\end{defblock}
+	\vfill
+	\onslide<4->{
+	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
+			%
+			HCMM is a sequence of (graded-skew) multilinear maps:
+			\begin{displaymath}
+				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L^{1-k} \subseteq \Omega^{n-k}(M) 
+				~\big\vert~ 0\leq k \leq n+1  \big\rbrace
+			\end{displaymath}
+			\emph{fulfilling:}%\emph{such that:}
+			\begin{itemize}
+				\item<5-> $f_0 = 0 $, $f_{n+1} = 0$
+				\item<6-> $d f_k (p) = f_{k-1} (\partial p)  - (-1)^{\frac{k(k+1)}{2}} \iota(v_p) \omega 
+				\qquad\scriptstyle \forall p \in \Lambda^k(\mathfrak{g}),\; \forall k=1,\dots n+1$
+			\end{itemize}
+		\end{lemblock}	
+	}
+
+\end{frame}
+\note[itemize]{
+	\item  An infinitesimal symmetry is a lie algebra morphism such that $\mathcal{L}_{v_x} \omega = 0 ~ \forall x \in \mathfrak{g}$.
+	\\ (It is also call an infinitesimal multisymplectic action and $v_x$ is the infinitesimal generator of the action, corresponding to $x \in \mathfrak g$.) 
+	\item Essentially, admitting a comoment maps mean that $v$ acts via Hamiltonian vector fields.
+	\item In mechanical terms, a moment map is a tool associated with a Hamiltonian action of a Lie group on a symplectic manifold, used to construct conserved quantities for the action.(see \ref{frame:HCMMandConserved} in appendix.
+}
+
+% Source: supplementary-frames.tex, item 4
+\begin{frame}[fragile,t]{Homotopy comoment map \emph{(Callies, Frégier, Rogers, Zambon)}}
+  	%
+		Consider a multisymplectic action $G \circlearrowright (M, \omega)$,
+		%
+		\begin{defblock}[Homotopy comoment map (HCMM)]				
+			Is a sequence of linear maps:
+			\begin{displaymath}
+				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L_{k-1} \subseteq \Omega^{n-k} 
+				\;\big\vert\; 0\leq k \leq n+1  \big\rbrace
+			\end{displaymath}
+			%
+			\includestandalone[width=0.95\textwidth]{Pictures/frame-hcmm}			
+			\emph{such that:}
+			\begin{itemize}
+				\item $f_0 = 0 $, $f_{n+1} = 0$ %(we have tacitly set $\Lambda^{-1}(M) = 0$)
+				\item<2-> $-f_{k-1} (\partial p) = d f_k (p) + \varsigma(k) \alpha^{(k)} \quad \forall (k=1,\dots n+1), \; \forall p \in \Lambda^k(\mathfrak{g})$
+			\end{itemize}
+		\end{defblock}
+		\begin{itemize}
+			\item \emph{Higher analogue} of the ordinary comoment map $f\colon \mathfrak{g}\rightarrow C^\infty(M)$.
+		\end{itemize}
+  \end{frame}
+  \note[itemize]{
+		\item Notice that a HCMM pertains to an "infinitesimal" action of ${\mathfrak g}$ on $M$ 
+			with ${\mathfrak g}$ being the Lie algebra of a generic Lie group $G$, 
+			acting on $M$ by $\omega$-preserving vector fields.
+		\item (Not.) $ p = \xi_1 \wedge \xi_2 \wedge \dots \wedge \xi_k$, 
+			then $v_p = v_1 \wedge v_2 \wedge \dots \wedge v_k$ 
+			where $v_i \equiv v_{\xi_i}$ are the fundamental vector fields associated to the action $G \circlearrowright M$.
+	%	\item (Notation) $\iota(v_p) \omega = \iota(v_k)\dots\iota(v_1) \omega$
+	%	\item $\varsigma(k) := - (-1)^{\frac{k(k+1)}{2}}$ 
+		\item (Recall) $\alpha^{(k)}:= \iota(v_p) \omega = \iota(v_k)\dots\iota(v_1) \omega$
+		\item $\partial \equiv \partial_k:  \Lambda^{k} {\mathfrak g} \to \Lambda^{k-1} {\mathfrak g}$  is the usual Eilenberg-Chevalley complex boundary operator (see appendix, pag: \ref{frame:CE-complex});
+		\item The definition tells us that the {\it closed} forms
+			$$\mu_k := f_{k-1} (\partial p) +  \varsigma(k) \iota(v_p) \omega 	$$
+			must actually be {\it exact}, with potential $-f_k(p)$.  	
+		\item The last equation tells us that an HCMM is not a chain complex morphism but is rather a chain complex homotopy between 0 and the multicontraction $\alpha$ (is a chain map by lemma 2.18 \cite{Ryvkin2016}).
+		\item An HCMM is a L-$\infty$ morphism 
+		$(f):\mathfrak(g)\rightarrow L(M)$ s.t. 
+		$d f_1(\xi) = -\iota_{v_\xi} \omega$.\\
+		\footnotesize{(Compare with the definition of ordinary comoment map: \\Lie algebra morphism 
+		$J:\mathfrak(g)\rightarrow C^\infty(M)$ s.t. $ d J(\xi) =  -\iota_{v_\xi} \omega$)}
+		
+  }
+
 % Source: 2021-EIMI-interview.tex, item 7
 \begin{frame}[fragile]{Cohomological obstruction to HCMM}
 A HCMM is a sequence of linear maps:
@@ -1764,235 +1286,434 @@ A comoment exists if and only if $[\vartheta^*\omega-\pi^*\omega]=0\in H^{n+1}(G
 	\item some more details in \ref{frame:cohomologicalproposition} of the appendix.
 }
 
-% Source: 2021-EIMI-interview.tex, item 8
-\begin{frame}[fragile]{Results (Joint work with L. Ryvkin)}
-	Let $G\times M\to M$ be a compact Lie group preserving a pre-multisymplectic form $\omega$.
-	\begin{itemize}
-		\item[\CheckedBox]  Proved, without resorting on a specific model, that if $[\omega]\in H^\bullet(M)$ lies in the image of $q^*:H^\bullet_G(M)\to H^\bullet(M)$, then $\vartheta$ admits a comoment.
-	\end{itemize}
-	%\noindent\makebox[\linewidth]{\rule{\paperwidth}{0.4pt}}
-	\pause
-	\vspace{1em}
-	Consider now $(M,\omega)$ to be a $n$-dimensional sphere together with the standard volume:
-	%
-			\begin{claimblock}
-				Let $\vartheta:G\times S^n \to S^n$ be an effective,compact multisymplectic action,
-				\begin{center}
-					$\vartheta$ admits HCMM $~\Leftrightarrow~$ $n$ is even or $\vartheta$ is not transitive.
-				\end{center}
-			\end{claimblock}
-	%
-	\begin{itemize}
-		\item[\CheckedBox]  	Explicit construction for 
-	$SO(n)~\circlearrowleft~S^{n}$ and
-	$G_2~\circlearrowleft~(S^6,\phi)$
-		\item[\CheckedBox]   Explicit expression for the first 2 components of HCMM for 
-			$SO(n+1)~\circlearrowleft~S^{n}$.
-		 (Going higher can be set up as a computational problem. We sketched a prototype code in python.)
-		 	\end{itemize}
-
-	\pause
-	\begin{center}
-		\includegraphics{beamericonarticle} 
-		\textbf{Multisymplectic actions of compact Lie groups on spheres},
-		\includegraphics{beamericonarticle} \\ 
-		\emph{AMM, Leonid Ryvkin}, \href{https://arxiv.org/abs/1906.08790}{arXiv:1906.08790};\\
-		(To appear in \emph{Journal of Symplectic Geometry})	
-	\end{center}		
-
-
+% Source: 2026-Sapienza-interview.tex, item 30
+\begin{frame}{1. Motivation: fields, symmetries, observables}
+\begin{columns}[T]
+  \begin{column}{0.57\textwidth}
+    \small
+    Classical field theory on curved spacetimes still lacks a framework that is simultaneously:
+    \begin{itemize}
+      \item \textbf{covariant}: no preferred time slicing;
+      \item \textbf{geometric}: close to symplectic mechanics;
+      \item \textbf{homotopical}: compatible with $L_\infty$-observables;
+      \item \textbf{local}: able to treat gauge and spacetime symmetries together.
+    \end{itemize}
+    \vspace{0.3em}
+    \textbf{MultiPlexus:} use $k$-plectic geometry, groupoids, homotopy momentum maps and reduction to close this gap.
+  \end{column}
+  \begin{column}{0.40\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{motivation-funnel}
+  \end{column}
+\end{columns}
+\takehome{One geometric language for fields, symmetries and observables.}
 \end{frame}
-\note[itemize]{
-	\item 	Let a compact Lie group $G$ act on a manifold $M$. Let $EG$ be a contractible space on which $G$ acts freely by $\vartheta^{EG}$. Then we define the equivariant cohomology of $M$ as $H^\bullet_G(M):=H^\bullet((M\times EG)/G)$, where $G$ acts on $M\times EG$ diagonally.
-
-	\item As $EG$ might not be a manifold, we have to interpret $H^\bullet(\cdot)$ as a suituable cohomology theory (e.g. singular cohomology with real coefficients) in the above definition.
-	
-	\item As $G$ is compact, when $\vartheta:G\times M\to M$ is a free action, we have $H_G^\bullet(M)=H^\bullet_{dR}(M/G)$. For a not necessarily free action $\vartheta$, we still have the following diagram
-	$$
-		G\times (M\times EG) \xrightarrow{\vartheta\times \vartheta^{EG}}
-		M\times EG \xrightarrow{q} (M\times EG)/G
-	$$
-	where $q$ is the projection to the orbits, which induces $q^*$ in cohomology.
-
-	\item We gave	an intrinsic proof of Theorem which does not depend on the choice of a model for equivariant cohomology. 
-	
-	\item	
-	Unlike the symplectic case, the converse statement does not hold in general. 
-	Even if a (pre-)multisymplectic action of $G$ on $(M,\omega)$ admits a comoment, $[\omega]$ does not need to come from an equivariant cocycle. 
-	
-	\item 	
-	First 2 component of HCMM for $SO(n+1)$ on $S^{n}$ (Going higher can be set up as a computational problem - we have a sketch of code in Python -, the first 2 component are easier due to the vanishing of the first two CE cohomology group of $G$)
+\note{
+Timing: 60 seconds.
+Open with the problem, not with definitions. In ordinary mechanics, geometry is very efficient: symplectic forms encode dynamics, observables and symmetries. For fields, especially on curved spacetimes, the analogous picture is fragmented. Stress that the project is not just abstract generalization: it tries to make covariance, observables and conservation laws part of one structure. Mention that the key words are multisymplectic geometry, groupoids and homotopy momentum maps, but keep them as signposts.
 }
 
-% Source: supplementary-frames.tex, item 4
-\begin{frame}[fragile,t]{Homotopy comoment map \emph{(Callies, Frégier, Rogers, Zambon)}}
-  	%
-		Consider a multisymplectic action $G \circlearrowright (M, \omega)$,
-		%
-		\begin{defblock}[Homotopy comoment map (HCMM)]				
-			Is a sequence of linear maps:
-			\begin{displaymath}
-				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L_{k-1} \subseteq \Omega^{n-k} 
-				\;\big\vert\; 0\leq k \leq n+1  \big\rbrace
-			\end{displaymath}
-			%
-			\includestandalone[width=0.95\textwidth]{Pictures/frame-hcmm}			
-			\emph{such that:}
-			\begin{itemize}
-				\item $f_0 = 0 $, $f_{n+1} = 0$ %(we have tacitly set $\Lambda^{-1}(M) = 0$)
-				\item<2-> $-f_{k-1} (\partial p) = d f_k (p) + \varsigma(k) \alpha^{(k)} \quad \forall (k=1,\dots n+1), \; \forall p \in \Lambda^k(\mathfrak{g})$
-			\end{itemize}
-		\end{defblock}
-		\begin{itemize}
-			\item \emph{Higher analogue} of the ordinary comoment map $f\colon \mathfrak{g}\rightarrow C^\infty(M)$.
-		\end{itemize}
-  \end{frame}
-  \note[itemize]{
-		\item Notice that a HCMM pertains to an "infinitesimal" action of ${\mathfrak g}$ on $M$ 
-			with ${\mathfrak g}$ being the Lie algebra of a generic Lie group $G$, 
-			acting on $M$ by $\omega$-preserving vector fields.
-		\item (Not.) $ p = \xi_1 \wedge \xi_2 \wedge \dots \wedge \xi_k$, 
-			then $v_p = v_1 \wedge v_2 \wedge \dots \wedge v_k$ 
-			where $v_i \equiv v_{\xi_i}$ are the fundamental vector fields associated to the action $G \circlearrowright M$.
-	%	\item (Notation) $\iota(v_p) \omega = \iota(v_k)\dots\iota(v_1) \omega$
-	%	\item $\varsigma(k) := - (-1)^{\frac{k(k+1)}{2}}$ 
-		\item (Recall) $\alpha^{(k)}:= \iota(v_p) \omega = \iota(v_k)\dots\iota(v_1) \omega$
-		\item $\partial \equiv \partial_k:  \Lambda^{k} {\mathfrak g} \to \Lambda^{k-1} {\mathfrak g}$  is the usual Eilenberg-Chevalley complex boundary operator (see appendix, pag: \ref{frame:CE-complex});
-		\item The definition tells us that the {\it closed} forms
-			$$\mu_k := f_{k-1} (\partial p) +  \varsigma(k) \iota(v_p) \omega 	$$
-			must actually be {\it exact}, with potential $-f_k(p)$.  	
-		\item The last equation tells us that an HCMM is not a chain complex morphism but is rather a chain complex homotopy between 0 and the multicontraction $\alpha$ (is a chain map by lemma 2.18 \cite{Ryvkin2016}).
-		\item An HCMM is a L-$\infty$ morphism 
-		$(f):\mathfrak(g)\rightarrow L(M)$ s.t. 
-		$d f_1(\xi) = -\iota_{v_\xi} \omega$.\\
-		\footnotesize{(Compare with the definition of ordinary comoment map: \\Lie algebra morphism 
-		$J:\mathfrak(g)\rightarrow C^\infty(M)$ s.t. $ d J(\xi) =  -\iota_{v_\xi} \omega$)}
-		
-  }
-
-% Source: supplementary-frames.tex, item 5
-\begin{frame}{Geometry of symmetries}\label{frame:geometrysymmetries}
-	Basic mechanical structures are encoded in geometry. but there is another complementary geometrical property that's natural in physics: symmetry!
-	\begin{alertblock}{Upshot}
-		Continous symmetries are described by actions of a Lie group on $M$.
-	\end{alertblock}
-	\begin{block}{Noether}
-		Presence of symmetries $\quad \Rightarrow \quad$ existence of conserved quantities.
-	\end{block}	
-	\begin{block}{Key concept:}
-		Noether current are encoded in a \emph{moment map}  $\mu :M \rightarrow \mathfrak{g}^*$ (the dual of the comoment map $f$. 
-	\end{block}
-  \begin{columns}[T]
-   	\begin{column}{.6\textwidth}
-			\begin{block}{Symplectic reduction:}
-			\begin{itemize}
-				\item System dynamics should be restricted to level set of conserved observables in order to efficiently store dynamical properties.
-				\item Under certain assumptions, $\mu^{-1}( 0 )/G$ is a symplectic manifold with an "induced" symplectic structure.
-			\end{itemize}
-			\end{block}
-    \end{column}
-    \begin{column}{.4\textwidth}	
-			\includegraphics[width=\textwidth]{Pictures/Reduction} 
-  	\end{column}
-	\end{columns}			
-\end{frame}
-
-% Source: supplementary-frames.tex, item 6
-\begin{frame}{Explicit Construction of the HCMM for $SDiff_0 \circlearrowright (\mathbb{R}^3,\nu)$}\label{frame:explicithcmm}
+% Source: 2023-UniTO-interview.tex, item 19
+% Source: 2025-UCSC-interview.tex, item 23
+% Source: 2025-UniMiB-interview.tex, item 20
+% Source: 2026-Sapienza-interview.tex, item 18
+% Source: 2021-CTU-interview.tex, item 12
+% Source: 2023-Sapienza-interview.tex, item 20
+% Source: 2023-UniMiB-interview.tex, item 20
+% Source: supplementary-frames.tex, item 2
+\begin{frame}[fragile]{MS geometry and classical field mechanics}
+		Consider a smooth manifold $Y$,
+		\begin{columns}
+			\hfill
+			\begin{column}{.5\linewidth}
+				\emph{Multicotangent bundle} $\bigwedge = \bigwedge^n T^\ast Y$\\
+				is naturally $n$-plectic
+			\end{column}
+			\begin{column}{.4\linewidth}
+				\[
+				\begin{tikzcd}
+					\Lambda \ar[d,"\pi"'] & T \Lambda \ar[d,"T \pi"] \ar[l] \\
+					Y								& T Y \ar[l]
+				\end{tikzcd}	
+				\]
+			\end{column}
+		\end{columns}
+	\pause
+	\begin{defblock}[Tautological $n$-form]
+		$\theta \in \Omega^n(\Lambda)$ such that:
+		\begin{displaymath}
+		\begin{split}
+			\left[ \iota_{u_1 \wedge \ldots \wedge u_n} \theta \right]_\eta 
+			&= \iota_{(T \pi)_\ast u_1 \wedge \ldots \wedge (T \pi)_\ast u_n} \eta \\
+			&= \iota_{u_1 \wedge \ldots \wedge u_n} \pi^\ast \eta 
+			\qquad \qquad \forall \eta \in \Lambda \, , \: \forall u_i \in T_\eta \Lambda 		
+		\end{split}
+		\end{displaymath}
+	\end{defblock}
+	\vfill
 	\begin{columns}
-		\begin{column}[c]{.5\linewidth}
-		  	\begin{itemize}
-		  		\item The observables are  $$L= \Omega^1_{\textrm{ham}}(\mathbb{R}^3)\oplus\Omega^0(\mathbb{R}^3)$$
-		  		\item HCMM consists of a pair of functions:
-					\begin{align*}
-						f_1 &\colon \mathfrak{g} \rightarrow \Omega^1_{\textrm{ham}}(\mathbb{R}^3) \\
-						f_2 &\colon \mathfrak{g}\wedge\mathfrak{g} \rightarrow C^\infty(\mathbb{R}^3)
-					\end{align*}	
-		  	\end{itemize}
-		\end{column}	
-	  	\hfill  	
-		\begin{column}[c]{.5\linewidth}
-  		\includestandalone[width=\textwidth]{Pictures/figure-euclid-trigger}
- 	 	\end{column}
- 	 \end{columns}
- 	\begin{columns}
-		\begin{column}[c]{.8\linewidth}
-		 	 \begin{itemize}
-				\item Satisfying the following system:
-					\begin{displaymath}
-						\begin{cases}
-							\textrm{d} f_1(\xi) = \iota_\xi \nu = -\alpha^1(\xi) \\
-							\textrm{d} f_2(\xi_1 \wedge \xi_2) = f_1\left([\xi_1,\xi_2]\right) - \iota_{\xi_2}\iota_{\xi_1} \nu 
-							 := \mu_2(\xi_1,\xi_2)\\
-							f_2\left(\partial \xi_1 \wedge \xi_2 \wedge \xi_3 \right) = \iota_{\xi_3}\iota_{\xi_2}\iota_{\xi_1} \nu
-						\end{cases}
-					\end{displaymath}
-				\item Results: 
-					\begin{align*}
-						f_1 &= \flat \circ {\rm curl}^{-1} \\
-						f_2 &= {\rm grad}^{-1} \circ \sharp \circ \mu_2  
-					\end{align*}	
-		 	 \end{itemize}
- 	 	\end{column}
-		\begin{column}[c]{.2\linewidth}
- 	 	\end{column}
- 	 \end{columns}
-  \end{frame}
-	\note[itemize]{
-		\tiny
-		\item On the left there is the part of the Chevalley-Eilemberg complex that interact with the L-$\infty$ algebra of observables.
-		\item On the right there is the whole de Rham complex of the manifold $M=\mathbb{R}^3$.
-		\item Even if only $\Omega^1$ and $\Omega^0$ take part in the definition of a $HCMM$, the Riemmanian structure determine a correspondence with the rest of the de Rham complex.
-		\item In order to give an HCMM for this action is necessary to give a solution of the system of 3 equations below.
-		\item Recall: $ 	\ast: \Omega^k \rightarrow \Omega^{n-k}$ where $\ast \sigma$ is defined as the unique form such
-		 that $ \omega \wedge \ast \sigma = \nu \lbrace \omega, \sigma \rbrace$ where 
-		 $\langle,\rangle$ is the inner product on forms induced by the metric.
-		\item Be aware of the sloppy notation: 
-						the inverse of vector calculus differential operators are to be thought as their green operators.(There is no unique inverse of the curl!)
-			Also, the second one, is the operation of taking a primitive $f_2={\rm d}^{-1} \circ \mu_2 $.
-		\item UPSHOT: 
-			\begin{itemize}
-				\item We described a natural example motivated by physics,( momenta are related to vortices $\Leftarrow$).
-				\item Transgression to loop spaces yields something already known in the context of fluid dynamics;		
-				\item exemplified the generaf phenomenon that multisymplectic manifolds appear to be a \alert{"finite dimensional"} object able to encode features of \alert{"infinite dimensional"} mechanical systems.
-			\end{itemize}
-	}
+		\begin{column}{.6\linewidth}
+			\begin{defblock}[Tautological (multisymplectic) (n+1)-form]
+				$$\omega := d \theta$$
+			\end{defblock}
+		\end{column}
+		\begin{column}{.4\linewidth}
+		 	\begin{claimblock}$\omega$ is not degenerate.\end{claimblock}	
+		\end{column}
+	\end{columns}	
+	\pause
+	\begin{keywordblock}
+		\begin{tabular}{|c|c|c|}
+			\hline 
+			point-particles mechanics & $\rightsquigarrow$ & classical fields mechanics \\
+			%(finite discrete DOF) & & (finite dimensional continuous DOF) \\
+			\hline 
+			symplectic & $\rightsquigarrow$ & multisymplectic \\ 
+			\hline 
+			Observables (Poisson) algebra & $\rightsquigarrow$ & Observables $L-\infty$ algebra
+			 \\ 
+			\hline 
+			Co-moment map & $\rightsquigarrow$ & Homotopy co-momentum map \\ 
+			\hline 
+		\end{tabular} 
+	\end{keywordblock}
 
-% Source: supplementary-frames.tex, item 10
-\begin{frame}[fragile]{Cohomological obstructions for compact groups}\label{frame:cohomologicalproposition}
-	Let $\vartheta:G\times M\to M$ be a compact Lie group acting on a pre-multisymplectic manifold, preserving the pre-multisymplectic form $\omega$. 
+	
+\end{frame}
+\note[itemize]{
+	\item This example is significant from the perspective of geometric classical field theory:
+		\begin{displaymath}
+			\frac{\text{classical mechanics}}{\text{symplectic geo.}} =
+			\frac{\text{classical field mechanics}}{\text{multisymplectic geo.}}
+		\end{displaymath}
+	\item Multicotangent bundle is the \emph{Higher analogue} of the cotangent bundle.
+	(but it is not yet the analogue of a \emph{phase space}.)
+\item The multiphase space is the sub-bundle of $n$-forms vanishing when contracted with 2 vertical fields.
+  	\item The reason why this sub-bundle has a particular role is that it can be proved to be isomorphic to a suitable dual of the first Jet bundle.
+  	\item For further details see Gotay et al. \href{https://arxiv.org/abs/physics/9801019}{arXiv:physics/9801019}. For a pictorial representation of all the structures involved in the geometric mechanics of I order classical field theories see appendix, pag: \ref{frame:Gimmsy}.
+}
+
+% Source: 2023-UniTO-interview.tex, item 20
+% Source: 2025-UCSC-interview.tex, item 24
+% Source: 2025-UniMiB-interview.tex, item 21
+% Source: 2026-Sapienza-interview.tex, item 19
+% Source: 2021-CTU-interview.tex, item 13
+% Source: 2023-Sapienza-interview.tex, item 21
+% Source: 2023-UniMiB-interview.tex, item 21
+\begin{frame}[fragile]{GIMMSY construction} \label{frame:Gimmsy}
+  		\includestandalone[width=0.90\textwidth]{Pictures/figure-ms-landscape}  	
+  \end{frame}
+  \note{}
+
+% Source: 2026-Sapienza-interview.tex, item 31
+\begin{frame}{1. The geometric setting}
+\begin{columns}[T]
+  \begin{column}{0.52\textwidth}
+    \small
+    Symplectic mechanics starts from
+    \[
+      (M,\omega),\qquad \omega\in\Omega^2(M),\quad d\omega=0.
+    \]
+    Multisymplectic field theory replaces this by
+    \[
+      \omega\in\Omega^{k+1}(J^rE),\qquad d\omega=0,
+    \]
+    where $J^rE$ is a finite-order jet bundle of fields.
+    \vspace{0.5em}
+    \begin{block}{What this buys us}
+      A finite-dimensional, covariant encoding of variational dynamics, currents and conservation laws.
+    \end{block}
+  \end{column}
+  \begin{column}{0.44\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{geometric-setting}
+  \end{column}
+\end{columns}
+\end{frame}
+\note{
+Timing: 60 seconds.
+This is the only slide where a definition is needed. Explain it by analogy: symplectic geometry is the language of mechanics; multisymplectic geometry is one natural language for fields. Avoid going into non-degeneracy or the variational bicomplex unless asked. Say that jet bundles are finite-dimensional spaces keeping track of fields and derivatives. The visual should convey ``geometry over spacetime''. End with the practical point: it packages dynamics and conservation laws covariantly.
+}
+
+% Source: 2023-UniTO-interview.tex, item 29
+% Source: 2025-UCSC-interview.tex, item 33
+% Source: 2025-UniMiB-interview.tex, item 30
+% Source: 2026-Sapienza-interview.tex, item 28
+% Source: 2023-Sapienza-interview.tex, item 30
+% Source: 2023-UniMiB-interview.tex, item 30
+\begin{frame}{Research proposal context: (multi)symplectic reduction}
+
+	\pause
+	\begin{thmblock}[Marsden-Weinstein reduction]
+		\vspace{-.4em}
+		\begin{tabular}{l p{12cm}}
+		    Given: & $(M,\omega)$ symplectic
+		    \\
+		    & $G\curvearrowright M$ symplectic with equivariant momap. $J:M\to \mathfrak{g}^*$
+		    \\[.2em]
+		    Assume: & $\mu \in \mathfrak{g}^*$ regular value of $J$ 
+		    \qquad\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)\hookrightarrow M$ smooth embedding)}
+		    \\
+			& $G_\mu\action J^{-1}(\mu)$ free and proper
+			\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)/G_\mu$ smooth manifold)}
+			\\[.4em]
+			Then: & $\exists!$ symplectic structure $\omega_\mu$ in $M_\mu:= J^{-1}(\mu)/G_\mu$ \\
+			& s.t. $\pi^\ast \omega_\mu = j^\ast \omega$ with $j:M_\mu \hookrightarrow M$ and $\pi:M\twoheadrightarrow M_\mu$
+		\end{tabular}
+		\vspace{-.4em}
+	\end{thmblock}
 	%
-	\begin{propblock}
-		[ $\exists$ (HCMM) $ 
-			~\Leftrightarrow~ 
-			\lbrack\vartheta^*\omega-\pi^*\omega\rbrack=0\in H^{n+1}(G\times M)$]
-		Based on the sequence of isomorphisms:
-		\begin{center}
-			\begin{tikzcd}
-	 			\Omega^\bullet(M,\vartheta) \ar[d,"\vartheta^\ast-\pi^\ast"] &\quad
-				 & H_\text{dR}(M) \ar[d,"\vartheta^\ast-\pi^\ast"]  
-				 & \lbrack \omega \rbrack \ar[d,mapsto]
-				 \\ 
-				 \Omega^\bullet(G\times M, r\times id) \ar["\cong",leftrightarrow]{d} &\quad
-				 & H_\text{dR}(G\times M) \ar[leftrightarrow,"\cong"]{d}[swap]{\text{\tiny (K\"unneth)}} 
-				 & \lbrack \vartheta^\ast \omega - \pi^\ast \omega \rbrack \ar[ddd,mapsto]
-				 \\ 
-				 \Omega^\bullet(G,r) \otimes \Omega^\bullet(M) \ar["\cong",leftrightarrow]{d}[swap]{} &\quad
-				 & H_\text{dR}(G) \otimes  H_\text{dR}(M) \ar[d,"\cong",leftrightarrow]
-				 \\ 
-				 \Lambda^\bullet \mathfrak{g}^* \otimes \Omega^\bullet(M)\ar["\cong",leftrightarrow]{d} &\quad
-				 & H_\text{CE}(\mathfrak{g}) \otimes  H_\text{dR}(M) 
-				 \ar["\cong",leftrightarrow]{d} & 
-				 \\
-				 C_\mathfrak{g}^\bullet \oplus ( \mathbb{R}\otimes \Omega^\bullet(M))&\quad 
-				 & H(C_\mathfrak{g}^\bullet)\oplus H_\text{dR}(M)
-				 & \lbrack \tilde{\omega}\rbrack
-			\end{tikzcd}
-		\end{center}						
-	\end{propblock}
+	\vfill
+	\pause
+	\begin{columns}
+		\begin{column}{0.40\textwidth}
+			\includegraphics[width=\textwidth]{Pictures/Reduction}
+		\end{column}	
+		
+		\begin{column}{0.6\textwidth}
+				\textbf{\color{UniGreen}In mechanics:}~~
+			it embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
+			\\
+			\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
+		\end{column}	
+	\end{columns}	
+
+
 \end{frame}
 
-\section{Hydrodynamics and knot theory}
+% Source: 2022-UCSC-interview.tex, item 8
+\begin{frame}{Research proposal context: (multi)symplectic reduction}
+	\textbf{\color{UniGreen}Symplectic reduction:}~~
+	Procedure associating to any (suitably regular) pair of symplectic manifold and Hamiltonian action another symplectic manifold of smaller dimension.
+	\vfill
+	\pause
+	\begin{thmblock}[Marsden-Weinstein reduction]
+		\vspace{-.4em}
+		\begin{tabular}{l p{12cm}}
+		    Given: & $(M,\omega)$ symplectic
+		    \\
+		    & $G\curvearrowright M$ symplectic with equivariant momap. $J:M\to \mathfrak{g}^*$
+		    \\[.2em]
+		    Assume: & $\mu \in \mathfrak{g}^*$ regular value of $J$ 
+		    \qquad\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)\hookrightarrow M$ smooth embedding)}
+		    \\
+			& $G_\mu\action J^{-1}(\mu)$ free and proper
+			\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)/G_\mu$ smooth manifold)}
+			\\[.4em]
+			Then: & $\exists!$ symplectic structure $\omega_\mu$ in $M_\mu:= J^{-1}(\mu)/G_\mu$ \\
+			& s.t. $\pi^\ast \omega_\mu = j^\ast \omega$ with $j:M_\mu \hookrightarrow M$ and $\pi:M\twoheadrightarrow M_\mu$
+		\end{tabular}
+		\vspace{-.4em}
+	\end{thmblock}
+	%
+	\vfill
+	\pause
+	\begin{columns}
+		\begin{column}{0.40\textwidth}
+			\includegraphics[width=\textwidth]{Pictures/LessigReduction-pic}
+		\end{column}	
+		
+		\begin{column}{0.6\textwidth}
+				\textbf{\color{UniGreen}In mechanics:}~~
+			it embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
+			\\
+			\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
+		\end{column}	
+	\end{columns}	
+
+
+\end{frame}
+
+\section{Results}
+
+% Source: 2025-UCSC-interview.tex, item 10
+% Source: 2025-UniMiB-interview.tex, item 7
+% Source: 2023-Sapienza-interview.tex, item 7
+\begin{frame}[t]{Outline}
+			\tableofcontents[currentsection,currentsubsection]
+			
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=gray!1,draw=gray!30,anchor=base]
+            	 (base) at ($(current page.north east)-(3.5,3.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{esposizione dei contributi ritenuti più significativi}}};
+		}	
+
+	\end{frame}
+
+% Source: 2023-UniTO-interview.tex, item 4
+\begin{frame}[shrink]{Selected Results}
+		
+		\begin{columns}
+			\begin{column}[T]{0.2\textwidth}
+				\centering
+				\onslide<1->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
+				}
+			\end{column}		
+			\begin{column}[T]{0.8\textwidth}
+				\begin{itemize}
+					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics \small( ideal fluid configurations as Lie algebra action)
+					\item[-] Relations with \emph{knot theory} \small (hydrodinamics interpretation: links as concentrated vortices).
+				\end{itemize}
+			\end{column}		
+		\end{columns}	
+		
+		\vspace{.5em}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+				\onslide<2->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
+				}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\begin{itemize}
+					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form).
+					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
+				\end{itemize}
+			\end{column}		
+		\end{columns}		
+		
+		\vspace{.5em}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+				\onslide<3->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Selecta-honest}}
+				}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\begin{itemize}
+					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
+					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				
+				\end{itemize}	
+			\end{column}		
+		\end{columns}
+
+		\vspace{.5em}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+				\onslide<4->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-PJM-honest}}
+				}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\begin{itemize}
+					\item<4->[-] A purely algebraic reduction scheme for multisymplectic manifolds w.r.t. possibly singular constraints sets.
+					\item<4->[-] Implying a new reduction scheme on symplectic manifolds. 
+				\end{itemize}	
+			\end{column}		
+		\end{columns}
+
+
+\end{frame}
+
+% Source: 2021-CTU-interview.tex, item 3
+\begin{frame}{Results}
+		\vspace{1em}
+		
+		\begin{columns}
+			\begin{column}[T]{0.3\textwidth}
+				\centering
+				\onslide<1->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
+				}
+			\end{column}		
+			\begin{column}[T]{0.7\textwidth}
+				\begin{itemize}
+					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics ( ideal fluid configurations as Lie algebra action)
+					\item[-] Relations with \emph{knot theory} (hydrodinamics interpretation: links as concentrated vortices).
+				\end{itemize}
+			\end{column}		
+		\end{columns}	
+		
+		\vspace{1em}
+		\begin{columns}[T]
+			\begin{column}{0.3\textwidth}
+				\centering
+				\onslide<2->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
+				}
+			\end{column}		
+			\begin{column}{0.7\textwidth}
+				\begin{itemize}
+					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form.
+					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
+				\end{itemize}
+			\end{column}		
+		\end{columns}		
+		
+		\vspace{1em}
+		\begin{columns}[T]
+			\begin{column}{0.3\textwidth}
+				\centering
+				\onslide<3->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Thesis}}
+				}
+			\end{column}		
+			\begin{column}{0.7\textwidth}
+				\begin{itemize}
+					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
+					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				\end{itemize}	
+			\end{column}		
+		\end{columns}
+		\vfill
+\end{frame}
+
+% Source: 2022-UCSC-interview.tex, item 6
+\begin{frame}{Results}
+		\vspace{1em}
+		
+		\begin{columns}
+			\begin{column}[T]{0.3\textwidth}
+				\centering
+				\onslide<1->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
+				}
+			\end{column}		
+			\begin{column}[T]{0.7\textwidth}
+				\begin{itemize}
+					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics ( ideal fluid configurations as Lie algebra action)
+					\item[-] Relations with \emph{knot theory} (hydrodinamics interpretation: links as concentrated vortices).
+				\end{itemize}
+			\end{column}		
+		\end{columns}	
+		
+		\vspace{1em}
+		\begin{columns}[T]
+			\begin{column}{0.3\textwidth}
+				\centering
+				\onslide<2->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
+				}
+			\end{column}		
+			\begin{column}{0.7\textwidth}
+				\begin{itemize}
+					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form).
+					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
+				\end{itemize}
+			\end{column}		
+		\end{columns}		
+		
+		\vspace{1em}
+		\begin{columns}[T]
+			\begin{column}{0.3\textwidth}
+				\centering
+				\onslide<3->{
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Thesis}}
+				}
+			\end{column}		
+			\begin{column}{0.7\textwidth}
+				\begin{itemize}
+					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
+					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				
+				\end{itemize}	
+			\end{column}		
+		\end{columns}
+		\vfill
+\end{frame}
 
 % Source: 2023-UniTO-interview.tex, item 32
 % Source: 2025-UCSC-interview.tex, item 11
@@ -2276,6 +1997,67 @@ A comoment exists if and only if $[\vartheta^*\omega-\pi^*\omega]=0\in H^{n+1}(G
 	\item Notation: $\ast = $ and $\sharp = $ are respectively the Hodge operator and the Riemannian sharp operator pertaining to the standard metric in $\mathbb{R}^3$.	
   }
 
+% Source: supplementary-frames.tex, item 6
+\begin{frame}{Explicit Construction of the HCMM for $SDiff_0 \circlearrowright (\mathbb{R}^3,\nu)$}\label{frame:explicithcmm}
+	\begin{columns}
+		\begin{column}[c]{.5\linewidth}
+		  	\begin{itemize}
+		  		\item The observables are  $$L= \Omega^1_{\textrm{ham}}(\mathbb{R}^3)\oplus\Omega^0(\mathbb{R}^3)$$
+		  		\item HCMM consists of a pair of functions:
+					\begin{align*}
+						f_1 &\colon \mathfrak{g} \rightarrow \Omega^1_{\textrm{ham}}(\mathbb{R}^3) \\
+						f_2 &\colon \mathfrak{g}\wedge\mathfrak{g} \rightarrow C^\infty(\mathbb{R}^3)
+					\end{align*}	
+		  	\end{itemize}
+		\end{column}	
+	  	\hfill  	
+		\begin{column}[c]{.5\linewidth}
+  		\includestandalone[width=\textwidth]{Pictures/figure-euclid-trigger}
+ 	 	\end{column}
+ 	 \end{columns}
+ 	\begin{columns}
+		\begin{column}[c]{.8\linewidth}
+		 	 \begin{itemize}
+				\item Satisfying the following system:
+					\begin{displaymath}
+						\begin{cases}
+							\textrm{d} f_1(\xi) = \iota_\xi \nu = -\alpha^1(\xi) \\
+							\textrm{d} f_2(\xi_1 \wedge \xi_2) = f_1\left([\xi_1,\xi_2]\right) - \iota_{\xi_2}\iota_{\xi_1} \nu 
+							 := \mu_2(\xi_1,\xi_2)\\
+							f_2\left(\partial \xi_1 \wedge \xi_2 \wedge \xi_3 \right) = \iota_{\xi_3}\iota_{\xi_2}\iota_{\xi_1} \nu
+						\end{cases}
+					\end{displaymath}
+				\item Results: 
+					\begin{align*}
+						f_1 &= \flat \circ {\rm curl}^{-1} \\
+						f_2 &= {\rm grad}^{-1} \circ \sharp \circ \mu_2  
+					\end{align*}	
+		 	 \end{itemize}
+ 	 	\end{column}
+		\begin{column}[c]{.2\linewidth}
+ 	 	\end{column}
+ 	 \end{columns}
+  \end{frame}
+	\note[itemize]{
+		\tiny
+		\item On the left there is the part of the Chevalley-Eilemberg complex that interact with the L-$\infty$ algebra of observables.
+		\item On the right there is the whole de Rham complex of the manifold $M=\mathbb{R}^3$.
+		\item Even if only $\Omega^1$ and $\Omega^0$ take part in the definition of a $HCMM$, the Riemmanian structure determine a correspondence with the rest of the de Rham complex.
+		\item In order to give an HCMM for this action is necessary to give a solution of the system of 3 equations below.
+		\item Recall: $ 	\ast: \Omega^k \rightarrow \Omega^{n-k}$ where $\ast \sigma$ is defined as the unique form such
+		 that $ \omega \wedge \ast \sigma = \nu \lbrace \omega, \sigma \rbrace$ where 
+		 $\langle,\rangle$ is the inner product on forms induced by the metric.
+		\item Be aware of the sloppy notation: 
+						the inverse of vector calculus differential operators are to be thought as their green operators.(There is no unique inverse of the curl!)
+			Also, the second one, is the operation of taking a primitive $f_2={\rm d}^{-1} \circ \mu_2 $.
+		\item UPSHOT: 
+			\begin{itemize}
+				\item We described a natural example motivated by physics,( momenta are related to vortices $\Leftarrow$).
+				\item Transgression to loop spaces yields something already known in the context of fluid dynamics;		
+				\item exemplified the generaf phenomenon that multisymplectic manifolds appear to be a \alert{"finite dimensional"} object able to encode features of \alert{"infinite dimensional"} mechanical systems.
+			\end{itemize}
+	}
+
 % Source: 2021-EIMI-interview.tex, item 6
 \begin{frame}[fragile]{Results (joint work with M. Spera)}
 	\begin{itemize}[<+->]%[<alert@+>]
@@ -2527,362 +2309,648 @@ $$
 	\end{displaymath}
 }
 
-\section{Classical field theory and covariant phase space}
-
-% Source: 2023-UniTO-interview.tex, item 12
-% Source: 2025-UCSC-interview.tex, item 17
-% Source: 2025-UniMiB-interview.tex, item 14
-% Source: 2026-Sapienza-interview.tex, item 14
-% Source: 2023-Sapienza-interview.tex, item 14
-\begin{frame}{$L_\infty$-observables and the Covariant Phase Space}
+% Source: 2023-UniTO-interview.tex, item 33
+% Source: 2025-UCSC-interview.tex, item 12
+% Source: 2025-UniMiB-interview.tex, item 9
+% Source: 2023-Sapienza-interview.tex, item 9
+% Source: 2023-UniMiB-interview.tex, item 9
+\begin{frame}[t]{Compact multisymp. actions on spheres \small (J.w. L.Ryvkin)}
+		%
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\begin{center}
+					\textbf{Multisymplectic actions of compact Lie groups on spheres}, \\
+					\emph{AMM, Leonid Ryvkin}, \href{https://arxiv.org/abs/1906.08790}{arXiv:1906.08790};\\
+					(Appeared in \emph{Journal of Symplectic Geometry})	
+				\end{center}		
+			\end{column}		
+		\end{columns}				
+		\extrarule
+		\pause
+		\vspace{1em}
+		%
+		
+		Consider the multisymplectic manifold $(S^n,\omega)$ given by the $n$-dimensional sphere together with the standard volume.
+		\pause
+		
+		\tcbset{colback=white,
+			colbacktitle=white,
+			colframe=blue!70!black,
+			boxrule=1pt,
+			colupper=blue!70!black,
+			arc=15pt,
+			}
+		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+			Thm: \cite{Miti2019}
+			\tcblower
+			%
+			\centering
+			\vspace{-.5em}
+			Let $\vartheta:G\times S^n \to S^n$ be an effective, compact, multisymplectic action,
+				\begin{center}
+					\alert{$\vartheta$ admits HCMM $~\Leftrightarrow~$ $n$ is even or $\vartheta$ is not transitive}.
+				\end{center}
+			\vspace{-.5em}
+		\end{tcolorbox}	
+		%
+		\vfill
+		\pause
 	%
-	\begin{columns}
-		%
-		\begin{column}{.50\linewidth}
-			\begin{center}
-				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
-			\end{center}
-		\end{column}
-		%
-		\begin{column}{.50\linewidth}
-			\begin{itemize}
-				\item[•] Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
-				\item[•]<2-> $\mathcal{L}$ determines  
-					\begin{itemize}
-						\item[(a)] a multisymplectic structure on $J^1 E$,
-						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}
-						\onslide<2->{\footnote{Suppose E-L operator being \emph{formally integrable}}};
-					\end{itemize}
-				\item[•]<3-> two different candidates for the role of \emph{physical observables}:
-					\begin{itemize}
-						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
-						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
-					\end{itemize}																
-			\end{itemize}
-		\end{column}
-		%
-	\end{columns}
+	\begin{itemize}
+		\item[\CheckedBox]  Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form);
+		\item[\CheckedBox]  	Explicit construction for 
+	$SO(n)~\circlearrowleft~S^{n}$ and
+	$G_2~\circlearrowleft~(S^6,\phi)$;
+		\item[\CheckedBox]   Explicit expression for the first 2 components of HCMM for 
+			$SO(n+1)~\circlearrowleft~S^{n}$.
+		 %(Going higher can be set up as a computational problem. We sketched a prototype code in python.)
+	\end{itemize}	
+		
+\end{frame}
+
+% Source: 2021-EIMI-interview.tex, item 8
+\begin{frame}[fragile]{Results (Joint work with L. Ryvkin)}
+	Let $G\times M\to M$ be a compact Lie group preserving a pre-multisymplectic form $\omega$.
+	\begin{itemize}
+		\item[\CheckedBox]  Proved, without resorting on a specific model, that if $[\omega]\in H^\bullet(M)$ lies in the image of $q^*:H^\bullet_G(M)\to H^\bullet(M)$, then $\vartheta$ admits a comoment.
+	\end{itemize}
+	%\noindent\makebox[\linewidth]{\rule{\paperwidth}{0.4pt}}
+	\pause
+	\vspace{1em}
+	Consider now $(M,\omega)$ to be a $n$-dimensional sphere together with the standard volume:
+	%
+			\begin{claimblock}
+				Let $\vartheta:G\times S^n \to S^n$ be an effective,compact multisymplectic action,
+				\begin{center}
+					$\vartheta$ admits HCMM $~\Leftrightarrow~$ $n$ is even or $\vartheta$ is not transitive.
+				\end{center}
+			\end{claimblock}
+	%
+	\begin{itemize}
+		\item[\CheckedBox]  	Explicit construction for 
+	$SO(n)~\circlearrowleft~S^{n}$ and
+	$G_2~\circlearrowleft~(S^6,\phi)$
+		\item[\CheckedBox]   Explicit expression for the first 2 components of HCMM for 
+			$SO(n+1)~\circlearrowleft~S^{n}$.
+		 (Going higher can be set up as a computational problem. We sketched a prototype code in python.)
+		 	\end{itemize}
+
+	\pause
+	\begin{center}
+		\includegraphics{beamericonarticle} 
+		\textbf{Multisymplectic actions of compact Lie groups on spheres},
+		\includegraphics{beamericonarticle} \\ 
+		\emph{AMM, Leonid Ryvkin}, \href{https://arxiv.org/abs/1906.08790}{arXiv:1906.08790};\\
+		(To appear in \emph{Journal of Symplectic Geometry})	
+	\end{center}		
+
+
+\end{frame}
+\note[itemize]{
+	\item 	Let a compact Lie group $G$ act on a manifold $M$. Let $EG$ be a contractible space on which $G$ acts freely by $\vartheta^{EG}$. Then we define the equivariant cohomology of $M$ as $H^\bullet_G(M):=H^\bullet((M\times EG)/G)$, where $G$ acts on $M\times EG$ diagonally.
+
+	\item As $EG$ might not be a manifold, we have to interpret $H^\bullet(\cdot)$ as a suituable cohomology theory (e.g. singular cohomology with real coefficients) in the above definition.
+	
+	\item As $G$ is compact, when $\vartheta:G\times M\to M$ is a free action, we have $H_G^\bullet(M)=H^\bullet_{dR}(M/G)$. For a not necessarily free action $\vartheta$, we still have the following diagram
+	$$
+		G\times (M\times EG) \xrightarrow{\vartheta\times \vartheta^{EG}}
+		M\times EG \xrightarrow{q} (M\times EG)/G
+	$$
+	where $q$ is the projection to the orbits, which induces $q^*$ in cohomology.
+
+	\item We gave	an intrinsic proof of Theorem which does not depend on the choice of a model for equivariant cohomology. 
+	
+	\item	
+	Unlike the symplectic case, the converse statement does not hold in general. 
+	Even if a (pre-)multisymplectic action of $G$ on $(M,\omega)$ admits a comoment, $[\omega]$ does not need to come from an equivariant cocycle. 
+	
+	\item 	
+	First 2 component of HCMM for $SO(n+1)$ on $S^{n}$ (Going higher can be set up as a computational problem - we have a sketch of code in Python -, the first 2 component are easier due to the vanishing of the first two CE cohomology group of $G$)
+}
+
+% Source: supplementary-frames.tex, item 10
+\begin{frame}[fragile]{Cohomological obstructions for compact groups}\label{frame:cohomologicalproposition}
+	Let $\vartheta:G\times M\to M$ be a compact Lie group acting on a pre-multisymplectic manifold, preserving the pre-multisymplectic form $\omega$. 
+	%
+	\begin{propblock}
+		[ $\exists$ (HCMM) $ 
+			~\Leftrightarrow~ 
+			\lbrack\vartheta^*\omega-\pi^*\omega\rbrack=0\in H^{n+1}(G\times M)$]
+		Based on the sequence of isomorphisms:
+		\begin{center}
+			\begin{tikzcd}
+	 			\Omega^\bullet(M,\vartheta) \ar[d,"\vartheta^\ast-\pi^\ast"] &\quad
+				 & H_\text{dR}(M) \ar[d,"\vartheta^\ast-\pi^\ast"]  
+				 & \lbrack \omega \rbrack \ar[d,mapsto]
+				 \\ 
+				 \Omega^\bullet(G\times M, r\times id) \ar["\cong",leftrightarrow]{d} &\quad
+				 & H_\text{dR}(G\times M) \ar[leftrightarrow,"\cong"]{d}[swap]{\text{\tiny (K\"unneth)}} 
+				 & \lbrack \vartheta^\ast \omega - \pi^\ast \omega \rbrack \ar[ddd,mapsto]
+				 \\ 
+				 \Omega^\bullet(G,r) \otimes \Omega^\bullet(M) \ar["\cong",leftrightarrow]{d}[swap]{} &\quad
+				 & H_\text{dR}(G) \otimes  H_\text{dR}(M) \ar[d,"\cong",leftrightarrow]
+				 \\ 
+				 \Lambda^\bullet \mathfrak{g}^* \otimes \Omega^\bullet(M)\ar["\cong",leftrightarrow]{d} &\quad
+				 & H_\text{CE}(\mathfrak{g}) \otimes  H_\text{dR}(M) 
+				 \ar["\cong",leftrightarrow]{d} & 
+				 \\
+				 C_\mathfrak{g}^\bullet \oplus ( \mathbb{R}\otimes \Omega^\bullet(M))&\quad 
+				 & H(C_\mathfrak{g}^\bullet)\oplus H_\text{dR}(M)
+				 & \lbrack \tilde{\omega}\rbrack
+			\end{tikzcd}
+		\end{center}						
+	\end{propblock}
+\end{frame}
+
+% Source: 2023-UniTO-interview.tex, item 34
+% Source: 2023-Sapienza-interview.tex, item 10
+% Source: 2023-UniMiB-interview.tex, item 10
+\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Selecta-honest}}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				%
+				\centering
+				\textbf{Observables of multisymplectic manifolds\\ and higher Courant algebroids},
+				\\
+				\emph{AMM, Marco Zambon}; \href{https://arxiv.org/abs/2209.05836}{arxiv:2209.05836};\\
+				(Submitted to \emph{Selecta Mathematica}.)	
+			\end{column}		
+		\end{columns}
+		\extrarule
+		\vspace{1em}
+		
+		\includestandalone[width=.95\textwidth]{Pictures/frame-bigdiagram-k-plectic}
+		
+		\vfill
+	\tcbset{colback=white,
+		colbacktitle=white,
+		colframe=blue!70!black,
+		boxrule=1pt,
+		colupper=blue!70!black,
+		arc=15pt,
+		}
+	\onslide<5->{
+	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+		Thm: \cite{Miti2021}
+		\tcblower
+		\vspace{-.5em}
+		\begin{itemize}
+			\item[-]<.-|alert@.>
+				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
+			\item[-]<8-|alert@+> The central square commutes. 		\vspace{-.5em}
+		\end{itemize}
+	\end{tcolorbox}	}
+		
+		
+\end{frame}
+\note[itemize]{
+	\item Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
+	\item 	Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 
+	\item Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
+	\item {... and also a Lie Algebroid}.
+	\item A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
+	\item Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
+	\item There is a natural isomorphism in the Lie Alg.oids category,
+	\item Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
+	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
+	\item Vertical maps are also known as \emph{Gauge transformations}
+	\item Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
+	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
+	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
+}
+
+% Source: 2025-UCSC-interview.tex, item 13
+% Source: 2025-UniMiB-interview.tex, item 10
+\begin{frame}[t]{Multisymp. observables and Vinogradov algebroids \small (Jw. M.Zambon)}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover_CICM}}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				%
+				\centering
+				\textbf{Observables of multisymplectic manifolds\\ and higher Courant algebroids},
+				\\
+				\emph{AMM, Marco Zambon}; \href{https://arxiv.org/abs/2209.05836}{arxiv:2209.05836};\\
+				(Appeared in \emph{Communications in Contemporary Mathematics}.)	
+			\end{column}		
+		\end{columns}
+		\extrarule
+		\vspace{1em}
+		
+		\includestandalone[width=.95\textwidth]{Pictures/frame-bigdiagram-k-plectic}
+		
+		\vfill
+	\tcbset{colback=white,
+		colbacktitle=white,
+		colframe=blue!70!black,
+		boxrule=1pt,
+		colupper=blue!70!black,
+		arc=15pt,
+		}
+	\onslide<5->{
+	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+		Thm: \cite{Miti2021}
+		\tcblower
+		\vspace{-.5em}
+		\begin{itemize}
+			\item[-]<.-|alert@.>
+				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
+			\item[-]<8-|alert@+> The central square commutes. 		\vspace{-.5em}
+		\end{itemize}
+	\end{tcolorbox}	}
+		
+		
+\end{frame}
+\note[itemize]{
+	\item Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
+	\item 	Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 
+	\item Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
+	\item {... and also a Lie Algebroid}.
+	\item A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
+	\item Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
+	\item There is a natural isomorphism in the Lie Alg.oids category,
+	\item Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
+	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
+	\item Vertical maps are also known as \emph{Gauge transformations}
+	\item Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
+	\item Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
+	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
+}
+
+% Source: 2021-CTU-interview.tex, item 10
+% Source: 2022-UniBo-interview.tex, item 8
+\begin{frame}[fragile]{Relation to higher Courant algebroids (Joint with M. Zambon)}
+	%
+	Consider $(M,\omega)$ \alert{symplectic mfd.}
+	\only<3-11>{ and \alert{prequantizable} ($S^1$-bundle $P$, connection $\theta$)}
+	\vfill
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
+	%
+	\begin{minipage}[t][2cm][t]{\textwidth}
+	\begin{itemize}
+		\only<1-6>{
+			\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
+			\item<4-> .\alert<+>{... and also a Lie Algebroid}.
+			\item<5-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
+		}
+		\only<7-11>{
+		\item<7-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
+		\item<9-> There is a natural isomorphism in the Lie Alg.oids category,
+		\item<11-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ ...
+		}
+		\item<12-> Neglect the prequantization...
+		\vspace{-1em} 
+			\begin{displaymath}
+				\begin{tikzcd}
+					\Psi~:&[-1em] C^{\infty}(M)_\omega \ar[r,"\Psi"]& \Gamma(TM\oplus \mathbb{R})_\omega
+					\\[-2em]
+					& f \ar[r,mapsto] & \binom{\mathscr{v}_f}{f}
+				\end{tikzcd}
+			\end{displaymath}
+	\end{itemize}
+	\end{minipage}
+	\vfill
+	\tcbset{colback=white,
+	colbacktitle=white,
+	colframe=red!70!black,
+	boxrule=1pt,
+	colupper=red!70!black,
+	arc=15pt,
+	}
+	\begin{minipage}[t][2cm][t]{\textwidth}
+	\only<6>{ 
+		\begin{tcolorbox}
+			There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$\\
+			\underline{independent from the prequantization $(P,\theta)$}.
+		\end{tcolorbox}
+	}
+	\only<11>{ 
+		\begin{tcolorbox}
+			\centering The central diagram commutes!
+		\end{tcolorbox}
+	}
+	\only<12>{
+		\begin{tcolorbox}	
+			\centering The central pentagon commutes!
+		\end{tcolorbox}	
+		
+	\begin{center}
+		\alert{
+		\faQuestionCircle \qquad
+			{What happens in the higher (n-plectic) case?}	
+		\qquad \faQuestionCircle		
+		}
+	\end{center}		
+		
+	}
+	\end{minipage}
+	%
+\end{frame}
+\note[itemize]{
+	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
+	\item Vertical maps are also known as \emph{Gauge transformations}
+}
+
+% Source: 2021-CTU-interview.tex, item 11
+% Source: 2022-UniBo-interview.tex, item 9
+\begin{frame}{Relation to higher Courant algebroids (Joint with M. Zambon)}
+	Consider now $\omega$ \alert{multisymplectic}
+	\vfill
+	%
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
 	%
 	\vfill
 	%
-	\onslide<4->{
-		\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How to mechanically interpret the previous notion of multisym. observables?}
-			\begin{itemize}
-				\item[\smark] Application to \emph{Multisymplectic PDEs}?
-				\item[\smark] Third actor: the \emph{Space of initial datas}.
-				\item[\smark] Compatibility of moment maps wrt. lifts of a group action $G \curvearrowright M$ on the base manifold to $J^\infty E$ and the field configuration space $\Gamma(E)$.
-				\item[\smark] Is it possible to the latter setting the geometric \cite{Blacker2020} and algebraic \cite{Blacker2022} reduction procedures in terms of the so-called \emph{homotopy zero-locus} \cite{Bernardy2022}?
-			\end{itemize}
-		\end{probox}			
-	}
 	
+	\onslide<1->{
+	\begin{itemize}
+		\item<3-> Higher analogue of the Courant algebroid $\rightsquigarrow$ \emph{Vinogradov algebroid} $\mathbb{T}M =(TM\oplus\bigwedge^{k-1}T^\ast M)$
+		\item<4->  Vin. alg.oids are $NQ$-manifolds, there's associated $L_\infty$-algebra
+	\end{itemize}
+	
+	
+	}
+	\vfill
+	\tcbset{colback=white,
+		colbacktitle=white,
+		colframe=blue!70!black,
+		boxrule=1pt,
+		colupper=blue!70!black,
+		arc=15pt,
+		}
+	\onslide<5->{
+	\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+		Thm: \cite{Miti2021}
+		\tcblower
+		\begin{itemize}
+			\item<.-|alert@.>
+				There is an embedding of $L_\infty$-algebras  $L_\infty(M,\omega)\hookrightarrow L_{\infty}(\mathbb{T}M,\omega)$.
+			\item<8-|alert@+> The central square commutes.
+		\end{itemize}
+	\end{tcolorbox}	}
+	
+
 \end{frame}
 \note[itemize]{
-	\item the two framework yields different candidates to the role of \emph{physical observable}:
-	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
-
+	\item Our results can be seen as a tiny step toward  undestanding the analogue of prequantization in the setting of multisymplectic geometry (hence field theory).
 }
 
-% Source: 2023-UniTO-interview.tex, item 19
-% Source: 2025-UCSC-interview.tex, item 23
-% Source: 2025-UniMiB-interview.tex, item 20
-% Source: 2026-Sapienza-interview.tex, item 18
-% Source: 2021-CTU-interview.tex, item 12
-% Source: 2023-Sapienza-interview.tex, item 20
-% Source: 2023-UniMiB-interview.tex, item 20
-% Source: supplementary-frames.tex, item 2
-\begin{frame}[fragile]{MS geometry and classical field mechanics}
-		Consider a smooth manifold $Y$,
+% Source: 2021-EIMI-interview.tex, item 10
+\begin{frame}{Higher versions (Joint work with M. Zambon)}
+	Consider now $\omega$ multisymplectic...
+	\vfill
+	%
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
+	%
+	\vfill
+	%
+	\onslide<9->
+	\textbf{Results:}
+	\begin{itemize}
+		\item[\CheckedBox] Diagram in the case $n=2$ (2-plectic manifolds and Courant algebroids)
+		\item[\CheckedBox] Transgression to the diagram $n=2$ to a symplectic commutative diagram on loops.
+		\item[\CheckedBox] Explicit construction of $\mathbf{\color{red!60!black}\rightarrow}$ when $k\leq 4$ and commutativity.
+		\item[$\square$] Explicit construction of $\mathbf{\color{red!60!black}\rightarrow}$ when $k\geq 5$.
+	\end{itemize}
+\end{frame}
+\note[itemize]{
+	\item
+}
+
+% Source: 2022-UniBo-interview.tex, item 12
+\begin{frame}[fragile]{Relation to higher Courant algebroids (Joint with M. Zambon)}
+
+\begin{displaymath}
+	\begin{tikzcd}
+		&
+		C^{\infty}(M)_\omega \ar[rr,dashed] \ar[dr,sloped,"\text{Preq}_\theta","\sim"']
+		&
+		&
+		\Gamma(TM\oplus\mathbb{R})_\omega \ar[dd,sloped,"\sim"]
+		\\
+		\mathfrak{g} \ar[ur,"J^\ast"]\ar[dr,"\tilde{J}^\ast"']
+		&
+		&
+		Q(P,\theta) \ar[ur,hook]\ar[dr,hook]
+		&
+		\\
+		&
+		C^{\infty}(M)_{\tilde{\omega}} \ar[rr,dashed] \ar[ur,sloped,"\text{Preq}_\theta"',"\sim"]
+		&
+		&
+		\Gamma(TM\oplus\mathbb{R})_{\tilde{\omega}}		
+	\end{tikzcd}
+\end{displaymath}
+
+
+\begin{displaymath}
+	\begin{tikzcd}
+		&
+		L_{\infty}(M,\omega) \ar[rr,dashed] 
+		&
+		&
+		L_\infty(E^n,\omega) \ar[dd,sloped,"\sim"]
+		\\
+		\mathfrak{g} \ar[ur,"(\tilde{f})"]\ar[dr,"(f)"']
+		&
+		&
+		\phantom{		Q(P,\theta)}
+		&
+		\\
+		&
+		L_{\infty}(M,\tilde{\omega}) \ar[rr,dashed] 
+		&
+		&
+		L_\infty(E^n,\tilde{\omega})	
+	\end{tikzcd}
+\end{displaymath}
+
+\end{frame}
+
+% Source: 2023-UniTO-interview.tex, item 35
+% Source: 2023-Sapienza-interview.tex, item 11
+% Source: 2023-UniMiB-interview.tex, item 11
+\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
+	%
+	\tikzstyle{every picture}+=[remember picture]
+	%
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-PJM-honest}}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\centering
+				\textbf{Reduction of $L_\infty$-algebras of observables\\ on multisymplectic manifolds},
+				\\
+				\emph{Casey Blacker, AMM, Leonid Ryvkin}; \href{https://arxiv.org/abs/2206.03137}{arxiv:2206.03137};\\
+				(Submitted to \emph{Pacific Journal of Mathematics}.)	
+			\end{column}		
+		\end{columns}
+		\extrarule
+		
+		\vfill
+		%
+		\begin{itemize}
+			\item \cite{Blacker2020}: multisymplectic analogue of MWM reduction.
+			\item What about the non regular case? \quad \alert{Observables reduction}
+		\end{itemize}		
+		\vfill
+		\pause
+		
+		\tcbset{colback=white,
+			colbacktitle=white,
+			colframe=blue!70!black,
+			boxrule=1pt,
+			colupper=blue!70!black,
+			arc=15pt,
+		}
+		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+			Thm: \cite{Blacker2022}
+			\tcblower
+			
+				Let $\g\curvearrowright M$ be a preserving  $\omega$  ($k$-plectic form) and $N\subset M$.\\[2pt]
+
+		The \emph{reduced observables}  $L_\infty$-algebra is
 		\begin{columns}
-			\hfill
-			\begin{column}{.5\linewidth}
-				\emph{Multicotangent bundle} $\bigwedge = \bigwedge^n T^\ast Y$\\
-				is naturally $n$-plectic
+			\begin{column}{.80\linewidth}
+			 	\begin{displaymath}
+			 		\Ham_\infty(M,\omega)_N = 
+			 		\frac{
+			 			\tikz[baseline]{
+			 				\node[fill=orange!20, ellipse, anchor=base] (t1) 
+			 				{$ \Ham_\infty(M,\omega)_{[N]}$};}
+			 		}{
+			 			\tikz[baseline]{
+			 				\node[fill=blue!20, ellipse,anchor=base] (t2)
+			 				{$I_{\Ham_\infty}(N)$};
+			 			}
+			 		}
+			 		~.
+			 	\end{displaymath}
 			\end{column}
-			\begin{column}{.4\linewidth}
-				\[
-				\begin{tikzcd}
-					\Lambda \ar[d,"\pi"'] & T \Lambda \ar[d,"T \pi"] \ar[l] \\
-					Y								& T Y \ar[l]
-				\end{tikzcd}	
-				\]
+			\begin{column}{.3\linewidth}
+								\tikz[baseline]{
+		            				\node[draw=orange!40,anchor=base,text width=.95\linewidth] (s1)
+		            				{obs. \textbf{reducible}\\ along $N$,};
+								}
+				\\[4pt]
+								\tikz[baseline]{
+		            				\node[draw=blue!40,anchor=base,text width=.95\linewidth] (s2)
+		            				{obs. \textbf{vanishing}\\ along $N$.};
+								}
 			\end{column}
 		\end{columns}
-	\pause
-	\begin{defblock}[Tautological $n$-form]
-		$\theta \in \Omega^n(\Lambda)$ such that:
-		\begin{displaymath}
-		\begin{split}
-			\left[ \iota_{u_1 \wedge \ldots \wedge u_n} \theta \right]_\eta 
-			&= \iota_{(T \pi)_\ast u_1 \wedge \ldots \wedge (T \pi)_\ast u_n} \eta \\
-			&= \iota_{u_1 \wedge \ldots \wedge u_n} \pi^\ast \eta 
-			\qquad \qquad \forall \eta \in \Lambda \, , \: \forall u_i \in T_\eta \Lambda 		
-		\end{split}
-		\end{displaymath}
-	\end{defblock}
-	\vfill
-	\begin{columns}
-		\begin{column}{.6\linewidth}
-			\begin{defblock}[Tautological (multisymplectic) (n+1)-form]
-				$$\omega := d \theta$$
-			\end{defblock}
-		\end{column}
-		\begin{column}{.4\linewidth}
-		 	\begin{claimblock}$\omega$ is not degenerate.\end{claimblock}	
-		\end{column}
-	\end{columns}	
-	\pause
-	\begin{keywordblock}
-		\begin{tabular}{|c|c|c|}
-			\hline 
-			point-particles mechanics & $\rightsquigarrow$ & classical fields mechanics \\
-			%(finite discrete DOF) & & (finite dimensional continuous DOF) \\
-			\hline 
-			symplectic & $\rightsquigarrow$ & multisymplectic \\ 
-			\hline 
-			Observables (Poisson) algebra & $\rightsquigarrow$ & Observables $L-\infty$ algebra
-			 \\ 
-			\hline 
-			Co-moment map & $\rightsquigarrow$ & Homotopy co-momentum map \\ 
-			\hline 
-		\end{tabular} 
-	\end{keywordblock}
 
-	
+			
+			
+
+			
+		\end{tcolorbox}	
+		
+	\begin{tikzpicture}[overlay]
+        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
+        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
+	\end{tikzpicture}
+		
 \end{frame}
-\note[itemize]{
-	\item This example is significant from the perspective of geometric classical field theory:
-		\begin{displaymath}
-			\frac{\text{classical mechanics}}{\text{symplectic geo.}} =
-			\frac{\text{classical field mechanics}}{\text{multisymplectic geo.}}
-		\end{displaymath}
-	\item Multicotangent bundle is the \emph{Higher analogue} of the cotangent bundle.
-	(but it is not yet the analogue of a \emph{phase space}.)
-\item The multiphase space is the sub-bundle of $n$-forms vanishing when contracted with 2 vertical fields.
-  	\item The reason why this sub-bundle has a particular role is that it can be proved to be isomorphic to a suitable dual of the first Jet bundle.
-  	\item For further details see Gotay et al. \href{https://arxiv.org/abs/physics/9801019}{arXiv:physics/9801019}. For a pictorial representation of all the structures involved in the geometric mechanics of I order classical field theories see appendix, pag: \ref{frame:Gimmsy}.
-}
 
-% Source: 2023-UniTO-interview.tex, item 20
-% Source: 2025-UCSC-interview.tex, item 24
-% Source: 2025-UniMiB-interview.tex, item 21
-% Source: 2026-Sapienza-interview.tex, item 19
-% Source: 2021-CTU-interview.tex, item 13
-% Source: 2023-Sapienza-interview.tex, item 21
-% Source: 2023-UniMiB-interview.tex, item 21
-\begin{frame}[fragile]{GIMMSY construction} \label{frame:Gimmsy}
-  		\includestandalone[width=0.90\textwidth]{Pictures/figure-ms-landscape}  	
-  \end{frame}
-  \note{}
-
-% Source: 2026-Sapienza-interview.tex, item 30
-\begin{frame}{1. Motivation: fields, symmetries, observables}
-\begin{columns}[T]
-  \begin{column}{0.57\textwidth}
-    \small
-    Classical field theory on curved spacetimes still lacks a framework that is simultaneously:
-    \begin{itemize}
-      \item \textbf{covariant}: no preferred time slicing;
-      \item \textbf{geometric}: close to symplectic mechanics;
-      \item \textbf{homotopical}: compatible with $L_\infty$-observables;
-      \item \textbf{local}: able to treat gauge and spacetime symmetries together.
-    \end{itemize}
-    \vspace{0.3em}
-    \textbf{MultiPlexus:} use $k$-plectic geometry, groupoids, homotopy momentum maps and reduction to close this gap.
-  \end{column}
-  \begin{column}{0.40\textwidth}
-    \centering
-    \includegraphics[width=\linewidth]{motivation-funnel}
-  \end{column}
-\end{columns}
-\takehome{One geometric language for fields, symmetries and observables.}
-\end{frame}
-\note{
-Timing: 60 seconds.
-Open with the problem, not with definitions. In ordinary mechanics, geometry is very efficient: symplectic forms encode dynamics, observables and symmetries. For fields, especially on curved spacetimes, the analogous picture is fragmented. Stress that the project is not just abstract generalization: it tries to make covariance, observables and conservation laws part of one structure. Mention that the key words are multisymplectic geometry, groupoids and homotopy momentum maps, but keep them as signposts.
-}
-
-% Source: 2026-Sapienza-interview.tex, item 32
-\begin{frame}{1. The missing symmetry object}
-\begin{columns}[T]
-  \begin{column}{0.49\textwidth}
-    \small
-    Multisymplectic geometry already gives:
-    \begin{itemize}
-      \item $L_\infty$-algebras of observables;
-      \item homotopy momentum maps;
-      \item covariant Noether-type structures.
-    \end{itemize}
-    \vspace{0.3em}
-    \begin{alertblock}{Problem}
-      On curved spacetimes, global Poincare symmetry is replaced by local symmetry data.
-    \end{alertblock}
-    \textbf{Proposal:} use Lie groupoids as the symmetry objects acting on multisymplectic field data.
-  \end{column}
-  \begin{column}{0.47\textwidth}
-    \centering
-    \includegraphics[width=0.84\linewidth]{observables-linfty}
-    \vspace{0.4em}
-    \includegraphics[width=\linewidth]{groupoid-covariance}
-  \end{column}
-\end{columns}
-\takehome{Groupoids interpolate between global symmetries and local gauge symmetries.}
-\end{frame}
-\note{
-Timing: 75 seconds.
-Here the narrative becomes specific. Say: I already have tools for observables and homotopy moment maps, but standard symmetry actions are too rigid for curved spacetimes. The Poincare group works globally in Minkowski space; on a curved spacetime the right structure should remember local frames, local transformations and gauge-like behavior. This is exactly the role of Lie groupoids. The committee does not need technical definitions: use the slogan ``a groupoid is a symmetry structure whose transformations depend on the point''. End by saying this is the selected 12-month focus because it is both self-contained and strategic for ERC.
-}
-
-% Source: 2021-EIMI-interview.tex, item 12
-\begin{frame}{Open questions on covariant observables (Preliminary)}
+% Source: 2025-UCSC-interview.tex, item 14
+% Source: 2025-UniMiB-interview.tex, item 11
+\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
 	%
-	\begin{columns}
-		%
-		\begin{column}{.50\linewidth}
-			\begin{center}
-				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
-			\end{center}
-		\end{column}
-		%
-		\begin{column}{.50\linewidth}
-			\begin{itemize}
-				\item Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
-				\item<2-> $\mathcal{L}$ determines  
-					\begin{itemize}
-						\item[(a)] a multisymplectic structure on $J^1 E$,
-						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}\footnote{Suppose E-L operator being \emph{formally integrable}};
-					\end{itemize}
-				\item<3-> two different candidates for the role of \emph{physical observables}:
-					\begin{itemize}
-						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
-						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
-					\end{itemize}
-				\item<4-> Questions:
-					\begin{itemize}
-						\item[-] What is their mutual relationship?
-						\item[-] Application to \emph{Multisymplectic PDEs}?
-						\item[-] Third actor: the \emph{Space of initial datas}.
-					\end{itemize}																		
-			\end{itemize}
-		\end{column}
-		%
-	\end{columns}
-\end{frame}
-\note[itemize]{
-	\item the two framework yields different candidates to the role of \emph{physical observable}:
-	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
-
-}
-
-% Source: 2023-UniMiB-interview.tex, item 14
-\begin{frame}{Open questions on covariant observables (Preliminary)}
+	\tikzstyle{every picture}+=[remember picture]
 	%
-	\begin{columns}
+		\begin{columns}[T]
+			\begin{column}{0.2\textwidth}
+				\centering
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Sigma}}
+			\end{column}		
+			\begin{column}{0.8\textwidth}
+				\centering
+				\textbf{Reduction of $L_\infty$-algebras of observables\\ on multisymplectic manifolds},
+				\\
+				\emph{Casey Blacker, AMM, Leonid Ryvkin}; \href{https://arxiv.org/abs/2206.03137}{arxiv:2206.03137};\\
+				(Appeared in \emph{SIGMA}.)	
+			\end{column}		
+		\end{columns}
+		\extrarule
+		
+		\vfill
 		%
-		\begin{column}{.50\linewidth}
-			\begin{center}
-				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
-			\end{center}
-		\end{column}
-		%
-		\begin{column}{.50\linewidth}
-			\begin{itemize}
-				\item[•] Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
-				\item[•]<2-> $\mathcal{L}$ determines  
-					\begin{itemize}
-						\item[(a)] a multisymplectic structure on $J^1 E$,
-						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}
-						\onslide<2->{\footnote{Suppose E-L operator being \emph{formally integrable}}};
-					\end{itemize}
-				\item[•]<3-> two different candidates for the role of \emph{physical observables}:
-					\begin{itemize}
-						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
-						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
-					\end{itemize}																
-			\end{itemize}
-		\end{column}
-		%
-	\end{columns}
-	%
-	\vfill
-	%
-	\onslide<4->{
-		\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How to mechanically interpret the previous notion of multisym. observables?}
-			\begin{itemize}
-				\item[\smark] Application to \emph{Multisymplectic PDEs}?
-				\item[\smark] Third actor: the \emph{Space of initial datas}.
-				\item[\smark] Compatibility of moment maps wrt. lifts of a group action $G \curvearrowright M$ on the base manifold to $J^\infty E$ and the field configuration space $\Gamma(E)$.
-				\item[\smark] Is it possible to the latter setting the geometric \cite{Blacker2020} and algebraic \cite{Blacker2022} reduction procedures in terms of the so-called \emph{homotopy zero-locus} \cite{Bernardy2022}?
-			\end{itemize}
-		\end{probox}			
-	}
-	
-\end{frame}
-\note[itemize]{
-	\item the two framework yields different candidates to the role of \emph{physical observable}:
-	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
-
-}
-
-\section{Reduction and prequantization}
-
-% Source: 2023-UniTO-interview.tex, item 13
-% Source: 2025-UCSC-interview.tex, item 18
-% Source: 2025-UniMiB-interview.tex, item 15
-% Source: 2026-Sapienza-interview.tex, item 15
-% Source: 2023-Sapienza-interview.tex, item 15
-% Source: 2023-UniMiB-interview.tex, item 15
-\begin{frame}{Multicotangent bundle reduction}
-	\textbf{\color{UniGreen}Symplectic reduction:}~~
-	 Procedure associating to any (suitably regular) pair of symplectic manifold and Hamiltonian action another symplectic manifold of smaller dimension.
-	\vfill
-	\pause
-
-	\begin{columns}
-		\begin{column}{0.65\textwidth}
-				\textbf{\color{UniGreen}Cotangent reduction:}~~
-				\\- given $G\action Q$ free and proper
-				\\- lift $G\action T^\ast Q$ Hamiltonian with moment map $f$
-				\\- then $$ \frac{f^{-1}(0)}{G}\cong T^\ast(\frac{Q}{G})~.$$
-		\end{column}	
-		%
-		\begin{column}{0.350\textwidth}
-			\includegraphics[width=\textwidth]{Pictures/Reduction}
-		\end{column}	
-		%		
-	\end{columns}	
-	\vfill
-	\pause
-	%
-	
-			\alert{ The	\emph{multicotangent bundle} $\wedge^n T^\ast Q$ 	is naturally $n$-plectic wrt the differential of the \emph{tautological $n$-form} $\theta$ }
-				\tiny \color{gray}
-				(given by: $\theta \big\vert_\eta (u_1,\dots u_n) =  \pi^\ast \theta (u_1,\dots u_n)$)
-				
-	
-	%
-	\vfill
-	\pause
-	%
-	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How the cotangent reduction results extends to the multisymplectic framework?}
 		\begin{itemize}
+			\item \cite{Blacker2020}: multisymplectic analogue of MWM reduction.
+			\item What about the non regular case? \quad \alert{Observables reduction}
+		\end{itemize}		
+		\vfill
+		\pause
+		
+		\tcbset{colback=white,
+			colbacktitle=white,
+			colframe=blue!70!black,
+			boxrule=1pt,
+			colupper=blue!70!black,
+			arc=15pt,
+		}
+		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
+			Thm: \cite{Blacker2022}
+			\tcblower
+			
+				Let $\g\curvearrowright M$ be a preserving  $\omega$  ($k$-plectic form) and $N\subset M$.\\[2pt]
 
-			\item[\smark] higher analogue of \emph{cotangent reduction} theorems?
-			\item[\cmark] MS. geometry stemmed from a geometric formulation of classical field theories, procede through examples: 
-			\item[\smark] reduction of scalar field (e.g. sine-gordon) w.r.t. Poincarè yields the usual field momenta?
-			%\item[\smark] Streamlined procedure to retrieve ordinary field observables from the multisym. framework.
-			\item[\cmark] Preliminary results on $2$-plectic prequantization due to Sevestre and Wurzbacher:
-			\item[\smark] Investigate compatibility of reduction and prequantization schemes in the multisym. framework.
-		\end{itemize}
-	\end{probox}	
+		The \emph{reduced observables}  $L_\infty$-algebra is
+		\begin{columns}
+			\begin{column}{.80\linewidth}
+			 	\begin{displaymath}
+			 		\Ham_\infty(M,\omega)_N = 
+			 		\frac{
+			 			\tikz[baseline]{
+			 				\node[fill=orange!20, ellipse, anchor=base] (t1) 
+			 				{$ \Ham_\infty(M,\omega)_{[N]}$};}
+			 		}{
+			 			\tikz[baseline]{
+			 				\node[fill=blue!20, ellipse,anchor=base] (t2)
+			 				{$I_{\Ham_\infty}(N)$};
+			 			}
+			 		}
+			 		~.
+			 	\end{displaymath}
+			\end{column}
+			\begin{column}{.3\linewidth}
+								\tikz[baseline]{
+		            				\node[draw=orange!40,anchor=base,text width=.95\linewidth] (s1)
+		            				{obs. \textbf{reducible}\\ along $N$,};
+								}
+				\\[4pt]
+								\tikz[baseline]{
+		            				\node[draw=blue!40,anchor=base,text width=.95\linewidth] (s2)
+		            				{obs. \textbf{vanishing}\\ along $N$.};
+								}
+			\end{column}
+		\end{columns}
 
+			
+			
+
+			
+		\end{tcolorbox}	
+		
+	\begin{tikzpicture}[overlay]
+        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
+        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
+	\end{tikzpicture}
+		
 \end{frame}
-\note[itemize]{
-	\item "The general symplectic reduction theory presented in becomes much richer and has many applications if the symplectic manifold is the cotangent bundle"
-	\item  Cotangent Reduction embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
-	\item 	\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
-
-}
 
 % Source: 2023-UniTO-interview.tex, item 21
 % Source: 2025-UCSC-interview.tex, item 25
@@ -3013,6 +3081,74 @@ Here the narrative becomes specific. Say: I already have tools for observables a
  \item observe that if $N$ is a smooth embedded submanifold, one has that $\X(N)\cong \frac{X_N(M)}{I_\X}$  
 
 }
+
+% Source: supplementary-frames.tex, item 3
+\begin{frame}{Special classes of smooth objects} 
+  	\begin{columns}
+		\begin{column}[t]{.42\linewidth}		
+			\begin{defblock}[Hamiltonian v.f.]
+				$\mathfrak{X}_{ham} =  \left\lbrace X \in  \mathfrak{X} \right\vert \left. \iota_x \omega \textrm{ exact}  \right\rbrace$ 			
+			\end{defblock}
+			\begin{defblock}[Multisymplectic v.f.]
+				$\mathfrak{X}_{ms} =  \left\lbrace X \in  \mathfrak{X} \right\vert \left. \mathcal{L}_X \omega = 0  \right\rbrace$ 	
+			\end{defblock}
+		\end{column}
+		\begin{column}[t]{.58\linewidth}		
+			\begin{defblock}[Hamiltonian $(n$-$1)-$forms]
+				\begin{displaymath}
+					\Omega^{n-1}_{ham} 	:=
+					\biggr\{ H \in  \Omega^{n-1} \; \left\vert \; 
+					\stackanchor{$\exists X \in \mathfrak{X}_{ham}$}{: $d H = -\iota_X \omega$} \right\} 
+			\end{displaymath}
+			\end{defblock}		
+		\end{column}
+  	\end{columns}
+  	%
+  	\vspace{0.5em}
+  	%
+  	\onslide<2->{
+  	\begin{columns}
+		\begin{column}[t]{.5\linewidth}	
+			\centering\emph{Global symmetries}
+			\begin{defblock}[Multisymplectic (Lie group) action]
+				$\Phi: G \circlearrowright (M, \omega)$ \emph{right action} s.t. \\
+				$$\hat{\Phi}(g)_\ast \omega = \omega \quad \forall g \in G$$
+			\end{defblock}
+		\end{column}
+		\begin{column}[t]{.5\linewidth}			
+			\centering\emph{Infinitesimal symmetries}
+			\begin{defblock}[Multisymplectic (Lie algebra) action]
+				$V: \mathfrak{g} \rightarrow \mathfrak{X} (M)$ \emph{Lie algebra morphism} s.t. \\
+				$$\mathcal{L}_{V_\xi} \omega = 0 \quad \forall \xi \in \mathfrak{g}$$	
+			\end{defblock}
+		\end{column}
+  	\end{columns}
+  	}
+  	%
+  	\onslide<3->{		
+	  	\begin{asideblock}[Hierarchy of conserved quantities]%Shades of...
+	  		\begin{table}[] % http://tablesgenerator.com/
+			\begin{tabular}{lllll}
+					& strictly conserved & & & $\mathcal{L}_X \alpha= 0$ \\
+				$\alpha \in \Omega^\bullet$ & globally conserved & along $X \in \mathfrak{X}$ & $\Leftrightarrow$ & $\mathcal{L}_X \alpha\in B $ (exact) \\
+				  & locally conserved  & & & $\mathcal{L}_X \alpha\in Z $ (closed)                                
+			\end{tabular}
+			\end{table}
+	  	\end{asideblock}
+  	}
+  	
+  \end{frame}
+  \note[itemize]{
+  	\item Exactly as it happens in symplectic geometry, fixing a smooth form $\omega$ on $M$ yields a criterion for classifying vector fields and differential forms.
+  	\\(Pay attention to the sign convention in defining the Hamiltonian vector fields)
+  	\item Also, we can naturally select a special class of symmetries (global and infinitesimal) which preserve the fixed multisymplectic form.
+  	\item Aside, we can start to see that, in this setting, measurable quantities are not only smooth functions but also differential forms with degree greater then zero.
+  	For such objects can be defined weaker notions of conservation along a flow.
+  	\item The idea to consider forms of various degree as observables do not fall out of the sky. 
+  		For instance in a string there will be two kind of measurable quantities: extensive observable (1-forms), like the density, and intensive observables (0-forms), like the tension. 
+ 		%\href{https://en.wikipedia.org/wiki/Intensive_and_extensive_properties#Intensive_properties}{(wiki link on this terminology)}
+  	\item Starting from this observation we can define the space of all possible observables (see next slide).
+  }
 
 % Source: 2023-UniTO-interview.tex, item 23
 % Source: 2025-UCSC-interview.tex, item 27
@@ -3325,431 +3461,22 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 	\end{theorem}
 \end{frame}
 
-% Source: 2023-UniTO-interview.tex, item 29
-% Source: 2025-UCSC-interview.tex, item 33
-% Source: 2025-UniMiB-interview.tex, item 30
-% Source: 2026-Sapienza-interview.tex, item 28
-% Source: 2023-Sapienza-interview.tex, item 30
-% Source: 2023-UniMiB-interview.tex, item 30
-\begin{frame}{Research proposal context: (multi)symplectic reduction}
+\section{Research proposal}
 
-	\pause
-	\begin{thmblock}[Marsden-Weinstein reduction]
-		\vspace{-.4em}
-		\begin{tabular}{l p{12cm}}
-		    Given: & $(M,\omega)$ symplectic
-		    \\
-		    & $G\curvearrowright M$ symplectic with equivariant momap. $J:M\to \mathfrak{g}^*$
-		    \\[.2em]
-		    Assume: & $\mu \in \mathfrak{g}^*$ regular value of $J$ 
-		    \qquad\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)\hookrightarrow M$ smooth embedding)}
-		    \\
-			& $G_\mu\action J^{-1}(\mu)$ free and proper
-			\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)/G_\mu$ smooth manifold)}
-			\\[.4em]
-			Then: & $\exists!$ symplectic structure $\omega_\mu$ in $M_\mu:= J^{-1}(\mu)/G_\mu$ \\
-			& s.t. $\pi^\ast \omega_\mu = j^\ast \omega$ with $j:M_\mu \hookrightarrow M$ and $\pi:M\twoheadrightarrow M_\mu$
-		\end{tabular}
-		\vspace{-.4em}
-	\end{thmblock}
-	%
-	\vfill
-	\pause
-	\begin{columns}
-		\begin{column}{0.40\textwidth}
-			\includegraphics[width=\textwidth]{Pictures/Reduction}
-		\end{column}	
-		
-		\begin{column}{0.6\textwidth}
-				\textbf{\color{UniGreen}In mechanics:}~~
-			it embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
-			\\
-			\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
-		\end{column}	
-	\end{columns}	
-
-
-\end{frame}
-
-% Source: 2023-UniTO-interview.tex, item 30
-% Source: 2025-UCSC-interview.tex, item 34
-% Source: 2025-UniMiB-interview.tex, item 31
-% Source: 2026-Sapienza-interview.tex, item 29
-% Source: 2023-Sapienza-interview.tex, item 31
-% Source: 2023-UniMiB-interview.tex, item 31
-\begin{frame}{Multisymplectic prequantization}
-
-
-	\vfill
-	%
-	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ Goals?}
-		\begin{itemize}
-			\item[\smark] Reduction commutes with Prequantization ?
-		\end{itemize}
-	\end{probox}	
-
-\end{frame}
-\note[itemize]{
-	\item  Research Line C
-
-}
-
-% Source: 2023-UniTO-interview.tex, item 35
-% Source: 2023-Sapienza-interview.tex, item 11
-% Source: 2023-UniMiB-interview.tex, item 11
-\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
-	%
-	\tikzstyle{every picture}+=[remember picture]
-	%
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-PJM-honest}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\centering
-				\textbf{Reduction of $L_\infty$-algebras of observables\\ on multisymplectic manifolds},
-				\\
-				\emph{Casey Blacker, AMM, Leonid Ryvkin}; \href{https://arxiv.org/abs/2206.03137}{arxiv:2206.03137};\\
-				(Submitted to \emph{Pacific Journal of Mathematics}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		
-		\vfill
-		%
-		\begin{itemize}
-			\item \cite{Blacker2020}: multisymplectic analogue of MWM reduction.
-			\item What about the non regular case? \quad \alert{Observables reduction}
-		\end{itemize}		
-		\vfill
-		\pause
-		
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-		}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Blacker2022}
-			\tcblower
+% Source: 2025-UCSC-interview.tex, item 15
+% Source: 2025-UniMiB-interview.tex, item 12
+% Source: 2023-Sapienza-interview.tex, item 12
+\begin{frame}[t]{Outline}
+			\tableofcontents[currentsection,currentsubsection]
 			
-				Let $\g\curvearrowright M$ be a preserving  $\omega$  ($k$-plectic form) and $N\subset M$.\\[2pt]
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=gray!1,draw=gray!30,anchor=base]
+            	 (base) at ($(current page.north east)-(3.5,6.5)$) [rotate=-0,text width=5.5cm,align=center] {\small{\textit{ Esposizione delle ricerche che si propone di portare avanti}}};
+		}	
 
-		The \emph{reduced observables}  $L_\infty$-algebra is
-		\begin{columns}
-			\begin{column}{.80\linewidth}
-			 	\begin{displaymath}
-			 		\Ham_\infty(M,\omega)_N = 
-			 		\frac{
-			 			\tikz[baseline]{
-			 				\node[fill=orange!20, ellipse, anchor=base] (t1) 
-			 				{$ \Ham_\infty(M,\omega)_{[N]}$};}
-			 		}{
-			 			\tikz[baseline]{
-			 				\node[fill=blue!20, ellipse,anchor=base] (t2)
-			 				{$I_{\Ham_\infty}(N)$};
-			 			}
-			 		}
-			 		~.
-			 	\end{displaymath}
-			\end{column}
-			\begin{column}{.3\linewidth}
-								\tikz[baseline]{
-		            				\node[draw=orange!40,anchor=base,text width=.95\linewidth] (s1)
-		            				{obs. \textbf{reducible}\\ along $N$,};
-								}
-				\\[4pt]
-								\tikz[baseline]{
-		            				\node[draw=blue!40,anchor=base,text width=.95\linewidth] (s2)
-		            				{obs. \textbf{vanishing}\\ along $N$.};
-								}
-			\end{column}
-		\end{columns}
-
-			
-			
-
-			
-		\end{tcolorbox}	
-		
-	\begin{tikzpicture}[overlay]
-        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
-        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
-	\end{tikzpicture}
-		
-\end{frame}
-
-% Source: 2025-UCSC-interview.tex, item 14
-% Source: 2025-UniMiB-interview.tex, item 11
-\begin{frame}[t,fragile]{Algebraic multisym. reduction (Jw. C.Blacker, L.Ryvkin)}
-	%
-	\tikzstyle{every picture}+=[remember picture]
-	%
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Sigma}}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\centering
-				\textbf{Reduction of $L_\infty$-algebras of observables\\ on multisymplectic manifolds},
-				\\
-				\emph{Casey Blacker, AMM, Leonid Ryvkin}; \href{https://arxiv.org/abs/2206.03137}{arxiv:2206.03137};\\
-				(Appeared in \emph{SIGMA}.)	
-			\end{column}		
-		\end{columns}
-		\extrarule
-		
-		\vfill
-		%
-		\begin{itemize}
-			\item \cite{Blacker2020}: multisymplectic analogue of MWM reduction.
-			\item What about the non regular case? \quad \alert{Observables reduction}
-		\end{itemize}		
-		\vfill
-		\pause
-		
-		\tcbset{colback=white,
-			colbacktitle=white,
-			colframe=blue!70!black,
-			boxrule=1pt,
-			colupper=blue!70!black,
-			arc=15pt,
-		}
-		\begin{tcolorbox}[sidebyside,righthand width=.75\linewidth]
-			Thm: \cite{Blacker2022}
-			\tcblower
-			
-				Let $\g\curvearrowright M$ be a preserving  $\omega$  ($k$-plectic form) and $N\subset M$.\\[2pt]
-
-		The \emph{reduced observables}  $L_\infty$-algebra is
-		\begin{columns}
-			\begin{column}{.80\linewidth}
-			 	\begin{displaymath}
-			 		\Ham_\infty(M,\omega)_N = 
-			 		\frac{
-			 			\tikz[baseline]{
-			 				\node[fill=orange!20, ellipse, anchor=base] (t1) 
-			 				{$ \Ham_\infty(M,\omega)_{[N]}$};}
-			 		}{
-			 			\tikz[baseline]{
-			 				\node[fill=blue!20, ellipse,anchor=base] (t2)
-			 				{$I_{\Ham_\infty}(N)$};
-			 			}
-			 		}
-			 		~.
-			 	\end{displaymath}
-			\end{column}
-			\begin{column}{.3\linewidth}
-								\tikz[baseline]{
-		            				\node[draw=orange!40,anchor=base,text width=.95\linewidth] (s1)
-		            				{obs. \textbf{reducible}\\ along $N$,};
-								}
-				\\[4pt]
-								\tikz[baseline]{
-		            				\node[draw=blue!40,anchor=base,text width=.95\linewidth] (s2)
-		            				{obs. \textbf{vanishing}\\ along $N$.};
-								}
-			\end{column}
-		\end{columns}
-
-			
-			
-
-			
-		\end{tcolorbox}	
-		
-	\begin{tikzpicture}[overlay]
-        \path[->,draw=orange!40]<2-> (s1) edge [bend right] (t1);
-        \path[->,draw=blue!40]<3-> (s2) edge [bend left] (t2);
-	\end{tikzpicture}
-		
-\end{frame}
-
-% Source: 2022-UCSC-interview.tex, item 8
-\begin{frame}{Research proposal context: (multi)symplectic reduction}
-	\textbf{\color{UniGreen}Symplectic reduction:}~~
-	Procedure associating to any (suitably regular) pair of symplectic manifold and Hamiltonian action another symplectic manifold of smaller dimension.
-	\vfill
-	\pause
-	\begin{thmblock}[Marsden-Weinstein reduction]
-		\vspace{-.4em}
-		\begin{tabular}{l p{12cm}}
-		    Given: & $(M,\omega)$ symplectic
-		    \\
-		    & $G\curvearrowright M$ symplectic with equivariant momap. $J:M\to \mathfrak{g}^*$
-		    \\[.2em]
-		    Assume: & $\mu \in \mathfrak{g}^*$ regular value of $J$ 
-		    \qquad\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)\hookrightarrow M$ smooth embedding)}
-		    \\
-			& $G_\mu\action J^{-1}(\mu)$ free and proper
-			\quad \footnotesize \textcolor{gray}{($\Rightarrow$ $J^{-1}(\mu)/G_\mu$ smooth manifold)}
-			\\[.4em]
-			Then: & $\exists!$ symplectic structure $\omega_\mu$ in $M_\mu:= J^{-1}(\mu)/G_\mu$ \\
-			& s.t. $\pi^\ast \omega_\mu = j^\ast \omega$ with $j:M_\mu \hookrightarrow M$ and $\pi:M\twoheadrightarrow M_\mu$
-		\end{tabular}
-		\vspace{-.4em}
-	\end{thmblock}
-	%
-	\vfill
-	\pause
-	\begin{columns}
-		\begin{column}{0.40\textwidth}
-			\includegraphics[width=\textwidth]{Pictures/LessigReduction-pic}
-		\end{column}	
-		
-		\begin{column}{0.6\textwidth}
-				\textbf{\color{UniGreen}In mechanics:}~~
-			it embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
-			\\
-			\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
-		\end{column}	
-	\end{columns}	
-
-
-\end{frame}
-
-% Source: supplementary-frames.tex, item 3
-\begin{frame}{Special classes of smooth objects} 
-  	\begin{columns}
-		\begin{column}[t]{.42\linewidth}		
-			\begin{defblock}[Hamiltonian v.f.]
-				$\mathfrak{X}_{ham} =  \left\lbrace X \in  \mathfrak{X} \right\vert \left. \iota_x \omega \textrm{ exact}  \right\rbrace$ 			
-			\end{defblock}
-			\begin{defblock}[Multisymplectic v.f.]
-				$\mathfrak{X}_{ms} =  \left\lbrace X \in  \mathfrak{X} \right\vert \left. \mathcal{L}_X \omega = 0  \right\rbrace$ 	
-			\end{defblock}
-		\end{column}
-		\begin{column}[t]{.58\linewidth}		
-			\begin{defblock}[Hamiltonian $(n$-$1)-$forms]
-				\begin{displaymath}
-					\Omega^{n-1}_{ham} 	:=
-					\biggr\{ H \in  \Omega^{n-1} \; \left\vert \; 
-					\stackanchor{$\exists X \in \mathfrak{X}_{ham}$}{: $d H = -\iota_X \omega$} \right\} 
-			\end{displaymath}
-			\end{defblock}		
-		\end{column}
-  	\end{columns}
-  	%
-  	\vspace{0.5em}
-  	%
-  	\onslide<2->{
-  	\begin{columns}
-		\begin{column}[t]{.5\linewidth}	
-			\centering\emph{Global symmetries}
-			\begin{defblock}[Multisymplectic (Lie group) action]
-				$\Phi: G \circlearrowright (M, \omega)$ \emph{right action} s.t. \\
-				$$\hat{\Phi}(g)_\ast \omega = \omega \quad \forall g \in G$$
-			\end{defblock}
-		\end{column}
-		\begin{column}[t]{.5\linewidth}			
-			\centering\emph{Infinitesimal symmetries}
-			\begin{defblock}[Multisymplectic (Lie algebra) action]
-				$V: \mathfrak{g} \rightarrow \mathfrak{X} (M)$ \emph{Lie algebra morphism} s.t. \\
-				$$\mathcal{L}_{V_\xi} \omega = 0 \quad \forall \xi \in \mathfrak{g}$$	
-			\end{defblock}
-		\end{column}
-  	\end{columns}
-  	}
-  	%
-  	\onslide<3->{		
-	  	\begin{asideblock}[Hierarchy of conserved quantities]%Shades of...
-	  		\begin{table}[] % http://tablesgenerator.com/
-			\begin{tabular}{lllll}
-					& strictly conserved & & & $\mathcal{L}_X \alpha= 0$ \\
-				$\alpha \in \Omega^\bullet$ & globally conserved & along $X \in \mathfrak{X}$ & $\Leftrightarrow$ & $\mathcal{L}_X \alpha\in B $ (exact) \\
-				  & locally conserved  & & & $\mathcal{L}_X \alpha\in Z $ (closed)                                
-			\end{tabular}
-			\end{table}
-	  	\end{asideblock}
-  	}
-  	
-  \end{frame}
-  \note[itemize]{
-  	\item Exactly as it happens in symplectic geometry, fixing a smooth form $\omega$ on $M$ yields a criterion for classifying vector fields and differential forms.
-  	\\(Pay attention to the sign convention in defining the Hamiltonian vector fields)
-  	\item Also, we can naturally select a special class of symmetries (global and infinitesimal) which preserve the fixed multisymplectic form.
-  	\item Aside, we can start to see that, in this setting, measurable quantities are not only smooth functions but also differential forms with degree greater then zero.
-  	For such objects can be defined weaker notions of conservation along a flow.
-  	\item The idea to consider forms of various degree as observables do not fall out of the sky. 
-  		For instance in a string there will be two kind of measurable quantities: extensive observable (1-forms), like the density, and intensive observables (0-forms), like the tension. 
- 		%\href{https://en.wikipedia.org/wiki/Intensive_and_extensive_properties#Intensive_properties}{(wiki link on this terminology)}
-  	\item Starting from this observation we can define the space of all possible observables (see next slide).
-  }
-
-\section{Research proposals, results and host fit}
-
-% Source: 2023-UniTO-interview.tex, item 4
-\begin{frame}[shrink]{Selected Results}
-		
-		\begin{columns}
-			\begin{column}[T]{0.2\textwidth}
-				\centering
-				\onslide<1->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
-				}
-			\end{column}		
-			\begin{column}[T]{0.8\textwidth}
-				\begin{itemize}
-					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics \small( ideal fluid configurations as Lie algebra action)
-					\item[-] Relations with \emph{knot theory} \small (hydrodinamics interpretation: links as concentrated vortices).
-				\end{itemize}
-			\end{column}		
-		\end{columns}	
-		
-		\vspace{.5em}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-				\onslide<2->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
-				}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\begin{itemize}
-					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form).
-					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
-				\end{itemize}
-			\end{column}		
-		\end{columns}		
-		
-		\vspace{.5em}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-				\onslide<3->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Selecta-honest}}
-				}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\begin{itemize}
-					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				
-				\end{itemize}	
-			\end{column}		
-		\end{columns}
-
-		\vspace{.5em}
-		\begin{columns}[T]
-			\begin{column}{0.2\textwidth}
-				\centering
-				\onslide<4->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-PJM-honest}}
-				}
-			\end{column}		
-			\begin{column}{0.8\textwidth}
-				\begin{itemize}
-					\item<4->[-] A purely algebraic reduction scheme for multisymplectic manifolds w.r.t. possibly singular constraints sets.
-					\item<4->[-] Implying a new reduction scheme on symplectic manifolds. 
-				\end{itemize}	
-			\end{column}		
-		\end{columns}
-
-
-\end{frame}
+	\end{frame}
 
 % Source: 2023-UniTO-interview.tex, item 6
 % Source: 2025-UniMiB-interview.tex, item 2
@@ -3846,79 +3573,6 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 			for the ``$\xi$th component'' of $\mu$.
 }
 
-% Source: 2023-UniTO-interview.tex, item 15
-\begin{frame}[fragile]{Possible interactions at UniTO}
-		An interdisciplinary research project encompassing algebra, geometry and mathematical physics.
-		\vfill
-		\center
-		\pause
-		\alert{potential interactions:} 
-		%
-		\vspace{1em}
-		\begin{columns}
-			%
-			\pause
-			\hfill
-			\begin{column}{0.45\linewidth}
-				\textbf{Group:} Mathematical physics;
-				\\
-				\textbf{Project:} \href{https://www.dipmatematica.unito.it/do/progetti.pl/Show?_id=haax}{Geometric methods in mathematical Physics};
-				\\
-				\textbf{Coordinator:} \href{https://www.dipmatematica.unito.it/do/docenti.pl/Show?_id=maferrar#tab-didattica}{Prof. Marco Ferraris}
-				\\
-				\emph{"formalismo lagrangiano e formalismo hamiltoniano nel calcolo delle variazioni di ordine superiore su varietà fibrate"}
-			\end{column}	
-			%
-			\pause
-			\hfill
-			\begin{column}{0.45\linewidth}
-				\textbf{Group:} Mathematical physics;
-				\\
-				\textbf{Project:} \href{https://www.dipmatematica.unito.it/do/progetti.pl/Show?_id=haax}{Algebraic and Geometric structures in mathematical physics};
-				\\
-				\textbf{Coordinator:} \href{https://www.dipmatematica.unito.it/do/docenti.pl/Show?_id=mpalese#tab-profilo}{Prof. Marcella Palese}
-				\\
-				\emph{"studio della relazione tra simmetrie, leggi di conservazione e soluzioni in sistemi nonlineari, (...) applicazioni della geometria differenziale"}
-			\end{column}	
-			\hfill
-			%
-		\end{columns}
-		%
-		\vfill
-		\pause
-	  \center{
-	  \Huge\color{red} 
-	  \emph{Thank you for your attention!}}
-	  
-	  %
-	\end{frame}
-
-% Source: 2025-UCSC-interview.tex, item 5
-\begin{frame}{Potential Contributions to the Department}
-
-\begin{itemize}
-    \item \textbf{Participation in competitive funding schemes}:
-    ERC (Starting / Consolidator) and national programs such as FIS~3.
-
-    \item \textbf{Support to the international PhD school} through
-    joint training activities and potential collaborations with:
-    \begin{itemize}
-        \item KU Leuven (Marco Zambon, Miquel Cueca Ten)
-        \item University of Notre Dame (Pavel Mnev, Katrina Barron)
-    \end{itemize}
-
-    \item \textbf{Expansion of the department's research network} by 
-    strengthening existing collaborations across Lyon, Rome, Leuven, Bonn, and Salerno.
-
-    \item \textbf{Organization of workshops and doctoral courses}
-    aimed at fostering interaction among early-career researchers and senior faculty.
-
-    \item \textbf{Contribution to teaching activities} within the
-    mathematics curriculum at both undergraduate and graduate level.
-\end{itemize}
-
-\end{frame}
-
 % Source: 2026-Sapienza-interview.tex, item 3
 \begin{frame}{The basic idea}
 \small
@@ -3979,6 +3633,416 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2026-Sapienza-interview.tex, item 4
 \begin{frame}{Project overview}
 	\includestandalone[width=0.95\textwidth]{Pictures/multiplexus-mindmap}
+\end{frame}
+
+% Source: 2023-UniTO-interview.tex, item 11
+% Source: 2025-UCSC-interview.tex, item 16
+% Source: 2025-UniMiB-interview.tex, item 13
+% Source: 2026-Sapienza-interview.tex, item 13
+% Source: 2023-Sapienza-interview.tex, item 13
+% Source: 2023-UniMiB-interview.tex, item 13
+\begin{frame}{Observables Algebras in $n$-plectic geometry}
+	%
+	\alert{There are at least two competing notions of "observables" in multisym. geo. :}
+	%
+	\vspace{-1em}
+	\begin{columns}[T]
+		\pause
+		\setlength{\belowdisplayskip}{5pt}
+		\begin{column}{.50\linewidth}
+			%
+			\begin{thmblock}[Observables $L_\infty$-algebra]
+				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
+				\vspace{-.5em}
+				\begin{displaymath}
+					\lbrace \sigma_1, \sigma_2 \rbrace =			
+					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
+				\end{displaymath}			
+				can be "completed" to a \\ $L_\infty-algebra$.
+			\end{thmblock}
+			%
+			\pause
+			\begin{itemize}
+				\item[\cmark] Skew-symmetric;
+				\item[\xmark] multiplication of observables;
+				\item[\xmark] Jacobi equation;
+				%\\ \hspace*{4.25em} full-fledged Jacobi equation;
+				\item[\smark] Jacobi equation \emph{up to homotopies}.
+			\end{itemize}				
+		\end{column}	
+		%
+		\onslide<1->{\vrule{}}
+		%
+		\pause
+		\begin{column}{.50\linewidth}
+			\begin{thmblock}[Observables Leibniz algebra]
+				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
+				\vspace{-.5em}
+			\begin{displaymath}
+				\llbracket \sigma_1, \sigma_2 \rrbracket =
+				~ \mathcal{L}_{\vHam_1} \sigma_2
+				~.					
+			\end{displaymath}		
+				can be "completed" to a \\ DG-Leibniz algebra.
+			\end{thmblock}	
+			%
+			\pause
+			\begin{itemize}
+				\item[\xmark] Skew-symmetric;
+				\item[\xmark] multiplication of observables;
+				\item[\cmark] Jacobi equation;
+				\item[\smark] Skew-symmetric \emph{up to homotopies}.
+			\end{itemize}	
+		\end{column}	
+	\end{columns}
+	
+	\vfill
+	\pause
+	
+	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ What is the \emph{"correct"} notion of observables?}
+		\begin{itemize}
+			\item[\cmark] How does $Leib(M,\omega)$ in the previous pentagonal diagram?
+			\item[\smark] Does $L_\infty(M,\omega)$ relate with the $L_\infty$-extension of $Leib(M,\omega)$ provided by \cite{Lavau2020} ?
+			\item[\smark] Are they two different aspects of a third, more general, algebraic structure (e.g. \emph{weak $L_\infty$-algebras provided by \cite{Dehling2017})}
+		\end{itemize}
+	\end{probox}		
+	
+\end{frame}
+\note[itemize]{
+ \item See \cite[\S 7.2]{Rogers2010} about the comparison of these two algebraic structures.
+ \item Notice that the failure of skew-symmetricity is measured by
+ \begin{align*}
+ 	A(\sigma_1,\sigma_2) 
+ 	=&~
+ 	 2~\llbracket \sigma_1, \sigma_2\rrbracket +  \llbracket \sigma_2, \sigma_1\rrbracket
+ 	 \\
+ 	 =&~ d \circ\langle\sigma_1,\sigma_2\rangle_+
+ \end{align*}
+ (Compare with the \href{https://en.wikipedia.org/wiki/Courant_bracket\#Dorfman_bracket}{Dorfmann bracket}.)
+ 
+ \item Notice that the antisymmetrization of $\llbracket \cdot, \cdot \rrbracket$ equates $\lbrace \cdot,\cdot \rbrace$ modulo homotopy:
+ \begin{align*}
+  \llbracket \sigma_1,\sigma_2 \rrbracket  \circ 	\mathcal{A}
+  =&~
+  \frac{\mathcal{L}_{\vHam_1}\sigma_2 - \mathcal{L}_{\vHam_2}\sigma_1}{2} 
+  \\
+  =&~ 
+  \frac{1}{2}( d (\iota_{\vHam_1}{\sigma_2} - \iota_{\vHam_2}{\sigma_1} )
+  +\frac{1}{2}(-\iota_{\vHam_1}\iota_{\vHam_2}\omega + \iota_{\vHam_2}\iota_{\vHam_1}\omega) 
+  \\
+  =&~
+  \lbrace \sigma_1, \sigma_2 \rbrace + d \circ \langle\sigma_1,\sigma_2\rangle_-
+  \\
+  =&~
+  [\sigma_1,\sigma_2]_\omega
+ \end{align*}
+ where the last bracket is given by the Vinogradov algebroid Binary bracket.
+ \item GOALS: \textit{
+Explicitly construct a morphism, inside the category of Lie infinity algebras, between $L_\infty(M,\omega)$ and the \emph{$L_\infty$-extension} of $Leib(M,\omega)$.
+Discuss the functoriality of the two $L_\infty$-algebras considered above and the naturality of the sought morphism connecting each other.
+Construct a so-called \emph{weak $L_\infty$-algebra} structure encoding both $L_\infty(M,\omega)$ and $Leib(M,\omega)$.
+Compare the latter construction to other approaches to multisymplectic observables like \cite{Delgado2018b} and \cite{Herman2018a}.
+}
+}
+
+% Source: 2023-UniTO-interview.tex, item 12
+% Source: 2025-UCSC-interview.tex, item 17
+% Source: 2025-UniMiB-interview.tex, item 14
+% Source: 2026-Sapienza-interview.tex, item 14
+% Source: 2023-Sapienza-interview.tex, item 14
+\begin{frame}{$L_\infty$-observables and the Covariant Phase Space}
+	%
+	\begin{columns}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{center}
+				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
+			\end{center}
+		\end{column}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{itemize}
+				\item[•] Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
+				\item[•]<2-> $\mathcal{L}$ determines  
+					\begin{itemize}
+						\item[(a)] a multisymplectic structure on $J^1 E$,
+						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}
+						\onslide<2->{\footnote{Suppose E-L operator being \emph{formally integrable}}};
+					\end{itemize}
+				\item[•]<3-> two different candidates for the role of \emph{physical observables}:
+					\begin{itemize}
+						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
+						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
+					\end{itemize}																
+			\end{itemize}
+		\end{column}
+		%
+	\end{columns}
+	%
+	\vfill
+	%
+	\onslide<4->{
+		\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How to mechanically interpret the previous notion of multisym. observables?}
+			\begin{itemize}
+				\item[\smark] Application to \emph{Multisymplectic PDEs}?
+				\item[\smark] Third actor: the \emph{Space of initial datas}.
+				\item[\smark] Compatibility of moment maps wrt. lifts of a group action $G \curvearrowright M$ on the base manifold to $J^\infty E$ and the field configuration space $\Gamma(E)$.
+				\item[\smark] Is it possible to the latter setting the geometric \cite{Blacker2020} and algebraic \cite{Blacker2022} reduction procedures in terms of the so-called \emph{homotopy zero-locus} \cite{Bernardy2022}?
+			\end{itemize}
+		\end{probox}			
+	}
+	
+\end{frame}
+\note[itemize]{
+	\item the two framework yields different candidates to the role of \emph{physical observable}:
+	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
+
+}
+
+% Source: 2021-EIMI-interview.tex, item 12
+\begin{frame}{Open questions on covariant observables (Preliminary)}
+	%
+	\begin{columns}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{center}
+				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
+			\end{center}
+		\end{column}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{itemize}
+				\item Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
+				\item<2-> $\mathcal{L}$ determines  
+					\begin{itemize}
+						\item[(a)] a multisymplectic structure on $J^1 E$,
+						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}\footnote{Suppose E-L operator being \emph{formally integrable}};
+					\end{itemize}
+				\item<3-> two different candidates for the role of \emph{physical observables}:
+					\begin{itemize}
+						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
+						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
+					\end{itemize}
+				\item<4-> Questions:
+					\begin{itemize}
+						\item[-] What is their mutual relationship?
+						\item[-] Application to \emph{Multisymplectic PDEs}?
+						\item[-] Third actor: the \emph{Space of initial datas}.
+					\end{itemize}																		
+			\end{itemize}
+		\end{column}
+		%
+	\end{columns}
+\end{frame}
+\note[itemize]{
+	\item the two framework yields different candidates to the role of \emph{physical observable}:
+	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
+
+}
+
+% Source: 2023-UniMiB-interview.tex, item 14
+\begin{frame}{Open questions on covariant observables (Preliminary)}
+	%
+	\begin{columns}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{center}
+				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
+			\end{center}
+		\end{column}
+		%
+		\begin{column}{.50\linewidth}
+			\begin{itemize}
+				\item[•] Consider a classical field $E\to M$ with I-order Lagrangian $\mathcal{L}$;
+				\item[•]<2-> $\mathcal{L}$ determines  
+					\begin{itemize}
+						\item[(a)] a multisymplectic structure on $J^1 E$,
+						\item[(b)] a symplectic \emph{Diffiety} $(\mathcal{E})$ called \emph{Covariant phase space}
+						\onslide<2->{\footnote{Suppose E-L operator being \emph{formally integrable}}};
+					\end{itemize}
+				\item[•]<3-> two different candidates for the role of \emph{physical observables}:
+					\begin{itemize}
+						\item[(a)] Lie infinity algebra $L_\infty (M,\omega)$;
+						\item[(b)] Cochain complex $\bar{\Omega}^\bullet(\mathcal{E})$.
+					\end{itemize}																
+			\end{itemize}
+		\end{column}
+		%
+	\end{columns}
+	%
+	\vfill
+	%
+	\onslide<4->{
+		\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How to mechanically interpret the previous notion of multisym. observables?}
+			\begin{itemize}
+				\item[\smark] Application to \emph{Multisymplectic PDEs}?
+				\item[\smark] Third actor: the \emph{Space of initial datas}.
+				\item[\smark] Compatibility of moment maps wrt. lifts of a group action $G \curvearrowright M$ on the base manifold to $J^\infty E$ and the field configuration space $\Gamma(E)$.
+				\item[\smark] Is it possible to the latter setting the geometric \cite{Blacker2020} and algebraic \cite{Blacker2022} reduction procedures in terms of the so-called \emph{homotopy zero-locus} \cite{Bernardy2022}?
+			\end{itemize}
+		\end{probox}			
+	}
+	
+\end{frame}
+\note[itemize]{
+	\item the two framework yields different candidates to the role of \emph{physical observable}:
+	\item Note that in the classical ordinary case the space of initial data coincides with the phase space
+
+}
+
+% Source: 2026-Sapienza-interview.tex, item 32
+\begin{frame}{1. The missing symmetry object}
+\begin{columns}[T]
+  \begin{column}{0.49\textwidth}
+    \small
+    Multisymplectic geometry already gives:
+    \begin{itemize}
+      \item $L_\infty$-algebras of observables;
+      \item homotopy momentum maps;
+      \item covariant Noether-type structures.
+    \end{itemize}
+    \vspace{0.3em}
+    \begin{alertblock}{Problem}
+      On curved spacetimes, global Poincare symmetry is replaced by local symmetry data.
+    \end{alertblock}
+    \textbf{Proposal:} use Lie groupoids as the symmetry objects acting on multisymplectic field data.
+  \end{column}
+  \begin{column}{0.47\textwidth}
+    \centering
+    \includegraphics[width=0.84\linewidth]{observables-linfty}
+    \vspace{0.4em}
+    \includegraphics[width=\linewidth]{groupoid-covariance}
+  \end{column}
+\end{columns}
+\takehome{Groupoids interpolate between global symmetries and local gauge symmetries.}
+\end{frame}
+\note{
+Timing: 75 seconds.
+Here the narrative becomes specific. Say: I already have tools for observables and homotopy moment maps, but standard symmetry actions are too rigid for curved spacetimes. The Poincare group works globally in Minkowski space; on a curved spacetime the right structure should remember local frames, local transformations and gauge-like behavior. This is exactly the role of Lie groupoids. The committee does not need technical definitions: use the slogan ``a groupoid is a symmetry structure whose transformations depend on the point''. End by saying this is the selected 12-month focus because it is both self-contained and strategic for ERC.
+}
+
+% Source: 2023-UniTO-interview.tex, item 13
+% Source: 2025-UCSC-interview.tex, item 18
+% Source: 2025-UniMiB-interview.tex, item 15
+% Source: 2026-Sapienza-interview.tex, item 15
+% Source: 2023-Sapienza-interview.tex, item 15
+% Source: 2023-UniMiB-interview.tex, item 15
+\begin{frame}{Multicotangent bundle reduction}
+	\textbf{\color{UniGreen}Symplectic reduction:}~~
+	 Procedure associating to any (suitably regular) pair of symplectic manifold and Hamiltonian action another symplectic manifold of smaller dimension.
+	\vfill
+	\pause
+
+	\begin{columns}
+		\begin{column}{0.65\textwidth}
+				\textbf{\color{UniGreen}Cotangent reduction:}~~
+				\\- given $G\action Q$ free and proper
+				\\- lift $G\action T^\ast Q$ Hamiltonian with moment map $f$
+				\\- then $$ \frac{f^{-1}(0)}{G}\cong T^\ast(\frac{Q}{G})~.$$
+		\end{column}	
+		%
+		\begin{column}{0.350\textwidth}
+			\includegraphics[width=\textwidth]{Pictures/Reduction}
+		\end{column}	
+		%		
+	\end{columns}	
+	\vfill
+	\pause
+	%
+	
+			\alert{ The	\emph{multicotangent bundle} $\wedge^n T^\ast Q$ 	is naturally $n$-plectic wrt the differential of the \emph{tautological $n$-form} $\theta$ }
+				\tiny \color{gray}
+				(given by: $\theta \big\vert_\eta (u_1,\dots u_n) =  \pi^\ast \theta (u_1,\dots u_n)$)
+				
+	
+	%
+	\vfill
+	\pause
+	%
+	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ How the cotangent reduction results extends to the multisymplectic framework?}
+		\begin{itemize}
+
+			\item[\smark] higher analogue of \emph{cotangent reduction} theorems?
+			\item[\cmark] MS. geometry stemmed from a geometric formulation of classical field theories, procede through examples: 
+			\item[\smark] reduction of scalar field (e.g. sine-gordon) w.r.t. Poincarè yields the usual field momenta?
+			%\item[\smark] Streamlined procedure to retrieve ordinary field observables from the multisym. framework.
+			\item[\cmark] Preliminary results on $2$-plectic prequantization due to Sevestre and Wurzbacher:
+			\item[\smark] Investigate compatibility of reduction and prequantization schemes in the multisym. framework.
+		\end{itemize}
+	\end{probox}	
+
+\end{frame}
+\note[itemize]{
+	\item "The general symplectic reduction theory presented in becomes much richer and has many applications if the symplectic manifold is the cotangent bundle"
+	\item  Cotangent Reduction embodies the process of restricting the dynamics of the system to the level sets of the conserved quantities pertaining to the symmetry group.		
+	\item 	\color{gray}\small( e.g. restricting to studying a point-like particle in a central potential by studying it in radial coordinates only)
+
+}
+
+% Source: 2023-UniTO-interview.tex, item 30
+% Source: 2025-UCSC-interview.tex, item 34
+% Source: 2025-UniMiB-interview.tex, item 31
+% Source: 2026-Sapienza-interview.tex, item 29
+% Source: 2023-Sapienza-interview.tex, item 31
+% Source: 2023-UniMiB-interview.tex, item 31
+\begin{frame}{Multisymplectic prequantization}
+
+
+	\vfill
+	%
+	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{ Goals?}
+		\begin{itemize}
+			\item[\smark] Reduction commutes with Prequantization ?
+		\end{itemize}
+	\end{probox}	
+
+\end{frame}
+\note[itemize]{
+	\item  Research Line C
+
+}
+
+% Source: 2022-UCSC-interview.tex, item 9
+\begin{frame}{Research goals (2022-2023)}
+  	%
+  	\vspace{-.5em}
+  	%
+	\begin{probox}[colback=white]{Multisymplectic regular reduction}
+		\begin{itemize}
+			\item[\cmark] Recent definition by Blacker:
+			\item[\smark] it involves a different notion of \emph{observables};
+			\item[\smark] reconcile with the $L_\infty$/homotopy framework.
+		\end{itemize}
+	\end{probox}
+	
+	\pause
+	\begin{probox}[]{Multisymplectic singular reduction}
+		\begin{itemize}
+			\item[\cmark] On-going collaboration with Blacker and Ryvkin:
+			\item[\smark] complete comparison with other known reduction schemes;
+			\item[\smark] higher analogue of \emph{cotangent reduction} theorems;
+			\item[\smark] relevant examples.
+		\end{itemize}
+	\end{probox}
+
+ 	\pause
+	\begin{probox}[colback=white]{Geometric mechanics perspective}
+		\begin{itemize}
+			\item[\cmark] MS. geometry stemmed from a geometric formulation of classical field theories:
+			\item[\smark] modern development yet to be %fruitfully
+			reconciled with physics;
+			\item[\smark] reduction of scalar field w.r.t. Poincarè yields the usual field momenta?
+			\item[\smark] Streamlined procedure to retrieve ordinary field observables from the multisym. framework.
+		\end{itemize}
+	\end{probox}  
+
+	\pause
+	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{{[Reduction, Quantization]=0} ?}
+		\begin{itemize}
+			\item[\cmark] Preliminary results on $2$-plectic prequantization due to Sevestre and Wurzbacher:
+			\item[\smark] Investigate compatibility of reduction and prequantization schemes in the multisym. framework.
+		\end{itemize}
+	\end{probox}	
 \end{frame}
 
 % Source: 2026-Sapienza-interview.tex, item 5
@@ -4048,58 +4112,6 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-Sapienza-interview.tex, item 6
-\begin{frame}{The 3-I dimension}
-\small
-
-\begin{columns}[T,onlytextwidth]
-
-	\begin{column}{0.32\textwidth}
-		\begin{block}{\faProjectDiagram\ Interdisciplinary}
-			\begin{itemize}
-				\item \textbf{Mathematics}: geometry, algebra, mathematical physics
-				\item \textbf{Physics}: classical fields, quantization
-				\item \textbf{Computer Science}: quantum algorithms
-			\end{itemize}
-		\end{block}
-	\end{column}
-
-	\begin{column}{0.32\textwidth}
-		\begin{block}{\faGlobeEurope\ International}
-			\begin{itemize}
-				\item \emph{Universit\'e Lyon 1}
-				\item \emph{Potsdam University}
-				\item \emph{Khalifa University}
-				\item \emph{CQT Singapore}
-			\end{itemize}
-		\end{block}
-	\end{column}
-
-	\begin{column}{0.32\textwidth}
-		\begin{block}{\faHandshake\ Intersectoral}
-			\begin{itemize}
-				\item Collaboration with \href{https://inveriant.com/}{\emph{Inveriant LTD}}
-				\item QEC applications
-				\item Bridge toward quantum technologies
-			\end{itemize}
-		\end{block}
-	\end{column}
-
-\end{columns}
-
-\vfill
-
-\begin{center}
-	\fbox{
-		\begin{minipage}{0.86\textwidth}
-			\centering
-			\textbf{MultiPlexus:} higher geometry as a common language between fields, quantization and quantum information.
-		\end{minipage}
-	}
-\end{center}
-
-\end{frame}
-
 % Source: 2026-Sapienza-interview.tex, item 7
 \begin{frame}{The BE-FOR-ERC phase}
 \small
@@ -4135,27 +4147,6 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 	\end{column}
 
 \end{columns}
-
-\end{frame}
-
-% Source: 2026-Sapienza-interview.tex, item 8
-\begin{frame}{Why Sapienza?}
-\small
-
-\begin{center}
-	\includegraphics[width=0.62\linewidth]{Pictures/Why-Sapienza.png}
-\end{center}
-
-\vspace{0.35em}
-
-\begin{block}{A natural base for the ERC preparation}
-	\begin{itemize}
-		\item \textbf{Existing collaborations} within the Mathematics Department.
-		\item \textbf{Strong internal synergies} with other groups and departments.
-		\item \textbf{Geographical centrality} with respect to my Italian collaborators in \emph{Salerno} and \emph{Torino}.
-		\item \textbf{Proven support}: successful interaction with the International Research Office during my \emph{CIVIS-3i} fellowship.
-	\end{itemize}
-\end{block}
 
 \end{frame}
 
@@ -4303,6 +4294,8 @@ Timing: 45 seconds.
 Close without adding new material. Repeat the one-sentence project identity. Then explain why this fellowship is the right bridge: it gives time to obtain a concrete result, shape the ERC structure, and turn the project from a set of promising directions into a mature proposal. End with a calm final sentence: the project is ambitious, but it has a focused first step and a coherent long-term architecture.
 }
 
+\section{Fitness with the host group}
+
 % Source: 2021-CTU-interview.tex, item 1
 \begin{frame}{About the PostDoc Position at CTU}
 \textbf{My profile}
@@ -4326,172 +4319,153 @@ Close without adding new material. Repeat the one-sentence project identity. The
 \vfill
 \end{frame}
 
-% Source: 2021-CTU-interview.tex, item 3
-\begin{frame}{Results}
-		\vspace{1em}
-		
-		\begin{columns}
-			\begin{column}[T]{0.3\textwidth}
-				\centering
-				\onslide<1->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
-				}
-			\end{column}		
-			\begin{column}[T]{0.7\textwidth}
-				\begin{itemize}
-					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics ( ideal fluid configurations as Lie algebra action)
-					\item[-] Relations with \emph{knot theory} (hydrodinamics interpretation: links as concentrated vortices).
-				\end{itemize}
-			\end{column}		
-		\end{columns}	
-		
-		\vspace{1em}
-		\begin{columns}[T]
-			\begin{column}{0.3\textwidth}
-				\centering
-				\onslide<2->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
-				}
-			\end{column}		
-			\begin{column}{0.7\textwidth}
-				\begin{itemize}
-					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form.
-					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
-				\end{itemize}
-			\end{column}		
-		\end{columns}		
-		
-		\vspace{1em}
-		\begin{columns}[T]
-			\begin{column}{0.3\textwidth}
-				\centering
-				\onslide<3->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Thesis}}
-				}
-			\end{column}		
-			\begin{column}{0.7\textwidth}
-				\begin{itemize}
-					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				\end{itemize}	
-			\end{column}		
-		\end{columns}
+% Source: 2023-UniTO-interview.tex, item 15
+\begin{frame}[fragile]{Possible interactions at UniTO}
+		An interdisciplinary research project encompassing algebra, geometry and mathematical physics.
 		\vfill
-\end{frame}
-
-% Source: 2022-UCSC-interview.tex, item 6
-\begin{frame}{Results}
+		\center
+		\pause
+		\alert{potential interactions:} 
+		%
 		\vspace{1em}
-		
 		\begin{columns}
-			\begin{column}[T]{0.3\textwidth}
-				\centering
-				\onslide<1->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
-				}
-			\end{column}		
-			\begin{column}[T]{0.7\textwidth}
-				\begin{itemize}
-					\item[-] Explicit \emph{Homotopy comomentum map} coming from hydrodynamics ( ideal fluid configurations as Lie algebra action)
-					\item[-] Relations with \emph{knot theory} (hydrodinamics interpretation: links as concentrated vortices).
-				\end{itemize}
-			\end{column}		
-		\end{columns}	
-		
-		\vspace{1em}
-		\begin{columns}[T]
-			\begin{column}{0.3\textwidth}
-				\centering
-				\onslide<2->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
-				}
-			\end{column}		
-			\begin{column}{0.7\textwidth}
-				\begin{itemize}
-					\item<2->[-] Complete classification of Hamiltonian actions on spheres (multisymplectic w.r.t. the canonical volume form).
-					\item<2->[-] Explicit expression of momenta for $SO(n)\circlearrowleft S^n$ and other cases.
-				\end{itemize}
-			\end{column}		
-		\end{columns}		
-		
-		\vspace{1em}
-		\begin{columns}[T]
-			\begin{column}{0.3\textwidth}
-				\centering
-				\onslide<3->{
-					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Thesis}}
-				}
-			\end{column}		
-			\begin{column}{0.7\textwidth}
-				\begin{itemize}
-					\item<3->[-] Compatibility of \emph{Homotopy comomentum maps} w.r.t. gauge-related multisymplectic manifolds.
-					\item<3->[-] Relationship between the $L_\infty$-algebra of observables and \emph{higher courant algebroids.} 				
-				\end{itemize}	
-			\end{column}		
+			%
+			\pause
+			\hfill
+			\begin{column}{0.45\linewidth}
+				\textbf{Group:} Mathematical physics;
+				\\
+				\textbf{Project:} \href{https://www.dipmatematica.unito.it/do/progetti.pl/Show?_id=haax}{Geometric methods in mathematical Physics};
+				\\
+				\textbf{Coordinator:} \href{https://www.dipmatematica.unito.it/do/docenti.pl/Show?_id=maferrar#tab-didattica}{Prof. Marco Ferraris}
+				\\
+				\emph{"formalismo lagrangiano e formalismo hamiltoniano nel calcolo delle variazioni di ordine superiore su varietà fibrate"}
+			\end{column}	
+			%
+			\pause
+			\hfill
+			\begin{column}{0.45\linewidth}
+				\textbf{Group:} Mathematical physics;
+				\\
+				\textbf{Project:} \href{https://www.dipmatematica.unito.it/do/progetti.pl/Show?_id=haax}{Algebraic and Geometric structures in mathematical physics};
+				\\
+				\textbf{Coordinator:} \href{https://www.dipmatematica.unito.it/do/docenti.pl/Show?_id=mpalese#tab-profilo}{Prof. Marcella Palese}
+				\\
+				\emph{"studio della relazione tra simmetrie, leggi di conservazione e soluzioni in sistemi nonlineari, (...) applicazioni della geometria differenziale"}
+			\end{column}	
+			\hfill
+			%
 		\end{columns}
+		%
 		\vfill
+		\pause
+	  \center{
+	  \Huge\color{red} 
+	  \emph{Thank you for your attention!}}
+	  
+	  %
+	\end{frame}
+
+% Source: 2025-UCSC-interview.tex, item 5
+\begin{frame}{Potential Contributions to the Department}
+
+\begin{itemize}
+    \item \textbf{Participation in competitive funding schemes}:
+    ERC (Starting / Consolidator) and national programs such as FIS~3.
+
+    \item \textbf{Support to the international PhD school} through
+    joint training activities and potential collaborations with:
+    \begin{itemize}
+        \item KU Leuven (Marco Zambon, Miquel Cueca Ten)
+        \item University of Notre Dame (Pavel Mnev, Katrina Barron)
+    \end{itemize}
+
+    \item \textbf{Expansion of the department's research network} by 
+    strengthening existing collaborations across Lyon, Rome, Leuven, Bonn, and Salerno.
+
+    \item \textbf{Organization of workshops and doctoral courses}
+    aimed at fostering interaction among early-career researchers and senior faculty.
+
+    \item \textbf{Contribution to teaching activities} within the
+    mathematics curriculum at both undergraduate and graduate level.
+\end{itemize}
+
 \end{frame}
 
-% Source: 2022-UCSC-interview.tex, item 9
-\begin{frame}{Research goals (2022-2023)}
-  	%
-  	\vspace{-.5em}
-  	%
-	\begin{probox}[colback=white]{Multisymplectic regular reduction}
-		\begin{itemize}
-			\item[\cmark] Recent definition by Blacker:
-			\item[\smark] it involves a different notion of \emph{observables};
-			\item[\smark] reconcile with the $L_\infty$/homotopy framework.
-		\end{itemize}
-	\end{probox}
-	
-	\pause
-	\begin{probox}[]{Multisymplectic singular reduction}
-		\begin{itemize}
-			\item[\cmark] On-going collaboration with Blacker and Ryvkin:
-			\item[\smark] complete comparison with other known reduction schemes;
-			\item[\smark] higher analogue of \emph{cotangent reduction} theorems;
-			\item[\smark] relevant examples.
-		\end{itemize}
-	\end{probox}
+% Source: 2026-Sapienza-interview.tex, item 6
+\begin{frame}{The 3-I dimension}
+\small
 
- 	\pause
-	\begin{probox}[colback=white]{Geometric mechanics perspective}
-		\begin{itemize}
-			\item[\cmark] MS. geometry stemmed from a geometric formulation of classical field theories:
-			\item[\smark] modern development yet to be %fruitfully
-			reconciled with physics;
-			\item[\smark] reduction of scalar field w.r.t. Poincarè yields the usual field momenta?
-			\item[\smark] Streamlined procedure to retrieve ordinary field observables from the multisym. framework.
-		\end{itemize}
-	\end{probox}  
+\begin{columns}[T,onlytextwidth]
 
-	\pause
-	\begin{probox}[colbacktitle=yellow!15!white ,colback=yellow!15!white]{{[Reduction, Quantization]=0} ?}
-		\begin{itemize}
-			\item[\cmark] Preliminary results on $2$-plectic prequantization due to Sevestre and Wurzbacher:
-			\item[\smark] Investigate compatibility of reduction and prequantization schemes in the multisym. framework.
-		\end{itemize}
-	\end{probox}	
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faProjectDiagram\ Interdisciplinary}
+			\begin{itemize}
+				\item \textbf{Mathematics}: geometry, algebra, mathematical physics
+				\item \textbf{Physics}: classical fields, quantization
+				\item \textbf{Computer Science}: quantum algorithms
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faGlobeEurope\ International}
+			\begin{itemize}
+				\item \emph{Universit\'e Lyon 1}
+				\item \emph{Potsdam University}
+				\item \emph{Khalifa University}
+				\item \emph{CQT Singapore}
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+	\begin{column}{0.32\textwidth}
+		\begin{block}{\faHandshake\ Intersectoral}
+			\begin{itemize}
+				\item Collaboration with \href{https://inveriant.com/}{\emph{Inveriant LTD}}
+				\item QEC applications
+				\item Bridge toward quantum technologies
+			\end{itemize}
+		\end{block}
+	\end{column}
+
+\end{columns}
+
+\vfill
+
+\begin{center}
+	\fbox{
+		\begin{minipage}{0.86\textwidth}
+			\centering
+			\textbf{MultiPlexus:} higher geometry as a common language between fields, quantization and quantum information.
+		\end{minipage}
+	}
+\end{center}
+
 \end{frame}
 
-\section{Closing slides and acknowledgements}
+% Source: 2026-Sapienza-interview.tex, item 8
+\begin{frame}{Why Sapienza?}
+\small
 
-% Source: 2023-UniTO-interview.tex, item 16
-% Source: 2025-UCSC-interview.tex, item 20
-% Source: 2025-UniMiB-interview.tex, item 17
-% Source: 2026-Sapienza-interview.tex, item 9
-% Source: 2021-CTU-interview.tex, item 4
-% Source: 2021-EIMI-interview.tex, item 13
-% Source: 2022-UCSC-interview.tex, item 10
-% Source: 2022-UniBo-interview.tex, item 11
-% Source: 2023-Sapienza-interview.tex, item 17
-% Source: 2023-UniMiB-interview.tex, item 17
-\begin{frame}
-	\begin{center}
-	\Huge\emph{Backup Slides}
-	\end{center}
+\begin{center}
+	\includegraphics[width=0.62\linewidth]{Pictures/Why-Sapienza.png}
+\end{center}
+
+\vspace{0.35em}
+
+\begin{block}{A natural base for the ERC preparation}
+	\begin{itemize}
+		\item \textbf{Existing collaborations} within the Mathematics Department.
+		\item \textbf{Strong internal synergies} with other groups and departments.
+		\item \textbf{Geographical centrality} with respect to my Italian collaborators in \emph{Salerno} and \emph{Torino}.
+		\item \textbf{Proven support}: successful interaction with the International Research Office during my \emph{CIVIS-3i} fellowship.
+	\end{itemize}
+\end{block}
+
 \end{frame}
 
+% Closing alternatives and supporting material
 % Source: 2025-UCSC-interview.tex, item 19
 % Source: 2025-UniMiB-interview.tex, item 16
 \begin{frame}{}
@@ -4556,28 +4530,6 @@ Close without adding new material. Repeat the one-sentence project identity. The
 			\hfill
 		\end{columns}
 	\end{frame}
-
-% Source: 2021-EIMI-interview.tex, item 14
-\begin{frame}[t]{Other aknowledgements}
-	\begin{itemize}
-		\item Picture - Pendulum 13
-			\url{https://andrewjobling.com.au/home-1/everything-okay-becasue-pendulum-swings/}
-		\item Picture - Pendulum Phase Space
-			\url{https://iopscience.iop.org/article/10.1088/0143-0807/33/2/231}
-				\item Picture - Continuum deformation
-			\url{https://commons.wikimedia.org/wiki/File:Displacement_of_a_continuum.svg}
-		\item Animation - Reidmester moves
-			\url{http://realworldmath.tumblr.com/post/57577812688/what-the-hell-is-knot-theory-knot-theory-is-one}
-		\item Animation - Bubble rings
-			\url{https://www.facebook.com/Nassim.Haramein.official/videos/596203997519126/}
-		\item Picture - Whithead link 
-			\url{https://en.wikipedia.org/wiki/Whitehead_link}
-		\item Picture - Gauss linking number 
-			\url{https://www.maths.ed.ac.uk/~v1ranick/papers/ricca.pdf}
-		\item Picture - Borromean Rings
-			\url{https://en.wikipedia.org/wiki/Borromean_rings}	
-	\end{itemize}
-\end{frame}
 
 % Source: 2022-UniBo-interview.tex, item 10
 % Source: 2023-Sapienza-interview.tex, item 16
@@ -4645,7 +4597,44 @@ Close without adding new material. Repeat the one-sentence project identity. The
 		\end{columns}
 	\end{frame}
 
-\section{References}
+% Source: 2023-UniTO-interview.tex, item 16
+% Source: 2025-UCSC-interview.tex, item 20
+% Source: 2025-UniMiB-interview.tex, item 17
+% Source: 2026-Sapienza-interview.tex, item 9
+% Source: 2021-CTU-interview.tex, item 4
+% Source: 2021-EIMI-interview.tex, item 13
+% Source: 2022-UCSC-interview.tex, item 10
+% Source: 2022-UniBo-interview.tex, item 11
+% Source: 2023-Sapienza-interview.tex, item 17
+% Source: 2023-UniMiB-interview.tex, item 17
+\begin{frame}
+	\begin{center}
+	\Huge\emph{Backup Slides}
+	\end{center}
+\end{frame}
+
+% Source: 2021-EIMI-interview.tex, item 14
+\begin{frame}[t]{Other aknowledgements}
+	\begin{itemize}
+		\item Picture - Pendulum 13
+			\url{https://andrewjobling.com.au/home-1/everything-okay-becasue-pendulum-swings/}
+		\item Picture - Pendulum Phase Space
+			\url{https://iopscience.iop.org/article/10.1088/0143-0807/33/2/231}
+				\item Picture - Continuum deformation
+			\url{https://commons.wikimedia.org/wiki/File:Displacement_of_a_continuum.svg}
+		\item Animation - Reidmester moves
+			\url{http://realworldmath.tumblr.com/post/57577812688/what-the-hell-is-knot-theory-knot-theory-is-one}
+		\item Animation - Bubble rings
+			\url{https://www.facebook.com/Nassim.Haramein.official/videos/596203997519126/}
+		\item Picture - Whithead link 
+			\url{https://en.wikipedia.org/wiki/Whitehead_link}
+		\item Picture - Gauss linking number 
+			\url{https://www.maths.ed.ac.uk/~v1ranick/papers/ricca.pdf}
+		\item Picture - Borromean Rings
+			\url{https://en.wikipedia.org/wiki/Borromean_rings}	
+	\end{itemize}
+\end{frame}
+
 % Source: 2023-UniTO-interview.tex, item 36
 % Source: 2025-UCSC-interview.tex, item 35
 % Source: 2025-UniMiB-interview.tex, item 32

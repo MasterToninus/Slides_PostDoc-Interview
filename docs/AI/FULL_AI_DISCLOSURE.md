@@ -12,6 +12,7 @@ Working record of observed or retrospectively documented uses. For dates, tools 
 | Reconstruct historical assistance, correct the archive classification, and establish the two disclosure tables | Antonio / Codex | AI-0005. Historical Git trees, the July preparation conversation and December author instructions | Be for ERC is the earliest documented AI-assisted interview found in this collection. Earlier use cannot be excluded. No scientific review or approval is inferred. |
 | Resolve committed instruction conflicts and remove duplicate archive paths | Antonio / Codex | AI-0006. Git blob identities and merge-tree comparison | Twelve redundant paths removed. All canonical slide sources, styles and bibliographies retain their original blobs. |
 | Assemble the generic opening frame | Antonio / Codex | AI-0007. Author requested one cover with the MultiPlexus illustration | Reuses the existing AI-assisted title artwork. Eight historical title pages remain available in the archived sources. |
+| Organise the corpus into five interview sections | Antonio / Codex | AI-0008. Section names and sequence supplied by the author | Classified and moved existing frames with their notes and provenance. Added editable interview date and location to the generic cover. Scientific text retained. |
 
 ## Historical reconstruction
 
