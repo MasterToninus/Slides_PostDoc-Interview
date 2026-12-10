@@ -17,6 +17,11 @@ Working record of observed or retrospectively documented uses. For dates, tools 
 | Document selection-specific preparation records | Antonio / Codex | AI-0010. Author specified the directory and naming pattern | Repository instructions and directory guide. |
 | Verify and record the December 2026 Bicocca and Napoli interview instructions | Antonio / Codex | AI-0011. Public notices and candidate-supplied invitation | Administrative summaries only. Unknown durations and optional materials identified. |
 | Style the corpus section dividers | Antonio / Codex | AI-0012. Author requested clearer title pages | Typographic and colour changes confined to the checkpoint title frame. |
+| Prepare the final audience-facing disclosure slide | Antonio / Codex | AI-0013. Existing activity records and public guidance | Summarises documented functions for the generic corpus. Tailor the list to each actual talk. |
+
+## Presentation disclosure guidance
+
+The [European Research Area living guidelines](https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/updated-era-living-guidelines-responsible-use-generative-ai-research-2026-05-08_en) recommend transparency about meaningful AI assistance. Organisers can set their own placement and attribution rules. For example, [NAPNAP’s policy for continuing education](https://www.napnap.org/wp-content/uploads/Interim-Policy-on-Generative-AI_for-Website.pdf) calls for an opening disclosure and credits on relevant slides. Its scope is NAPNAP continuing education. No interview-specific disclosure format was identified in the Napoli or Bicocca instructions reviewed on 10 December 2026. The author requested a closing slide for this corpus. For each interview, check the invitation and report the functions and assets retained in that version.
 
 ## Historical reconstruction
 
