@@ -1,3 +1,11 @@
+%+------------------------------------------------------------------------+
+%| NOTE: Historical interview material; original metadata follows.
+%|       File: 2022-UniBo-interview.tex
+%| DATE: 2026-12-10 (build paths and header maintenance)
+%| Author: Antonio Michele Miti
+%| Credits: Author's LatexHeader.tex format; technical adaptation with Codex.
+%+------------------------------------------------------------------------+
+
 %+----------------------------------------------------------------------------+
 %| SLIDES: PostDoc interview presentation
 %| Contents: 7 slides
@@ -23,11 +31,11 @@
 
 
 %- Packages ----------------------------------------------------------------------------------------------
-\usepackage{custom-style}
+\usepackage{custom-style-legacy}
 
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
-\usetheme{toninus}
+\usetheme{toninus-legacy}
 
 \usepackage{textpos,eso-pic}
 \usepackage{fontawesome}
@@ -37,7 +45,7 @@
 
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
-\usetheme{toninus}
+\usetheme{toninus-legacy}
 
 %- T1tle P4g3 -------------------------------------------------------------------------------------------
 \title{Homotopy comomentum maps in Multisymplectic Geometry} 
@@ -109,7 +117,7 @@
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \begin{frame}[fragile]{Multisymplectic manifolds} %Fragile -->workaround tikzcd
 	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)}]
-	\includestandalone[width=0.95\textwidth]{../Pictures/Figure_multisym}	
+	\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
 	\end{defblock}
 	%
 	\begin{defblock}[Non-degenerate $(n+1)$-form]
@@ -220,16 +228,16 @@
 		\vspace{-2.5em}
 		\begin{center}
 		\ifHandout
-			\includestandalone{../Pictures/Figure_Observables}	
+			\includestandalone{Pictures/figure-observables}	
 		\else
-			\includestandalone{../Pictures/Frame_Observables}
+			\includestandalone{Pictures/frame-observables}
 		\fi				
 		\end{center}
 		\onslide<2->{
 			\hspace{.25em} with $n$ (skew-symmetric) multibrackets $(2 \leq k \leq n+1)$\\
 			\vspace{-1.5em}
 			\begin{center}
-				\includestandalone{../Pictures/Equation_Multibracket}	
+				\includestandalone{Pictures/equation-multibracket}	
 			\end{center}
 		}
 		%
@@ -282,9 +290,9 @@
 	\vfill
 	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)}]
 		\ifHandout
-			\includestandalone{../Pictures/Figure_Lifting}
+			\includestandalone{Pictures/figure-lifting}
 		\else
-			\includestandalone{../Pictures/Frame_Lifting}
+			\includestandalone{Pictures/frame-lifting}
 		\fi					
 	\end{defblock}
 	\vfill
@@ -454,7 +462,7 @@
 	Consider $(M,\omega)$ \alert{symplectic mfd.}
 	\only<3-11>{ and \alert{prequantizable} ($S^1$-bundle $P$, connection $\theta$)}
 	\vfill
-	\includestandalone[width=\textwidth]{../Pictures/Frame_BigDiagram_symplectic}
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
 	%
 	\begin{minipage}[t][2cm][t]{\textwidth}
 	\begin{itemize}
@@ -527,7 +535,7 @@
 	Consider now $\omega$ \alert{multisymplectic}
 	\vfill
 	%
-	\includestandalone[width=\textwidth]{../Pictures/Frame_BigDiagram_k-plectic}
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
 	%
 	\vfill
 	%
@@ -704,7 +712,7 @@
 \begin{frame}[t,allowframebreaks]{Extended Bibliography}
 	%\nocite{*}
 	\bibliographystyle{alpha}
-	\bibliography{bibfile}
+	\bibliography{bibfile-legacy}
 \end{frame}
 %------------------------------------------------------------------------------------------------
 

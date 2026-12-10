@@ -1,3 +1,11 @@
+%+------------------------------------------------------------------------+
+%| NOTE: Historical interview material; original metadata follows.
+%|       File: 2021-EIMI-interview.tex
+%| DATE: 2026-12-10 (build paths and header maintenance)
+%| Author: Antonio Michele Miti
+%| Credits: Author's LatexHeader.tex format; technical adaptation with Codex.
+%+------------------------------------------------------------------------+
+
 %+----------------------------------------------------------------------------+
 %| SLIDES: PostDoc interview presentation
 %| Contents: 7 slides
@@ -43,7 +51,7 @@
 
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
-\usetheme{toninus}
+\usetheme{toninus-legacy}
 
 %- T1tle P4g3 -------------------------------------------------------------------------------------------
 \title{Homotopy moment maps in Multisymplectic Geometry} 
@@ -54,8 +62,8 @@
   \begin{tabular}[h]{ccc}
       Università Cattolica del Sacro Cuore & $\qquad$ & KU Leuven \\
       Brescia, Italy & & Leuven, Belgium \\
-     % \href{https://dipartimenti.unicatt.it/dmf-home?rdeLocaleAttr=it}{\includegraphics[width=3.5cm]{./Logos/UnicattBS-logo}} & & 
-     % \href{https://wis.kuleuven.be/english}{\includegraphics[width=4cm]{./Logos/KULeuven_logo}}
+     % \href{https://dipartimenti.unicatt.it/dmf-home?rdeLocaleAttr=it}{\includegraphics[width=3.5cm]{Logos/UnicattBS-logo}} & & 
+     % \href{https://wis.kuleuven.be/english}{\includegraphics[width=4cm]{Logos/KULeuven_logo}}
   \end{tabular}      
 }
 \date[KULeuven_20] % (optional, should be abbreviation of conference name)
@@ -119,7 +127,7 @@
 %-------------------------------------------------------------------------------------------------------------------------------------------------
 \begin{frame}[fragile]{Multisymplectic manifolds} %Fragile -->workaround tikzcd
 	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)}]
-	\includestandalone[width=0.95\textwidth]{../Pictures/Figure_multisym}	
+	\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
 	\end{defblock}
 	%
 	\begin{defblock}[Non-degenerate $(n+1)$-form]
@@ -193,13 +201,13 @@ have a natural interpretation as 2-plectic manifolds.
 	\begin{defblock}[$L-\infty$ Algebra of observables ~\emph{(Rogers)}]
 		Is a chain-complex\\
 		\ifHandout
-			\includestandalone{../Pictures/Figure_Observables}	
+			\includestandalone{Pictures/figure-observables}	
 		\else
-			\includestandalone{../Pictures/Frame_Observables}
+			\includestandalone{Pictures/frame-observables}
 		\fi		
 		\onslide<2->{
 			with $n$ (skew-symmetric) multibrackets $(2 \leq k \leq n+1)$\\
-			\qquad\qquad\includestandalone{../Pictures/Equation_Multibracket}		
+			\qquad\qquad\includestandalone{Pictures/equation-multibracket}		
 		}
 		%
 	\end{defblock}
@@ -306,7 +314,7 @@ have a natural interpretation as 2-plectic manifolds.
   \begin{frame}{Hydrodynamical $\mathfrak{g}$- action (joint work with M. Spera)}
 	\begin{columns}[T] % align columns
 	\begin{column}{.4\textwidth}
-			\includegraphics[width=\linewidth]{../Pictures/Continuum_body_deformation}
+			\includegraphics[width=\linewidth]{Pictures/Continuum_body_deformation}
 	\end{column}
 	%
 	\hfill
@@ -553,7 +561,7 @@ A comoment exists if and only if $[\vartheta^*\omega-\pi^*\omega]=0\in H^{n+1}(G
 \begin{frame}{Diagram for gauge transformations in symplectic geometry}
 	%
 	\vfill
-	\includestandalone[width=\textwidth]{../Pictures/Frame_BigDiagram_symplectic}
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
 	%
 	\begin{itemize}
 		\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
@@ -577,7 +585,7 @@ A comoment exists if and only if $[\vartheta^*\omega-\pi^*\omega]=0\in H^{n+1}(G
 	Consider now $\omega$ multisymplectic...
 	\vfill
 	%
-	\includestandalone[width=\textwidth]{../Pictures/Frame_BigDiagram_k-plectic}
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-k-plectic}
 	%
 	\vfill
 	%
@@ -610,7 +618,7 @@ A comoment exists if and only if $[\vartheta^*\omega-\pi^*\omega]=0\in H^{n+1}(G
 		%
 		\begin{column}{.50\linewidth}
 			\begin{center}
-				\includegraphics[width=0.9\linewidth]{../Pictures/Covariant}			
+				\includegraphics[width=0.9\linewidth]{Pictures/Covariant}			
 			\end{center}
 		\end{column}
 		%

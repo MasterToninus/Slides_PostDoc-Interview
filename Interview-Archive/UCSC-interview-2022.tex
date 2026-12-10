@@ -1,3 +1,11 @@
+%+------------------------------------------------------------------------+
+%| NOTE: Historical interview material; original metadata follows.
+%|       File: 2022-UCSC-interview.tex
+%| DATE: 2026-12-10 (build paths and header maintenance)
+%| Author: Antonio Michele Miti
+%| Credits: Author's LatexHeader.tex format; technical adaptation with Codex.
+%+------------------------------------------------------------------------+
+
 %+----------------------------------------------------------------------------+
 %| SLIDES: PostDoc interview presentation
 %| Duration: 20 minutes
@@ -13,12 +21,12 @@
 
 	
 %- Packages ----------------------------------------------------------------------------------------------
-\usepackage{../custom-style}
+\usepackage{custom-style-legacy}
 
 
 
 %--Beamer Style-----------------------------------------------------------------------------------------------
-\usetheme{toninus}
+\usetheme{toninus-legacy}
 
 %- Macros -------------------------------------------------------------------------------------------
 \providecommand{\vHam}{\mathscr{v}}
@@ -53,7 +61,7 @@
 	#1,
 }
 
-\renewcommand{\action}{\curvearrowright}
+\providecommand{\action}{\curvearrowright}
 
 
 %- T1tle P4g3 -------------------------------------------------------------------------------------------
@@ -66,7 +74,7 @@
 	MPIM, Bonn, Germany 
 	\\
 	\vspace{.5em}
-	\href{https://www.mpim-bonn.mpg.de/}{\includegraphics[width=6cm]{../Logos/Mpim_logo}}
+	\href{https://www.mpim-bonn.mpg.de/}{\includegraphics[width=6cm]{Logos/Mpim_logo}}
 	\vspace{3em}
 }
 \date[Mpim_22] % (optional, should be abbreviation of conference name)
@@ -101,7 +109,7 @@
 	\vfill
 	\pause
 	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)} \cite{Cantrun2017}]
-		\includestandalone[width=0.95\textwidth]{../Pictures/Figure_multisym}	
+		\includestandalone[width=0.95\textwidth]{Pictures/figure-multisym}	
 	\end{defblock}
 	%
 	\vfill
@@ -307,7 +315,7 @@
 			\begin{column}[T]{0.3\textwidth}
 				\centering
 				\onslide<1->{
-					\fbox{\includegraphics[width=.9\textwidth]{../Pictures/cover-JAMS}}
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JAMS}}
 				}
 			\end{column}		
 			\begin{column}[T]{0.7\textwidth}
@@ -323,7 +331,7 @@
 			\begin{column}{0.3\textwidth}
 				\centering
 				\onslide<2->{
-					\fbox{\includegraphics[width=.9\textwidth]{../Pictures/cover-JSG}}
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-JSG}}
 				}
 			\end{column}		
 			\begin{column}{0.7\textwidth}
@@ -339,7 +347,7 @@
 			\begin{column}{0.3\textwidth}
 				\centering
 				\onslide<3->{
-					\fbox{\includegraphics[width=.9\textwidth]{../Pictures/cover-Thesis}}
+					\fbox{\includegraphics[width=.9\textwidth]{Pictures/cover-Thesis}}
 				}
 			\end{column}		
 			\begin{column}{0.7\textwidth}
@@ -388,7 +396,7 @@
 	\pause
 	\begin{columns}
 		\begin{column}{0.40\textwidth}
-			\includegraphics[width=\textwidth]{../Pictures/LessigReduction-pic}
+			\includegraphics[width=\textwidth]{Pictures/LessigReduction-pic}
 		\end{column}	
 		
 		\begin{column}{0.6\textwidth}
@@ -475,7 +483,7 @@
 		\hspace{.25em} Is a cochain-complex $(L,\{\cdot\}_1)$ \\
 		\vspace{-1em}
 		\begin{center}
-			\includestandalone{../Pictures/Frame_Observables}
+			\includestandalone{Pictures/frame-observables}
 		\end{center}
 		\onslide<2->{
 			\bigskip
@@ -483,7 +491,7 @@
 			\vspace{-1em}
 			\onslide<3->{
 				\begin{center}
-					\includestandalone{../Pictures/Equation_Multibracket}	
+					\includestandalone{Pictures/equation-multibracket}	
 				\end{center}
 			}
 			\medskip
@@ -499,7 +507,7 @@
 	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
 	\vfill
 	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)} \cite{Callies2016}]
-			\includestandalone{../Pictures/Frame_Lifting}
+			\includestandalone{Pictures/frame-lifting}
 	\end{defblock}
 	\onslide<4->{
 	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
@@ -550,7 +558,7 @@
 % https://en.wikibooks.org/wiki/LaTeX/Bibliographies_with_biblatex_and_biber
 \begin{frame}[t,allowframebreaks]{Extended Bibliography}
 	\bibliographystyle{alpha}
-	\bibliography{bibfile}
+	\bibliography{bibfile-legacy}
 \end{frame}
 %------------------------------------------------------------------------------------------------
 
