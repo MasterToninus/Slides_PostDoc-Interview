@@ -1,0 +1,14 @@
+name: Check interview sections
+on: push
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          latexmk -pdf -shell-escape -interaction=nonstopmode -halt-on-error Corpus-interview.tex > build.log || { tail -60 build.log; exit 1; }
+          cat Corpus-interview.toc
+          test "$(grep -c 'beamer@sectionintoc' Corpus-interview.toc)" = 5
