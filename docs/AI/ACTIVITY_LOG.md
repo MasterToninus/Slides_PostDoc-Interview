@@ -1,0 +1,11 @@
+# AI activity log
+
+One row per distinct activity. Dates in the second column record entry into this log. Historical activity dates appear in the activity column. See the [full disclosure](FULL_AI_DISCLOSURE.md) for exact functions and evidentiary limits.
+
+| ID | Recorded on | Human | Tool | Models | Activity / affected material | Evidence / output status | Checks / unknowns | First effect commit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI-0001 | 2026-12-10 | Antonio | ChatGPT | Unknown | 2026-07-09: draft MultiPlexus interview slides, illustrations and timed speaking notes | Historical conversation and July Git snapshot; AI-assisted material retained alongside reused slides | Ten asset names matched. Exact revisions, review and presented version unknown | [b04034e](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/b04034ee8ae0daf9bbc0a33e5142c20472709e44) |
+| AI-0002 | 2026-12-10 | Antonio | Codex | GPT-6 family; exact version unknown | Draft README and inventory the archived interviews | Repository documentation | Source inventory checked | [7c58dbc](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/7c58dbcf31f732357d1eb096c4941b643bcd6495) |
+| AI-0003 | 2026-12-10 | Antonio | Codex | GPT-6 family; exact version unknown | Archive the baseline; adapt proposal and cover-letter instructions | Repository organisation and agent policy | Original tree hash verified. Provenance classification later corrected | [1412481](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/1412481c37617e93620c4833b847668f16d8f22f) |
+| AI-0004 | 2026-12-10 | Antonio | Codex | GPT-6 family; exact version unknown | Assemble corpus and standardise archive files and build paths | Committed LaTeX and documentation | Headers and local links checked; TeX Live compiled the corpus, ten interviews and supplementary frames | [c6710ae](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/c6710ae0457f4ab2ce9d1d8d3a07cbb416e927b4) |
+| AI-0005 | 2026-12-10 | Antonio | Codex | GPT-6 family; exact version unknown | Reconstruct July provenance, reclassify the Sapienza source and introduce local disclosure records | Historical comparison and records prepared in response to author | Chat evidence corroborates Git; absolute priority and final delivery remain unknown | PENDING |

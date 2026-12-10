@@ -2,7 +2,7 @@
 
 LaTeX Beamer slides by Antonio Michele Miti for postdoctoral and fellowship interviews. The talks cover multisymplectic geometry, higher structures and classical field theory. Each source adapts the research programme to a particular interview.
 
-The author classifies the complete [historical collection](Archive-Interview/Pre-AI/) as pre-AI. The exact historical sources are available at [b04034e](https://github.com/MasterToninus/Slides_PostDoc-Interview/tree/b04034e). The root documentation records the later AI-assisted reorganisation. See the [editing instructions](AGENTS.md) for future adaptations.
+The [pre-AI archive](Archive-Interview/Pre-AI/) holds the earlier interviews. Sapienza Be for ERC (July 2026) is the earliest interview with documented AI assistance in this collection. Its [source](Archive-Interview/Post-AI/2026-Sapienza-interview.tex) combines reused Bicocca material with an AI-assisted draft, illustrations and notes. See the [full disclosure](docs/AI/FULL_AI_DISCLOSURE.md), [activity log](docs/AI/ACTIVITY_LOG.md) and [editing instructions](AGENTS.md).
 
 ## The interview corpus
 
@@ -14,7 +14,7 @@ The author expands and refines the corpus. For a particular invitation, the AI s
 
 | Year | Interview | Source and focus |
 | --- | --- | --- |
-| 2026 | Be for ERC | [MultiPlexus](Archive-Interview/Pre-AI/2026-Sapienza-interview.tex). The twelve-month research plan and the proposed ERC project on $k$-plectic geometry. |
+| 2026 | Be for ERC | [MultiPlexus](Archive-Interview/Post-AI/2026-Sapienza-interview.tex). The twelve-month research plan and the proposed ERC project on $k$-plectic geometry. |
 | 2025 | Università Cattolica del Sacro Cuore | [Research overview](Archive-Interview/Pre-AI/2025-UCSC-interview.tex). Academic background, research statement and proposal. |
 | 2025 | Università di Milano-Bicocca | [Research overview](Archive-Interview/Pre-AI/2025-UniMiB-interview.tex). Research statement and proposal. |
 | 2023 | Università di Torino | [Research overview](Archive-Interview/Pre-AI/2023-UniTO-interview.tex). Research proposal and possible collaborations at UniTO. |
@@ -27,7 +27,7 @@ Run from the repository root with pdfLaTeX, BibTeX, `latexmk` and a full TeX dis
 
 ```sh
 latexmk -pdf -shell-escape Corpus-interview.tex
-latexmk -pdf -shell-escape Archive-Interview/Pre-AI/2026-Sapienza-interview.tex
+latexmk -pdf -shell-escape Archive-Interview/Post-AI/2026-Sapienza-interview.tex
 ```
 
 The root holds the Beamer themes, shared styles and bibliographies. Files with the `-legacy` suffix retain earlier versions. [Pictures](Pictures/) contains the standalone sources and images. [Logos](Logos/) contains institutional logos. The [supplementary frames](Archive-Interview/Pre-AI/supplementary-frames.tex) are also represented in the corpus.

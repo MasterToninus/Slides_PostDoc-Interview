@@ -2,7 +2,7 @@
 
 ## Archive and provenance
 
-The author classifies the interview collection at commit `b04034e` as pre-AI. That commit preserves the original tree. The working archival sources now live in `Archive-Interview/Pre-AI/` with standard names, headers and root-relative dependencies. The classification describes the historical talks. Retain individual asset credits and licences. The root README and these instructions are AI-assisted repository documentation.
+The historical baseline is commit `b04034e`. The author classifies the earlier interviews under `Archive-Interview/Pre-AI/`. The July 2026 Sapienza Be for ERC talk belongs in `Archive-Interview/Post-AI/`; it combines historical material with documented ChatGPT assistance. Use the disclosure for inherited material and individual asset credits.
 
 Preserve archived slide content, notes, historical metadata and credits. Record and scope technical maintenance separately. Start an AI-assisted adaptation in `Archive-Interview/Post-AI/` when one is requested. Use a year-first filename such as `YYYY-Institution-interview.tex`; identify the baseline and ensure the new source resolves its theme, figures and bibliography. Record whether the talk is a draft, approved or delivered only when supported by evidence.
 
@@ -42,3 +42,9 @@ Start every `.tex` source with the author's [LaTeX header convention](https://gi
 ```
 
 Preserve historical metadata beneath the header. Distinguish a technical change from a scientific revision, approval or delivery. Record unknown authorship explicitly. For new standalone figures, use lowercase descriptive names separated by hyphens.
+
+## Maintain the local AI disclosure
+
+For every distinct AI activity affecting interviews, the corpus or repository maintenance, update [the activity log](docs/AI/ACTIVITY_LOG.md) and [the full disclosure table](docs/AI/FULL_AI_DISCLOSURE.md) as part of the same task. Update existing rows when refining the same activity. Record the human, tool, known model, date, exact function, affected talk/frames/assets, evidence, retained extent, checks and actual author review. Identify inherited AI contributions when selecting a corpus frame. Distinguish technical editing, generated text, images, speaker notes and scientific sources. Record uncertainties and separate draft, approval and delivery.
+
+Use one stable activity ID per intervention. For the current first-effect commit enter `PENDING`; fill it at the next independently necessary authorised commit. Use `UNKNOWN` for historical gaps. Never make a separate commit solely to fill its own hash. Maintain these local records even when a per-call entry also belongs in the shared application matrix. Keep private prompts and personal correspondence out of public records.
