@@ -3,3 +3,10 @@
 Keep one Markdown file per selection. Name it `AAAA-Istitute-info.md`, using the four-digit year and the same institution key as the corresponding talk. For example, `2026-Sapienza-info.md` pairs with `2026-Sapienza-interview.tex`.
 
 Use the record to recover the call, host group, interview requirements and preparation decisions. Update it when the invitation or the author's decisions supply new information. See the [agent instructions](../../AGENTS.md#postdoc-selection-records).
+
+## Selection records
+
+| Interview (CET) | Selection |
+| --- | --- |
+| 16 December 2026, 09:00 | [Milano-Bicocca, 2026-IPD-071/01](2026-UniMiB-info.md) |
+| 17 December 2026, 09:30 | [Napoli Federico II, IPD-07-2026-DMA](2026-UniNA-info.md) |
