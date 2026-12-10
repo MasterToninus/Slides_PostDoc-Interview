@@ -1,0 +1,18 @@
+name: Render interview cover
+on: push
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile the corpus and render page one
+        shell: bash
+        run: |
+          latexmk -pdf -shell-escape -interaction=nonstopmode -halt-on-error Corpus-interview.tex > build.log || { tail -60 build.log; exit 1; }
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=jpeg -dJPEGQ=88 -dFirstPage=1 -dLastPage=1 -r180 -sOutputFile=cover.jpg Corpus-interview.pdf
+          echo BEGIN_COVER
+          base64 -w 1000 cover.jpg
+          echo END_COVER
