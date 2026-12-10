@@ -54,13 +54,33 @@
 		}
 }
 
-\renewcommand{\checkpoint}[0]{
-	\setcounter{tocdepth}{2}
-	\addtocounter{framenumber}{-1}
- 	\begin{frame}[t]{Outline}
-			\tableofcontents[currentsection,currentsubsection]
-	\end{frame}
+% Source: 2023-UniTO-interview.tex, item 2
+% Source: 2023-UniTO-interview.tex, item 5
+% Source: 2023-UniTO-interview.tex, item 10
+% Source: 2023-UniTO-interview.tex, item 14
+% Source: 2023-UniTO-interview.tex, item 31
+% Source: 2021-CTU-interview.tex, item 8
+% Source: 2021-EIMI-interview.tex, item 4
+% Source: 2021-EIMI-interview.tex, item 11
+% Source: 2022-UCSC-interview.tex, item 2
+% Source: 2022-UCSC-interview.tex, item 7
+% Source: 2022-UniBo-interview.tex, item 6
+% Source: 2023-UniMiB-interview.tex, item 3
+% Source: 2023-UniMiB-interview.tex, item 7
+% Source: 2023-UniMiB-interview.tex, item 12
+\renewcommand{\checkpoint}{%
+  \begingroup
+  \setbeamertemplate{navigation symbols}{}
+  \begin{frame}[plain,noframenumbering]
+    \null
+  \end{frame}
+  \begin{frame}[plain,c,noframenumbering]
+    \centering
+    {\usebeamerfont{title}\usebeamercolor[fg]{title}\insertsectionhead\par}
+  \end{frame}
+  \endgroup
 }
+\AtBeginSection[]{\checkpoint}
  
 \newcommand{\takehome}[1]{%
 \begin{center}
@@ -109,21 +129,6 @@
 % Source: 2022-UniBo-interview.tex, item 2
 \outline
 
-% Source: 2023-UniTO-interview.tex, item 2
-% Source: 2023-UniTO-interview.tex, item 5
-% Source: 2023-UniTO-interview.tex, item 10
-% Source: 2023-UniTO-interview.tex, item 14
-% Source: 2023-UniTO-interview.tex, item 31
-% Source: 2021-CTU-interview.tex, item 8
-% Source: 2021-EIMI-interview.tex, item 4
-% Source: 2021-EIMI-interview.tex, item 11
-% Source: 2022-UCSC-interview.tex, item 2
-% Source: 2022-UCSC-interview.tex, item 7
-% Source: 2022-UniBo-interview.tex, item 6
-% Source: 2023-UniMiB-interview.tex, item 3
-% Source: 2023-UniMiB-interview.tex, item 7
-% Source: 2023-UniMiB-interview.tex, item 12
-\checkpoint
 
 \section{Candidate Resume}
 
