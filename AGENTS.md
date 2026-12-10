@@ -1,22 +1,3 @@
-<<<<<<< HEAD
-# Agent instructions
-
-<!-- BEGIN USER COMMIT PROVENANCE POLICY -->
-## Commit provenance policy — 17 October 2026
-
-Apply this convention whenever you create or propose a new commit message for this user's repositories:
-
-- Start the subject with `[AI] ` for predominantly AI-generated content (approximately 90% AI).
-- Start the subject with `[AI-Human] ` for content developed interactively by the human and an AI.
-- Use no provenance tag only for content classified as human-authored. Never omit the tag to present AI-generated or AI-assisted changes as human-only.
-
-Use exactly these capitalizations and put the tag before any existing conventional-commit prefix, for example `[AI-Human] docs: revise the AI policy`. Classify the origin of the committed changes, not the account running Git. A prompt or approval alone does not turn predominantly AI-generated content into human-authored content. State uncertainty rather than inventing an exact percentage or silently claiming human provenance.
-
-Check the subject before committing and retain the appropriate tag in any newly authored squash or merge message. Pass this convention to delegated agents and commit-message generators. When initializing a new repository for this user, carry this policy into its agent instructions.
-
-This prospective rule supersedes older tag spellings; preserve historical commit messages and records. Continue to respect the current task's scope and existing commit/push permissions. This labeling policy does not itself require a commit or push.
-<!-- END USER COMMIT PROVENANCE POLICY -->
-=======
 # Instructions for interview talks
 
 ## Archive and provenance
@@ -36,7 +17,23 @@ Preserve archived slide content, notes, historical metadata and credits. Record 
 
 ## Git and author review
 
-Before an authorised commit, report changes in Italian. Write the commit subject in English. Prefix predominantly AI-generated changes with `[AI] ` and interactively developed changes with `[AI-Human] `. Omit the prefix only for human-authored changes. Classify the intervention being committed, preserving the provenance of the underlying material. Apply the same convention to new squash and merge messages. Existing approvals apply only to their documented scope. Contact, submission and publication of interview material require the author's instruction.
+Before an authorised commit, report changes in Italian. Write the commit subject in English. Existing approvals apply only to their documented scope. Contact, submission and publication of interview material require the author's instruction.
+
+<!-- BEGIN USER COMMIT PROVENANCE POLICY -->
+## Commit provenance policy (17 October 2026)
+
+Apply this convention whenever you create or propose a new commit message for this user's repositories:
+
+- Start the subject with `[AI] ` for predominantly AI-generated content (approximately 90% AI).
+- Start the subject with `[AI-Human] ` for content developed interactively by the human and an AI.
+- Use no provenance tag only for content classified as human-authored. Never omit the tag to present AI-generated or AI-assisted changes as human-only.
+
+Use exactly these capitalizations and put the tag before any existing conventional-commit prefix, for example `[AI-Human] docs: revise the AI policy`. Classify the origin of the committed changes, not the account running Git. A prompt or approval alone does not turn predominantly AI-generated content into human-authored content. State uncertainty rather than inventing an exact percentage or silently claiming human provenance.
+
+Check the subject before committing and retain the appropriate tag in any newly authored squash or merge message. Pass this convention to delegated agents and commit-message generators. When initializing a new repository for this user, carry this policy into its agent instructions.
+
+This prospective rule supersedes older tag spellings; preserve historical commit messages and records. Continue to respect the current task's scope and existing commit/push permissions. This labeling policy does not itself require a commit or push.
+<!-- END USER COMMIT PROVENANCE POLICY -->
 
 Source policies: [Research-Statement](https://github.com/MasterToninus/Research-Statement/blob/HEAD/AGENTS.md) and [Cover-Letter](https://github.com/MasterToninus/Cover-Letter/blob/HEAD/AGENTS.md).
 
@@ -67,4 +64,3 @@ Preserve historical metadata beneath the header. Distinguish a technical change 
 For every distinct AI activity affecting interviews, the corpus or repository maintenance, update [the activity log](docs/AI/ACTIVITY_LOG.md) and [the full disclosure table](docs/AI/FULL_AI_DISCLOSURE.md) as part of the same task. Update existing rows when refining the same activity. Record the human, tool, known model, date, exact function, affected talk/frames/assets, evidence, retained extent, checks and actual author review. Identify inherited AI contributions when selecting a corpus frame. Distinguish technical editing, generated text, images, speaker notes and scientific sources. Record uncertainties and separate draft, approval and delivery.
 
 Use one stable activity ID per intervention. For the current first-effect commit enter `PENDING`; fill it at the next independently necessary authorised commit. Use `UNKNOWN` for historical gaps. Never make a separate commit solely to fill its own hash. Maintain these local records even when a per-call entry also belongs in the shared application matrix. Keep private prompts and personal correspondence out of public records.
->>>>>>> 4443ac372a2ccbe1a43e63784c2e536e861e1b9d
