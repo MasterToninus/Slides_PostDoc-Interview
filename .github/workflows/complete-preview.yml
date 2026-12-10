@@ -1,0 +1,43 @@
+name: Preview complete interview corpus
+on: push
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          latexmk -pdf -shell-escape -interaction=nonstopmode -halt-on-error Corpus-interview.tex > build.log || { tail -60 build.log; exit 1; }
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=txtwrite -dTextFormat=3 -sOutputFile='page-%04d.txt' Corpus-interview.pdf
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          pages = [' '.join(p.read_text(encoding='utf-8-sig').split()) for p in sorted(Path('.').glob('page-*.txt'))]
+          titles = ['Candidate Resume','Research Context','Results','Research proposal','Fitness with the host group']
+          indexes = [pages.index(f'Section {n} {title}') for n, title in enumerate(titles,1)]
+          chosen = [1] + [i+1 for i in indexes] + [indexes[k]+2 for k in (0,2,4)]
+          print("PREVIEW_PAGES", len(pages), chosen)
+          for n,p in enumerate(chosen):
+              subprocess.run(['gs','-q','-dSAFER','-dBATCH','-dNOPAUSE','-sDEVICE=jpeg',f'-dFirstPage={p}',f'-dLastPage={p}','-r110',f'-sOutputFile=thumb{n}.jpg','Corpus-interview.pdf'],check=True)
+          PY
+          command -v montage && montage thumb?.jpg -tile 3x3 -geometry 450x338+6+6 -background '#dddddd' -quality 83 preview.jpg || {
+          python3 - <<'PY'
+          from PIL import Image,ImageOps
+          canvas=Image.new('RGB',(1386,1050),'#dddddd')
+          for n in range(9):
+              im=Image.open(f'thumb{n}.jpg')
+              im.thumbnail((450,338))
+              canvas.paste(im,(n%3*462+6,n//3*350+6))
+          canvas.save('preview.jpg',quality=83)
+          PY
+          }
+          echo BEGIN_IMAGE
+          base64 -w 1000 preview.jpg
+          echo END_IMAGE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Corpus-interview
+          path: Corpus-interview.pdf
