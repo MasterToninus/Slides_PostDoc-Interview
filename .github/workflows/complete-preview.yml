@@ -25,17 +25,23 @@ jobs:
           for n,p in enumerate(chosen):
               subprocess.run(['gs','-q','-dSAFER','-dBATCH','-dNOPAUSE','-sDEVICE=jpeg',f'-dFirstPage={p}',f'-dLastPage={p}','-r110',f'-sOutputFile=thumb{n}.jpg','Corpus-interview.pdf'],check=True)
           PY
-          command -v montage && montage thumb?.jpg -tile 3x3 -geometry 450x338+6+6 -background '#dddddd' -quality 83 preview.jpg || {
-          python3 - <<'PY'
-          from PIL import Image,ImageOps
-          canvas=Image.new('RGB',(1386,1050),'#dddddd')
-          for n in range(9):
-              im=Image.open(f'thumb{n}.jpg')
-              im.thumbnail((450,338))
-              canvas.paste(im,(n%3*462+6,n//3*350+6))
-          canvas.save('preview.jpg',quality=83)
-          PY
-          }
+          cat > contact.tex <<'TEX'
+          \documentclass[border=2pt]{standalone}
+          \usepackage{graphicx}
+          \begin{document}
+          \setlength{\tabcolsep}{1pt}
+          \begin{tabular}{ccc}
+          \includegraphics[width=6cm]{thumb0.jpg}&\includegraphics[width=6cm]{thumb1.jpg}&\includegraphics[width=6cm]{thumb2.jpg}\\
+          \includegraphics[width=6cm]{thumb3.jpg}&\includegraphics[width=6cm]{thumb4.jpg}&\includegraphics[width=6cm]{thumb5.jpg}\\
+          \includegraphics[width=6cm]{thumb6.jpg}&\includegraphics[width=6cm]{thumb7.jpg}&\includegraphics[width=6cm]{thumb8.jpg}
+          \end{tabular}
+          \end{document}
+          TEX
+          pdflatex -halt-on-error -interaction=batchmode contact.tex
+          gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=jpeg -dJPEGQ=85 -r150 -sOutputFile=overview.jpg contact.pdf
+          echo BEGIN_OVERVIEW
+          base64 -w 1000 overview.jpg
+          echo END_OVERVIEW
           echo BEGIN_IMAGE
           base64 -w 1000 disclosure.jpg
           echo END_IMAGE
