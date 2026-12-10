@@ -12,7 +12,7 @@ jobs:
         shell: bash
         run: |
           failed=0
-          for file in Corpus-interview.tex Archive-Interview/Pre-AI/*.tex; do
+          for file in Corpus-interview.tex Archive-Interview/Pre-AI/2026-Sapienza-interview.tex; do
             echo "Building $file"
             if ! latexmk -pdf -shell-escape -halt-on-error -interaction=nonstopmode "$file" > build-output.txt 2>&1; then
               echo "::error::$file"

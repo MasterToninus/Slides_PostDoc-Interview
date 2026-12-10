@@ -220,7 +220,7 @@
 \maketitle
 \endgroup
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 1
+% Source: 2026-Sapienza-interview.tex, item 1
 \begingroup
 \subtitle{}
 \title{\LARGE MultiPlexus}%\vspace{-.5em}}
@@ -474,7 +474,7 @@ Introduce yourself, the acronym, and the three-part structure. State immediately
 	\faBook
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 2
+% Source: 2026-Sapienza-interview.tex, item 2
 \begin{frame}{About me}
 
 	\begin{block}{Academic trajectory}
@@ -520,7 +520,7 @@ Introduce yourself, the acronym, and the three-part structure. State immediately
 % Source: 2023-UniTO-interview.tex, item 7
 % Source: 2025-UCSC-interview.tex, item 7
 % Source: 2025-UniMiB-interview.tex, item 4
-% Source: 2026-BE-FOR-ERC-interview.tex, item 10
+% Source: 2026-Sapienza-interview.tex, item 10
 % Source: 2023-Sapienza-interview.tex, item 4
 % Source: 2023-UniMiB-interview.tex, item 4
 \begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
@@ -556,103 +556,8 @@ Introduce yourself, the acronym, and the three-part structure. State immediately
 	\end{block}
 \end{frame}
 
-% Source: 2023-UniTO-interview.tex, item 8
-% Source: 2025-UCSC-interview.tex, item 8
-% Source: 2025-UniMiB-interview.tex, item 5
-% Source: 2026-BE-FOR-ERC-interview.tex, item 11
-% Source: 2022-UCSC-interview.tex, item 4
-% Source: 2023-Sapienza-interview.tex, item 5
-% Source: 2023-UniMiB-interview.tex, item 5
-\begin{frame}{Observables in \textbf{multisymplectic geometry}}
-	%
-	\begin{defblock}[Hamiltonian $(n-1)$-forms]
-		\begin{displaymath}
-			\Omega^{n-1}_{ham}(M,\omega) 	:=
-			\biggr\{ \sigma \in  \Omega^{n-1}(M) \; \biggr\vert \; 
-				\exists \vHam_\sigma \in \mathfrak{X}(M) ~:~ 
-				\tikz[baseline,remember picture]{\node[rounded corners,
-                        fill=orange!5,draw=orange!30,anchor=base]            
-            			(target) {$d \sigma = -\iota_{\vHam_\sigma} \omega$ };
-            	}				
-				~\biggr\} 
-			\end{displaymath}
-	\end{defblock}
-	%
-	\onslide<2>{
-		\tikz[overlay,remember picture]
-		{
-			\node[rounded corners,
-                 fill=orange!5,draw=orange!30,anchor=base]
-            	 (base) at ($(current page.north east)-(2,1)$) [rotate=-0,text width=3.5cm,align=center] {\footnotesize{\textcolor{red}{Hamilton-DeDonder-Weyl \\equation}}};
-		}	
-		\begin{tikzpicture}[overlay,remember picture]
-		    	\path[->] (base.south east) edge[bend left,red](target.east);
-	    \end{tikzpicture}
-	}
-	%
-	\vspace{-1em}
-	\pause
-	\begin{columns}[T]
-		\setlength{\belowdisplayskip}{5pt}
-		\begin{column}{.50\linewidth}
-			%
-			\centering \it
-			$-$ symplectic case $-$
-			\onslide<3->{
-			\begin{thmblock}[Observables Poisson algebra]
-				$C^\infty(M,\omega)$ endowed with
-				\vspace{-.5em}
-				\begin{displaymath}
-					\lbrace \sigma_1, \sigma_2 \rbrace =			
-					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
-					~= \mathcal{L}_{\vHam_1} \sigma_2
-				\end{displaymath}			
-				forms a Poisson algebra.
-			\end{thmblock}
-			}
-			%
-			\onslide<4->{
-			\vspace{1em}
-			\begin{itemize}
-				\item[\cmark] Skew-symmetric;
-				\item[\cmark] multiplication of observables;
-				\item[\cmark] Leibniz Rule;
-				\item[\cmark] Jacobi equation;
-			\end{itemize}		
-			}		
-		\end{column}	
-		%
-		\onslide<1->{\vrule{}}
-		%
-		\begin{column}{.50\linewidth}
-			\centering \it
-			$-$ $n$-plectic case $-$
-			\onslide<5->{			
-			\begin{thmblock}[Observables $L_\infty$-algebra]
-				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
-				\vspace{-.5em}
-				\begin{displaymath}
-					\lbrace \sigma_1, \sigma_2 \rbrace =			
-					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
-				\end{displaymath}			
-				can be extended to a \\ $L_\infty-algebra$.
-			\end{thmblock}
-			}
-			%
-			\onslide<6->{
-			\begin{itemize}
-				\item[\cmark] Skew-symmetric;
-				\item[\xmark] multiplication of observables;
-				\item[\xmark] Jacobi equation;
-				%\\ \hspace*{4.25em} full-fledged Jacobi equation;
-				\item[\smark] Jacobi equation \emph{up to homotopies}.
-			\end{itemize}			
-			}
-		\end{column}	
-	\end{columns}
-\end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 31
+% Source: 2026-Sapienza-interview.tex, item 31
 \begin{frame}{1. The geometric setting}
 \begin{columns}[T]
   \begin{column}{0.52\textwidth}
@@ -908,27 +813,6 @@ have a natural interpretation as 2-plectic manifolds.
 
 }
 
-% Source: 2021-EIMI-interview.tex, item 9
-\begin{frame}{Diagram for gauge transformations in symplectic geometry}
-	%
-	\vfill
-	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
-	%
-	\begin{itemize}
-		\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
-		\item<3-> ... and also a Lie Algebroid.
-		\item<4-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
-		\item<5-> There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$;
-		\item<6-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
-		\item<7-> There is a natural isomorphism in the Lie Alg.oids category,
-		\item<8-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ , \alert{the central square commutes!}.
-	\end{itemize}
-	%
-\end{frame}
-\note[itemize]{
-	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
-	\item Vertical maps are also known as \emph{Gauge transformations}
-}
 
 % Source: 2022-UCSC-interview.tex, item 3
 \begin{frame}[t, fragile]{Research Framework:  \textbf{multisymplectic geometry}} %Fragile -->workaround tikzcd
@@ -1042,10 +926,129 @@ have a natural interpretation as 2-plectic manifolds.
 
 \section{Observables, gauge transformations and higher algebroids}
 
+% Source: 2023-UniTO-interview.tex, item 8
+% Source: 2025-UCSC-interview.tex, item 8
+% Source: 2025-UniMiB-interview.tex, item 5
+% Source: 2026-Sapienza-interview.tex, item 11
+% Source: 2022-UCSC-interview.tex, item 4
+% Source: 2023-Sapienza-interview.tex, item 5
+% Source: 2023-UniMiB-interview.tex, item 5
+\begin{frame}{Observables in \textbf{multisymplectic geometry}}
+	%
+	\begin{defblock}[Hamiltonian $(n-1)$-forms]
+		\begin{displaymath}
+			\Omega^{n-1}_{ham}(M,\omega) 	:=
+			\biggr\{ \sigma \in  \Omega^{n-1}(M) \; \biggr\vert \; 
+				\exists \vHam_\sigma \in \mathfrak{X}(M) ~:~ 
+				\tikz[baseline,remember picture]{\node[rounded corners,
+                        fill=orange!5,draw=orange!30,anchor=base]            
+            			(target) {$d \sigma = -\iota_{\vHam_\sigma} \omega$ };
+            	}				
+				~\biggr\} 
+			\end{displaymath}
+	\end{defblock}
+	%
+	\onslide<2>{
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=orange!5,draw=orange!30,anchor=base]
+            	 (base) at ($(current page.north east)-(2,1)$) [rotate=-0,text width=3.5cm,align=center] {\footnotesize{\textcolor{red}{Hamilton-DeDonder-Weyl \\equation}}};
+		}	
+		\begin{tikzpicture}[overlay,remember picture]
+		    	\path[->] (base.south east) edge[bend left,red](target.east);
+	    \end{tikzpicture}
+	}
+	%
+	\vspace{-1em}
+	\pause
+	\begin{columns}[T]
+		\setlength{\belowdisplayskip}{5pt}
+		\begin{column}{.50\linewidth}
+			%
+			\centering \it
+			$-$ symplectic case $-$
+			\onslide<3->{
+			\begin{thmblock}[Observables Poisson algebra]
+				$C^\infty(M,\omega)$ endowed with
+				\vspace{-.5em}
+				\begin{displaymath}
+					\lbrace \sigma_1, \sigma_2 \rbrace =			
+					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
+					~= \mathcal{L}_{\vHam_1} \sigma_2
+				\end{displaymath}			
+				forms a Poisson algebra.
+			\end{thmblock}
+			}
+			%
+			\onslide<4->{
+			\vspace{1em}
+			\begin{itemize}
+				\item[\cmark] Skew-symmetric;
+				\item[\cmark] multiplication of observables;
+				\item[\cmark] Leibniz Rule;
+				\item[\cmark] Jacobi equation;
+			\end{itemize}		
+			}		
+		\end{column}	
+		%
+		\onslide<1->{\vrule{}}
+		%
+		\begin{column}{.50\linewidth}
+			\centering \it
+			$-$ $n$-plectic case $-$
+			\onslide<5->{			
+			\begin{thmblock}[Observables $L_\infty$-algebra]
+				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
+				\vspace{-.5em}
+				\begin{displaymath}
+					\lbrace \sigma_1, \sigma_2 \rbrace =			
+					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega 
+				\end{displaymath}			
+				can be extended to a \\ $L_\infty-algebra$.
+			\end{thmblock}
+			}
+			%
+			\onslide<6->{
+			\begin{itemize}
+				\item[\cmark] Skew-symmetric;
+				\item[\xmark] multiplication of observables;
+				\item[\xmark] Jacobi equation;
+				%\\ \hspace*{4.25em} full-fledged Jacobi equation;
+				\item[\smark] Jacobi equation \emph{up to homotopies}.
+			\end{itemize}			
+			}
+		\end{column}	
+	\end{columns}
+\end{frame}
+
+% Source: 2021-EIMI-interview.tex, item 9
+\begin{frame}{Diagram for gauge transformations in symplectic geometry}
+	%
+	\vfill
+	\includestandalone[width=\textwidth]{Pictures/frame-bigdiagram-symplectic}
+	%
+	\begin{itemize}
+		\item<2-> Given a Symp. mfd. $(M,\omega)$ there is a naturally associated Poisson algebra ...
+		\item<3-> ... and also a Lie Algebroid.
+		\item<4-> A Lie algebroid is a "controlled" $\infty$-dimensional Lie algebra;
+		\item<5-> There is a natural embedding $C^\infty \to \Gamma(TM\oplus\mathbb{R})$;
+		\item<6-> Consider a deformed structure $\tilde{\omega}= \omega + d B$ with $B\in C^\infty(M)$;
+		\item<7-> There is a natural isomorphism in the Lie Alg.oids category,
+		\item<8-> Considering $\mathfrak{g}\circlearrowleft M$ preserving $\omega$ and $\tilde{\omega}$ , \alert{the central square commutes!}.
+	\end{itemize}
+	%
+\end{frame}
+\note[itemize]{
+	\item The horizontal embedding is  $f \mapsto (v_f,f)$;
+	\item Vertical maps are also known as \emph{Gauge transformations}
+}
+
+
 % Source: 2023-UniTO-interview.tex, item 11
 % Source: 2025-UCSC-interview.tex, item 16
 % Source: 2025-UniMiB-interview.tex, item 13
-% Source: 2026-BE-FOR-ERC-interview.tex, item 13
+% Source: 2026-Sapienza-interview.tex, item 13
 % Source: 2023-Sapienza-interview.tex, item 13
 % Source: 2023-UniMiB-interview.tex, item 13
 \begin{frame}{Observables Algebras in $n$-plectic geometry}
@@ -1155,7 +1158,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 % Source: 2023-UniTO-interview.tex, item 17
 % Source: 2025-UCSC-interview.tex, item 21
 % Source: 2025-UniMiB-interview.tex, item 18
-% Source: 2026-BE-FOR-ERC-interview.tex, item 16
+% Source: 2026-Sapienza-interview.tex, item 16
 % Source: 2022-UCSC-interview.tex, item 11
 % Source: 2023-Sapienza-interview.tex, item 18
 % Source: 2023-UniMiB-interview.tex, item 18
@@ -1601,7 +1604,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 % Source: 2023-UniTO-interview.tex, item 9
 % Source: 2025-UCSC-interview.tex, item 9
 % Source: 2025-UniMiB-interview.tex, item 6
-% Source: 2026-BE-FOR-ERC-interview.tex, item 12
+% Source: 2026-Sapienza-interview.tex, item 12
 % Source: 2022-UCSC-interview.tex, item 5
 % Source: 2023-Sapienza-interview.tex, item 6
 % Source: 2023-UniMiB-interview.tex, item 6
@@ -1678,7 +1681,7 @@ Compare the latter construction to other approaches to multisymplectic observabl
 % Source: 2023-UniTO-interview.tex, item 18
 % Source: 2025-UCSC-interview.tex, item 22
 % Source: 2025-UniMiB-interview.tex, item 19
-% Source: 2026-BE-FOR-ERC-interview.tex, item 17
+% Source: 2026-Sapienza-interview.tex, item 17
 % Source: 2022-UCSC-interview.tex, item 12
 % Source: 2023-Sapienza-interview.tex, item 19
 % Source: 2023-UniMiB-interview.tex, item 19
@@ -2711,7 +2714,7 @@ $$
 % Source: 2023-UniTO-interview.tex, item 12
 % Source: 2025-UCSC-interview.tex, item 17
 % Source: 2025-UniMiB-interview.tex, item 14
-% Source: 2026-BE-FOR-ERC-interview.tex, item 14
+% Source: 2026-Sapienza-interview.tex, item 14
 % Source: 2023-Sapienza-interview.tex, item 14
 \begin{frame}{$L_\infty$-observables and the Covariant Phase Space}
 	%
@@ -2765,7 +2768,7 @@ $$
 % Source: 2023-UniTO-interview.tex, item 19
 % Source: 2025-UCSC-interview.tex, item 23
 % Source: 2025-UniMiB-interview.tex, item 20
-% Source: 2026-BE-FOR-ERC-interview.tex, item 18
+% Source: 2026-Sapienza-interview.tex, item 18
 % Source: 2021-CTU-interview.tex, item 12
 % Source: 2023-Sapienza-interview.tex, item 20
 % Source: 2023-UniMiB-interview.tex, item 20
@@ -2845,7 +2848,7 @@ $$
 % Source: 2023-UniTO-interview.tex, item 20
 % Source: 2025-UCSC-interview.tex, item 24
 % Source: 2025-UniMiB-interview.tex, item 21
-% Source: 2026-BE-FOR-ERC-interview.tex, item 19
+% Source: 2026-Sapienza-interview.tex, item 19
 % Source: 2021-CTU-interview.tex, item 13
 % Source: 2023-Sapienza-interview.tex, item 21
 % Source: 2023-UniMiB-interview.tex, item 21
@@ -2854,7 +2857,7 @@ $$
   \end{frame}
   \note{}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 30
+% Source: 2026-Sapienza-interview.tex, item 30
 \begin{frame}{1. Motivation: fields, symmetries, observables}
 \begin{columns}[T]
   \begin{column}{0.57\textwidth}
@@ -2881,7 +2884,7 @@ Timing: 60 seconds.
 Open with the problem, not with definitions. In ordinary mechanics, geometry is very efficient: symplectic forms encode dynamics, observables and symmetries. For fields, especially on curved spacetimes, the analogous picture is fragmented. Stress that the project is not just abstract generalization: it tries to make covariance, observables and conservation laws part of one structure. Mention that the key words are multisymplectic geometry, groupoids and homotopy momentum maps, but keep them as signposts.
 }
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 32
+% Source: 2026-Sapienza-interview.tex, item 32
 \begin{frame}{1. The missing symmetry object}
 \begin{columns}[T]
   \begin{column}{0.49\textwidth}
@@ -3008,7 +3011,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 13
 % Source: 2025-UCSC-interview.tex, item 18
 % Source: 2025-UniMiB-interview.tex, item 15
-% Source: 2026-BE-FOR-ERC-interview.tex, item 15
+% Source: 2026-Sapienza-interview.tex, item 15
 % Source: 2023-Sapienza-interview.tex, item 15
 % Source: 2023-UniMiB-interview.tex, item 15
 \begin{frame}{Multicotangent bundle reduction}
@@ -3066,7 +3069,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 21
 % Source: 2025-UCSC-interview.tex, item 25
 % Source: 2025-UniMiB-interview.tex, item 22
-% Source: 2026-BE-FOR-ERC-interview.tex, item 20
+% Source: 2026-Sapienza-interview.tex, item 20
 % Source: 2023-Sapienza-interview.tex, item 22
 % Source: 2023-UniMiB-interview.tex, item 22
 \begin{frame}{Singular Reduction: Roadmap}
@@ -3111,7 +3114,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 22
 % Source: 2025-UCSC-interview.tex, item 26
 % Source: 2025-UniMiB-interview.tex, item 23
-% Source: 2026-BE-FOR-ERC-interview.tex, item 21
+% Source: 2026-Sapienza-interview.tex, item 21
 % Source: 2023-Sapienza-interview.tex, item 23
 % Source: 2023-UniMiB-interview.tex, item 23
 \begin{frame}[shrink]{Smooth objects on a singular set}
@@ -3196,7 +3199,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 23
 % Source: 2025-UCSC-interview.tex, item 27
 % Source: 2025-UniMiB-interview.tex, item 24
-% Source: 2026-BE-FOR-ERC-interview.tex, item 22
+% Source: 2026-Sapienza-interview.tex, item 22
 % Source: 2023-Sapienza-interview.tex, item 24
 % Source: 2023-UniMiB-interview.tex, item 24
 \begin{frame}{Reducible smooth objects \quad \small (w.r.t. $N$ and $\g\action M$)}
@@ -3274,7 +3277,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 24
 % Source: 2025-UCSC-interview.tex, item 28
 % Source: 2025-UniMiB-interview.tex, item 25
-% Source: 2026-BE-FOR-ERC-interview.tex, item 23
+% Source: 2026-Sapienza-interview.tex, item 23
 % Source: 2023-Sapienza-interview.tex, item 25
 % Source: 2023-UniMiB-interview.tex, item 25
 \begin{frame}{Singular reduction}
@@ -3364,7 +3367,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 25
 % Source: 2025-UCSC-interview.tex, item 29
 % Source: 2025-UniMiB-interview.tex, item 26
-% Source: 2026-BE-FOR-ERC-interview.tex, item 24
+% Source: 2026-Sapienza-interview.tex, item 24
 % Source: 2023-Sapienza-interview.tex, item 26
 % Source: 2023-UniMiB-interview.tex, item 26
 \begin{frame}{Singular reduction (Upshot and conclusions)}
@@ -3409,7 +3412,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 26
 % Source: 2025-UCSC-interview.tex, item 30
 % Source: 2025-UniMiB-interview.tex, item 27
-% Source: 2026-BE-FOR-ERC-interview.tex, item 25
+% Source: 2026-Sapienza-interview.tex, item 25
 % Source: 2023-Sapienza-interview.tex, item 27
 % Source: 2023-UniMiB-interview.tex, item 27
 \begin{frame}\frametitle{Reduction of states vs.\ reduction of observables}
@@ -3437,7 +3440,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 27
 % Source: 2025-UCSC-interview.tex, item 31
 % Source: 2025-UniMiB-interview.tex, item 28
-% Source: 2026-BE-FOR-ERC-interview.tex, item 26
+% Source: 2026-Sapienza-interview.tex, item 26
 % Source: 2023-Sapienza-interview.tex, item 28
 % Source: 2023-UniMiB-interview.tex, item 28
 \begin{frame}\frametitle{Auxiliary constructions}
@@ -3482,7 +3485,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 28
 % Source: 2025-UCSC-interview.tex, item 32
 % Source: 2025-UniMiB-interview.tex, item 29
-% Source: 2026-BE-FOR-ERC-interview.tex, item 27
+% Source: 2026-Sapienza-interview.tex, item 27
 % Source: 2023-Sapienza-interview.tex, item 29
 % Source: 2023-UniMiB-interview.tex, item 29
 \begin{frame}\frametitle{Comparison with geometric reduction}
@@ -3507,7 +3510,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 29
 % Source: 2025-UCSC-interview.tex, item 33
 % Source: 2025-UniMiB-interview.tex, item 30
-% Source: 2026-BE-FOR-ERC-interview.tex, item 28
+% Source: 2026-Sapienza-interview.tex, item 28
 % Source: 2023-Sapienza-interview.tex, item 30
 % Source: 2023-UniMiB-interview.tex, item 30
 \begin{frame}{Research proposal context: (multi)symplectic reduction}
@@ -3553,7 +3556,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 % Source: 2023-UniTO-interview.tex, item 30
 % Source: 2025-UCSC-interview.tex, item 34
 % Source: 2025-UniMiB-interview.tex, item 31
-% Source: 2026-BE-FOR-ERC-interview.tex, item 29
+% Source: 2026-Sapienza-interview.tex, item 29
 % Source: 2023-Sapienza-interview.tex, item 31
 % Source: 2023-UniMiB-interview.tex, item 31
 \begin{frame}{Multisymplectic prequantization}
@@ -4098,7 +4101,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 3
+% Source: 2026-Sapienza-interview.tex, item 3
 \begin{frame}{The basic idea}
 \small
 
@@ -4155,12 +4158,12 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 4
+% Source: 2026-Sapienza-interview.tex, item 4
 \begin{frame}{Project overview}
 	\includestandalone[width=0.95\textwidth]{Pictures/multiplexus-mindmap}
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 5
+% Source: 2026-Sapienza-interview.tex, item 5
 \begin{frame}{Impact and application venues}
 \footnotesize
 
@@ -4227,7 +4230,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 6
+% Source: 2026-Sapienza-interview.tex, item 6
 \begin{frame}{The 3-I dimension}
 \small
 
@@ -4279,7 +4282,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 7
+% Source: 2026-Sapienza-interview.tex, item 7
 \begin{frame}{The BE-FOR-ERC phase}
 \small
 
@@ -4317,7 +4320,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 8
+% Source: 2026-Sapienza-interview.tex, item 8
 \begin{frame}{Why Sapienza?}
 \small
 
@@ -4338,7 +4341,7 @@ Here the narrative becomes specific. Say: I already have tools for observables a
 
 \end{frame}
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 33
+% Source: 2026-Sapienza-interview.tex, item 33
 \begin{frame}{2. The 12-month BE-FOR-ERC plan}
 \begin{columns}[T]
   \begin{column}{0.55\textwidth}
@@ -4365,7 +4368,7 @@ Timing: 80 seconds.
 This is the operational core. Present the four bullets as a chronological plan, not as abstract tasks. First, define the symmetry object. Second, make it act on multisymplectic field theory through momentum maps. Third, reduce the geometry and observables. Fourth, test it on recognizable field-theoretic examples. Stress that the 12 months are focused: not the entire MultiPlexus programme, but a strategic part that can produce a paper and de-risk the ERC application.
 }
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 34
+% Source: 2026-Sapienza-interview.tex, item 34
 \begin{frame}{2. Methods and deliverables}
 \begin{columns}[T]
   \begin{column}{0.36\textwidth}
@@ -4397,7 +4400,7 @@ Timing: 70 seconds.
 Make this slide reassuring. The project is ambitious, but it relies on methods already present in your profile: multisymplectic geometry, observables, homotopy moment maps, reduction. The novelty is their combination with groupoids. For the deliverables, be concrete: one preprint, examples, and a fully shaped ERC proposal. This is the slide where you show feasibility. Mention that the BE-FOR-ERC mechanism is used exactly as intended: to move from promising postdoctoral research to an ERC-ready plan.
 }
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 35
+% Source: 2026-Sapienza-interview.tex, item 35
 \begin{frame}{3. ERC Starting Grant vision}
 \begin{columns}[T]
   \begin{column}{0.50\textwidth}
@@ -4423,7 +4426,7 @@ Timing: 70 seconds.
 Shift from the 12-month project to the ERC. Say that the ERC project is not a longer version of the postdoc: it is a broader programme with several interacting research lines. The one-year fellowship builds the groupoid-covariance branch because it is new, central and strategically useful. Use the tree image: the trunk is multisymplectic geometry; the branches are higher structures, observables, groupoid symmetries and integrators. Stress coherence: the ERC is modular, but not a list of unrelated topics.
 }
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 36
+% Source: 2026-Sapienza-interview.tex, item 36
 \begin{frame}{3. Four ERC research lines}
 \small
 \begin{columns}[T]
@@ -4453,7 +4456,7 @@ Timing: 80 seconds.
 Do not explain all four research lines in detail. Give one sentence each. RL1 provides the higher-geometric foundations. RL2 studies what the observables are. RL4 develops the symmetry principle. RL3 is the most visible application-oriented direction: geometric integrators for multisymplectic PDEs. This is also the right place to state, if useful, why you emphasize integrators rather than quantum algorithms: integrators are already intrinsic to multisymplectic PDEs and easier to integrate into the ERC without appearing as a side project. Quantum algorithms can remain a secondary, longer-term interface through geometry on projective Hilbert spaces.
 }
 
-% Source: 2026-BE-FOR-ERC-interview.tex, item 37
+% Source: 2026-Sapienza-interview.tex, item 37
 \begin{frame}{3. Final message}
 \begin{columns}[T]
   \begin{column}{0.57\textwidth}
@@ -4658,7 +4661,7 @@ Close without adding new material. Repeat the one-sentence project identity. The
 % Source: 2023-UniTO-interview.tex, item 16
 % Source: 2025-UCSC-interview.tex, item 20
 % Source: 2025-UniMiB-interview.tex, item 17
-% Source: 2026-BE-FOR-ERC-interview.tex, item 9
+% Source: 2026-Sapienza-interview.tex, item 9
 % Source: 2021-CTU-interview.tex, item 4
 % Source: 2021-EIMI-interview.tex, item 13
 % Source: 2022-UCSC-interview.tex, item 10
@@ -4828,7 +4831,7 @@ Close without adding new material. Repeat the one-sentence project identity. The
 % Source: 2023-UniTO-interview.tex, item 36
 % Source: 2025-UCSC-interview.tex, item 35
 % Source: 2025-UniMiB-interview.tex, item 32
-% Source: 2026-BE-FOR-ERC-interview.tex, item 38
+% Source: 2026-Sapienza-interview.tex, item 38
 % Source: 2021-CTU-interview.tex, item 14
 % Source: 2022-UCSC-interview.tex, item 13
 % Source: 2022-UniBo-interview.tex, item 13
