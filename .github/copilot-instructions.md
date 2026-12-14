@@ -1,5 +1,12 @@
 # Copilot instructions
 
+## Git branches
+
+- Use `main` by default. Reuse any branch the author designates for the task and preserve uncommitted work.
+- Create a branch only if the author explicitly requests one or asks for a pull request that requires one. Pass this rule to delegated agents.
+- Never create local or remote branches just for drafts, backups, tests, LaTeX builds or PDF previews. Use a temporary directory or an existing authorised workflow on the current branch. Do not push temporary commits to trigger CI.
+- This policy does not grant permission to commit, push or rewrite history.
+
 <!-- BEGIN USER COMMIT PROVENANCE POLICY -->
 ## Commit provenance policy — 17 October 2026
 

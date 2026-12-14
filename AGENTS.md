@@ -15,6 +15,13 @@ Preserve archived slide content, notes, historical metadata and credits. Record 
 5. Present only changed frames and speaker notes for substantive review, retaining LaTeX notation. Black denotes author-written or explicitly approved wording, red denotes proposed AI edits, and orange denotes exploratory AI suggestions. Keep original results and proofs grounded in the author's work. Record actual assistance, inherited material and author review in the [shared per-call AI-use matrix](https://github.com/MasterToninus/Research-Statement/blob/HEAD/docs/AI-policy-disclosure/ai-use-matrix.md). Track slide approval separately from proposal and cover approval.
 6. Apply the mandatory source-header convention below to every new, edited or renamed LaTeX source, including standalone figures. Identify the event associated with each date and credit actual assistance. Compile from the documented working directory, check slides and notes for clipping and missing assets, and distinguish a successful build from a timed rehearsal.
 
+## Git branches
+
+- Use `main` by default. Reuse any branch the author designates for the task and preserve uncommitted work.
+- Create a branch only if the author explicitly requests one or asks for a pull request that requires one. Pass this rule to delegated agents.
+- Never create local or remote branches just for drafts, backups, tests, LaTeX builds or PDF previews. Use a temporary directory or an existing authorised workflow on the current branch. Do not push temporary commits to trigger CI.
+- This policy does not grant permission to commit, push or rewrite history.
+
 ## Git and author review
 
 Before an authorised commit, report changes in Italian. Write the commit subject in English. Existing approvals apply only to their documented scope. Contact, submission and publication of interview material require the author's instruction.
