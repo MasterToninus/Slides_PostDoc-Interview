@@ -23,7 +23,7 @@ La tabella determina l'ordine della [base generica](../2026-15mins-interview.tex
 | Host | | **Why [host]?** |
 | Fit | 2:15 | Domanda comune, competenze complementari, proposta didattica e primo calcolo nelle due selezioni. |
 
-**Tempi di prova** La base generica prevede 13 minuti di contenuto. Per Bicocca la stima è di 13:45, con 1:15 per apertura, transizioni e chiusura. Le sette slide del Corpus in appendice sono per le domande. A Napoli la durata non è indicata.
+**Tempi di prova** La base generica prevede 13 minuti di contenuto. Per Bicocca la stima è di 12:40. Restano 2:20 per apertura, transizioni e chiusura. La sintesi sui dati di Cauchy, i momenti locali e le osservabili apre l'appendice, seguita dalle sette slide del Corpus per le domande. A Napoli la durata non è indicata.
 
 ## Varianti e anteprima
 
@@ -31,12 +31,12 @@ I titoli delle due presentazioni sono **Academic trajectory**, **Research Contex
 
 | Versione | Divisori numerati | Risultati | Sede | Appendix | Disclosure |
 | --- | --- | --- | --- | --- | --- |
-| Bicocca, 52 pagine | 2, 4, 9, 16, 20 | 10-15 | 21-22 | 23, sette frame del Corpus con overlay 24-51 | 52 |
+| Bicocca, 52 pagine | 2, 4, 8, 15, 19 | 9-14 | 20-21 | 22, sintesi a p. 23, sette frame del Corpus con overlay 24-51 | 52 |
 | Napoli, 22 pagine | 2, 4, 9, 14, 18 | 10-13 | 19-20 | 21 | 22 |
 
 Per Bicocca, le sei slide sui risultati occupano in totale 5:15. Le due slide su Courant richiedono 1:00 e 0:40, l'esempio delle traslazioni 0:35, la riduzione algebrica 0:50, il confronto geometrico 1:00 e l'idrodinamica 1:10. La [scheda di Bicocca](selection-guidelines/2026-Bicocca.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
 
-- **[Milano-Bicocca](selection-guidelines/2026-Bicocca.md)**. Riduzione di fluidi stratificati, esercitazione sulle traslazioni e confronto proposto fra discretizzazione e restrizione a campi pari. Il risultato con L. Ryvkin compare nella parte principale. La riserva separata contiene la formulazione completa, gli anelli borromei e il controllo dello stencil.
+- **[Milano-Bicocca](selection-guidelines/2026-Bicocca.md)**. Riduzione di fasci di Poisson, allacciamento triplo dei vortici, tempi di primo passaggio e confronto fra discretizzazione e restrizione a campi pari. Il risultato con L. Ryvkin compare nella parte principale. La riserva separata contiene la formulazione completa, gli anelli borromei e il controllo dello stencil.
 - **[Napoli Federico II](selection-guidelines/2026-Napoli.md)**. Palatini, esercitazione su Stokes e calcolo di bordo per Maxwell. In riserva il confronto fra Peierls e dati di Cauchy per Klein-Gordon. Per un colloquio senza presentazione usare le pp. 11-12 e 19-20 come traccia orale.
 
 Per riordinare una delle due presentazioni, sposta il blocco da `\begin{frame}` a `\end{frame}` insieme al commento sulla fonte. Le note sono già nel frame. Per spostare una sezione, includi `\section{...}` e i frame che la seguono. Dopo `\else % Q&A slides only` trovi le slide di riserva, nove per Bicocca e quattro per Napoli.
