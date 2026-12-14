@@ -58,6 +58,8 @@ All bibliography databases stay at the root. The [Pre-AI folder](Archive-Intervi
 
 On 14 December 2026, ChatGPT squashed the repository's entire Git history up to that point into [a single commit](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/d10c71121a0984d9c05611256bdb019276872c6d). All files from the 19:19 CET snapshot were preserved. The shorter history has little practical impact because this working archive of interview slides was never intended for publication.
 
+Later that day, ChatGPT restored the 26 original commits from 10 May 2021 through [15 July 2026](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/b04034ee8ae0daf9bbc0a33e5142c20472709e44). The AI changes made before the squash in December remain in a single commit.
+
 ## License
 
 [GNU General Public License, version 3](LICENSE).
