@@ -1,0 +1,20 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{\@currpath interview-paths}[2026/12/14 Paths for the interview collection]
+
+% Archived sources bootstrap the theme through the two parent directories.
+% Probe the working directory without that fallback, then keep only the root.
+\let\input@path\@undefined
+\IfFileExists{./interview-paths.sty}{\def\InterviewRoot{./}}{%
+  \IfFileExists{../interview-paths.sty}{\def\InterviewRoot{../}}{%
+    \def\InterviewRoot{../../}}}
+\edef\input@path{{\InterviewRoot}}
+\RequirePackage{graphicx}
+\graphicspath{{\InterviewRoot}{\InterviewRoot Pictures/}%
+              {\InterviewRoot Pictures/AI_Slop/}{\InterviewRoot Logos/}}
+
+% A job name containing ../ can prevent TeX from writing auxiliary files.
+% Keep the default job name and send figure output to Pictures explicitly.
+\AddToHook{package/standalone/after}{%
+  \standaloneconfig{build={latexoptions={%
+    -interaction=batchmode -halt-on-error -output-directory=\InterviewRoot Pictures}}}}
+\endinput

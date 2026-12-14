@@ -1,0 +1,60 @@
+\NeedsTeXFormat{LaTeX2e}[2009/09/24]
+\ProvidesPackage{\@currpath custom-style}[2026/12/14 Shared archive dependencies and outlines]
+
+\RequirePackage{verbatim}
+\RequirePackage{appendixnumberbeamer}
+\RequirePackage{amsmath, amssymb}
+\RequirePackage{tikz}
+\usetikzlibrary{decorations.pathmorphing,arrows,shapes,calc}
+\RequirePackage{tikz-cd}
+\RequirePackage{graphicx, animate}
+\RequirePackage{hyperref}
+\RequirePackage[english]{babel}
+\RequirePackage{csquotes}
+\RequirePackage{wasysym}
+
+\RequirePackage{xcolor}
+\RequirePackage{pifont}
+\RequirePackage{empheq}
+\RequirePackage[font=scriptsize]{caption}
+\RequirePackage{cancel}
+\RequirePackage{stackengine}
+
+\RequirePackage[cal=boondox,scr=boondoxo]{mathalfa}
+% use mathscr for the v denoting hamiltonian vector fields. Avoid confusion with the infinitesimal action v!
+
+\newcommand{\cmark}{\textcolor{green}{\ding{51}}}%
+\newcommand{\xmark}{\textcolor{red}{\ding{55}}}%
+\ifdefined\ToninusLegacyStyle\else
+  \providecommand{\smark}{\textcolor{orange}{\ding{43}}}%
+\fi
+
+\RequirePackage[export]{adjustbox}
+% Inline diagrams in the current theme share its preamble. Keep the
+% historical standalone configuration for the older presentations.
+\ifdefined\ToninusDiagram
+  \RequirePackage[mode=buildnew,subpreambles=false]{standalone}
+\else
+  \RequirePackage[mode=buildnew,subpreambles=true]{standalone}
+\fi
+
+%Standalone with relative path
+\newcommand{\includestandalonewithpath}[3][]
+{
+  \begingroup
+  \newcommand{\datapath}{#2}
+  \includestandalone[#1]{\datapath/#3}
+  \endgroup
+}
+
+\setcounter{tocdepth}{2}
+% Archive outline frames. Current interviews use the theme's numbered divider.
+\newcommand{\toninusoutline}[1]{%
+  \ifHandout\else
+    \begin{frame}[noframenumbering]{Outline}
+      \tableofcontents[#1]
+    \end{frame}
+  \fi}
+\newcommand{\checkpoint}{\toninusoutline{currentsection}}
+\newcommand{\subcheckpoint}{\toninusoutline{currentsection,currentsubsection}}
+\newcommand{\outline}{\toninusoutline{}}

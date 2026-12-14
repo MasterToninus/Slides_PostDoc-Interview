@@ -1,0 +1,358 @@
+% Toninus Beamer theme. Original references:
+% https://www.r-bloggers.com/create-your-own-beamer-template/
+% http://www.cpt.univ-mrs.fr/~masson/latex/Beamer-appearance-cheat-sheet.pdf
+\ProvidesPackage{\@currpath beamerthemetoninus}[2026/12/14 Toninus presentation theme]
+\newif\ifToninusInterview
+\DeclareOptionBeamer{interview}{\ToninusInterviewtrue}
+\ProcessOptionsBeamer
+\mode<presentation>
+\RequirePackage{toninus-layout}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1em,text margin right=1em,
+  sidebar width left=0em,sidebar width right=0em}
+\setbeamertemplate{section in toc}[square]
+\setbeamertemplate{subsection in toc}[ball unnumbered]
+\setbeamerfont{note page}{size=\footnotesize}
+\mode<all>
+
+% Reuse the Corpus blocks, with the compact spacing of Slides_Ms-Constraints.
+\newif\ifReviewDraft
+\ifToninusInterview
+  % One dependency set for the Corpus, the annual base and every Post-AI talk.
+  \RequirePackage{interview-paths}
+  % A standalone Beamer PDF includes a full canvas and freezes its overlays.
+  % Read the TikZ source in the parent frame to retain the overlay sequence.
+  \newcommand{\ToninusDiagram}[2][.96\linewidth]{%
+    \begingroup
+    \definecolor{grey}{rgb}{.30,.30,.30}%
+    \tikzset{symbol/.style={draw=none,every to/.append style={%
+      edge node={node[sloped,allow upside down,auto=false]{$##1$}}}}}%
+    \par\noindent\makebox[\linewidth][c]{\resizebox{#1}{!}{%
+      \includestandalone[mode=tex]{\InterviewRoot Pictures/frame-#2}}}\par
+    \endgroup}
+  % This diagram includes columns and prose alongside the commutative square.
+  \newcommand{\ToninusLiftingDiagram}{%
+    \begin{adjustbox}{max totalsize={\linewidth}{.25\paperheight},center}%
+      \begin{minipage}{\linewidth}%
+        \includestandalone[mode=tex]{\InterviewRoot Pictures/frame-lifting}%
+      \end{minipage}%
+    \end{adjustbox}}
+  \RequirePackage{mathtools}
+  \RequirePackage{custom-style,math,interview-order}
+  \RequirePackage{booktabs,textpos,eso-pic,chronology,tabularx,stmaryrd}
+  \usetikzlibrary{backgrounds,overlay-beamer-styles,positioning,calc,shapes.geometric,arrows.meta}
+  \RequirePackage{fontawesome5}
+  \RequirePackage[most]{tcolorbox}
+  \providecommand{\faMoney}{\faIcon{money-bill}}
+  \providecommand{\faDollar}{\faIcon{dollar-sign}}
+  \newcommand{\extrarule}{%
+    {\color{ToninusPine}\par
+     \hspace*{-\dimexpr0.5\paperwidth-0.5\textwidth}\rule[0.5\baselineskip]{\paperwidth}{0.4pt}%
+     \vspace{-2em}}}
+  \newcommand{\takehome}[1]{%
+    \begin{center}\fbox{\parbox{0.88\textwidth}{\centering\bfseries #1}}\end{center}}
+  \newtcolorbox[auto counter,number within=section]{probox}[2][]{%
+    fonttitle=\footnotesize\bfseries,title=#2,fontupper=\footnotesize,
+    colback=white,colbacktitle=white,coltitle=orange!70!black,
+    colframe=orange!70!black,titlerule=0pt,toptitle=-.2em,bottomtitle=-.2em,
+    leftupper=-3mm,rightupper=0mm,top=0mm,bottom=0mm,#1}
+  \setbeamerfont{title}{size=\LARGE,series=\bfseries}
+  \setbeamerfont{section title}{size=\huge,series=\bfseries}
+  \setbeamercolor{section title}{parent=title}
+  \setbeamertemplate{section page}[toninus interview]
+  \setbeamerfont{author}{size=\large}
+  \setbeamerfont{date}{size=\normalsize}
+  \setbeamerfont{frametitle}{size=\large,series=\bfseries}
+  \setbeamerfont{block title}{size=\normalsize,series=\bfseries}
+  \setbeamercolor{structure}{fg=ToninusPine}
+  \setbeamercolor{title}{fg=ToninusPine}
+  \setbeamercolor{frametitle}{fg=ToninusPine,bg=white}
+  \setbeamercolor{author}{fg=black}
+  \setbeamercolor{date}{fg=black}
+  \ReviewDrafttrue
+  \newcommand{\drafttext}{\ifReviewDraft\color{ToninusReview}\fi}
+  \newcommand{\proposaltext}{\ifReviewDraft\color{ToninusProposal}\fi}
+  \newcommand{\paperlink}[1]{\href{https://arxiv.org/abs/#1}{\footnotesize arXiv:#1}}
+  % A standalone attribution line, always outside the mathematical block.
+  \newcommand{\ToninusCollaboration}[3]{%
+    \par\noindent
+    {\color{ToninusPine}\makebox[1em][l]{\footnotesize #1}\enspace
+      \textbf{With #2}}\hfill{\normalfont\color{black}#3}\par\nobreak}
+  \newcommand{\JournalWork}[2]{\ToninusCollaboration{\faIcon{book-open}}{#1}{\paperlink{#2}}}
+  \newcommand{\PreprintWork}[2]{\ToninusCollaboration{\faIcon{file-alt}}{#1}{\paperlink{#2}}}
+  \newcommand{\OngoingWork}[1]{\ToninusCollaboration{\faIcon{file-signature}}{#1}{\small\itshape Work in progress}}
+  \providecommand{\checkpoint}{}
+  \renewcommand{\checkpoint}{%
+    \begingroup
+    \ToninusTitleCanvas
+    \begin{frame}[plain,s,noframenumbering]
+      \vfill
+      \sectionpage
+      \vfill
+    \end{frame}%
+    \endgroup}
+  % Starred sections use the same divider without a numeric label.
+  \AtBeginSection[{\begingroup\renewcommand{\thesection}{\(\ast\)}\checkpoint\endgroup}]{\checkpoint}
+  \tcbset{toninus layout/.style={
+    boxrule=.8pt,titlerule=0pt,arc=2mm,boxsep=3pt,
+    left=0pt,right=0pt,top=0pt,bottom=0pt,toptitle=-.2em,bottomtitle=-.2em,
+    before skip=5pt,after skip=4pt,
+    before upper={\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}}}}
+\else
+  \RequirePackage[most]{tcolorbox}
+  \tcbset{toninus layout/.style={}}
+\fi
+
+\mode<presentation>
+\ifToninusInterview\else
+  \setbeamertemplate{blocks}[framed=true,rounded,shadow=true]
+\fi
+\tcbset{toninus theorem/.style={colback=white,colbacktitle=white,
+  coltitle=blue!70!black,colframe=blue!70!black,boxrule=1pt,titlerule=0pt,arc=15pt,
+  toninus layout}}
+\ifToninusInterview
+  % Outlook and remark labels from Slides_Ms-Constraints and Slides_Template.
+  \newtcolorbox{outlookblock}[1][]{toninus theorem,
+    coltitle=ToninusProposal,colframe=orange!70!purple,title={Outlook: \strut#1}}
+  \newtcolorbox{remblock}[1][]{toninus theorem,
+    coltitle=orange!70!black,colframe=orange!70!black,title={Rmk: \strut#1}}
+\fi
+\newtcolorbox{defblock}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=red!70!black,
+	colframe=red!70!black,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	toninus layout,title={Def: \strut#1}
+}
+
+\newtcolorbox{propblock}[1][]{toninus theorem,title={Prop: \strut#1}}
+
+\newtcolorbox{defpropblock}[1][]{
+	enhanced,breakable,
+	colback=white,
+	colbacktitle=white,
+	coltitle=red!70!black,
+	colframe=red!70!black,
+	titlerule=0pt,
+	borderline={0.5mm}{0mm}{red!70!black},
+	borderline={0.5mm}{0mm}{blue!70!black,dashed},
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	title={Def/Prop: \strut#1}
+}
+
+\newtcolorbox{thmblock}[1][]{toninus theorem,title={Thm: \strut#1}}
+
+\newtcolorbox{corblock}[1][]{toninus theorem,title={Cor: \strut#1}}
+
+\newtcolorbox{lemblock}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=blue!70!black,
+	colframe=blue!70!black,
+	boxrule=1pt,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	title={Lemma: \strut#1}
+}
+\newtcolorbox{keywordblock}[1][]{
+ enhanced,
+    coltitle=black,
+    detach title,
+    left=10mm,
+ 		titlerule=0pt,
+		left=0em,right=0em,top=0em,bottom=0em,
+		toptitle=-0.5em,bottomtitle=-0.5em,
+		title=keywords,
+		detach title,
+    left=10mm,
+    overlay={
+        \node[rotate=90, minimum width=1cm, anchor=south,yshift=-0.8cm] at (frame.west) {\tcbtitle};
+    }
+}
+
+\newtcolorbox{asideblock}[1][]{
+    enhanced,
+	colback=white,
+	colbacktitle=white,
+	coltitle=brown!70!black,
+	colframe=brown!70!black,
+	titlerule=0pt,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.25em,bottomtitle=-0.5em,
+	leftrule=18pt,
+  title={\centering \strut#1},
+  overlay unbroken and first ={%
+    \node[rotate=90,
+          minimum width=1cm,
+          anchor=south,
+          font=\Large\sffamily\bfseries,
+          yshift=-18pt,
+          white]
+    at (frame.west) {(aside)};
+  }
+}
+
+\newtcolorbox{claimblock}[1][Def:]{
+    enhanced,
+	colback=white,
+	colbacktitle=white,
+	coltitle=blue!70!black,
+	colframe=blue!70!black,
+	titlerule=0pt,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.5em,bottomtitle=-0.5em,
+	title={Claim:},
+	detach title,
+    left=13mm,
+    overlay={
+        \node[minimum width=1cm,xshift=0.8cm] at (frame.west) {\tcbtitle};
+    }
+}
+\newtcolorbox{proofblock}{
+	colframe=blue!75!black
+}
+
+\newtcolorbox{tamblock}[1][Def:]{
+    enhanced,
+	colback=white,
+	colbacktitle=white,
+	coltitle=purple!70!black,
+	colframe=purple!70!black,
+	titlerule=0pt,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.5em,bottomtitle=-0.5em,
+	title={TAM},
+	detach title,
+    left=10mm,
+    overlay={
+        \node[rotate=90, minimum width=1cm, anchor=south,yshift=-0.8cm] at (frame.west) {\tcbtitle};
+    }
+}
+
+\newtcolorbox{upshotblock}[1][Def:]{
+    enhanced,
+	colback=white,
+	colbacktitle=white,
+	coltitle=purple!50!black,
+	colframe=purple!50!black,
+	titlerule=0pt,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.5em,bottomtitle=-0.5em,
+	title={Upshot},
+	detach title,
+    left=10mm,
+    overlay={
+        \node[rotate=90, minimum width=1cm, anchor=south,yshift=-0.8cm] at (frame.west) {\tcbtitle};
+    }
+}
+
+\newtcolorbox{exblock}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=black!90!white,
+	colframe=black!70!white,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	toninus layout,title={Example: \strut#1}
+}
+
+\newtcolorbox{mathblock}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=orange!70!black,
+	colframe=orange!90!black,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	title={Mathematically: \strut#1}
+}
+
+\newtcolorbox{bracketbox}{
+freelance,
+breakable,
+enhanced,
+hbox,
+frame code={
+  \draw
+    ([xshift=1cm]frame.north west) --
+    (frame.north west) --
+    (frame.south west) --
+    ([xshift=1cm]frame.south west);
+  \draw
+    ([xshift=-1cm]frame.north east) --
+    (frame.north east) --
+    (frame.south east) --
+    ([xshift=-1cm]frame.south east);
+  },
+colback=white
+}
+
+\newtcolorbox{upshotblocksimp}{
+	colback=white,
+	colbacktitle=white,
+	colframe=purple!70!black,
+	boxrule=1pt,
+	colupper=purple!70!black,
+	arc=15pt,
+	enhanced,
+}
+\newtcolorbox{upshotblocktitle}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=purple!70!black,
+	colframe=purple!70!black,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	toninus layout,title={Upshot: \strut#1}
+}
+
+\newtcolorbox{disclaimerbox}[1][]{
+	colback=white,
+	colbacktitle=white,
+	coltitle=black!70!white,
+	colupper=black!70!white,
+	titlerule=0pt,
+	left skip=0em, right skip=0em,
+	left=0em,right=0em,top=0em,bottom=0em,
+	toptitle=-0.2em,bottomtitle=-0.2em,
+	title={Disclaimer: \strut#1},
+	enhanced,frame hidden,borderline={0.5pt}{0pt}{black!70!white,dashed}
+}
+
+\newtcolorbox{zigzagbox}{
+freelance,
+breakable,
+enhanced,
+hbox,
+frame code={
+  \draw[decorate, decoration={zigzag, amplitude=0.05cm}]
+    ([xshift=-0.1cm,yshift=0.1cm]frame.north west) --
+    ([xshift=-0.1cm,yshift=-0.1cm]frame.south west);
+  \draw[decorate, decoration={zigzag, amplitude=0.05cm}]
+    ([xshift=-0.1cm,yshift=-0.1cm]frame.south west) --
+    ([xshift=0.1cm,yshift=-0.1cm]frame.south east);
+  \draw[decorate, decoration={zigzag, amplitude=0.05cm}]
+     ([xshift=0.1cm,yshift=-0.1cm]frame.south east) --
+    ([xshift=0.1cm,yshift=0.1cm]frame.north east);
+  \draw[decorate, decoration={zigzag, amplitude=0.05cm}]
+    ([xshift=0.1cm,yshift=0.1cm]frame.north east) --
+    ([xshift=-0.1cm,yshift=0.1cm]frame.north west);
+
+  },
+colback=white
+}
+
+\mode<all>

@@ -1,0 +1,61 @@
+%+------------------------------------------------------------------------+
+%| NOTE: Standalone figure from the interview archive; original source follows.
+%|       File: multiplexus-mindmap.tex
+%| DATE: 2026-12-10 (filename and header maintenance)
+%| Author: Project-specific adaptation unattributed; original template by Till Tantau.
+%| Credits: Author's LatexHeader.tex format; header and filename maintained with Codex.
+%+------------------------------------------------------------------------+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% LaTeX Template: Example Mindmap
+%
+% Source: http://www.texample.net/
+% Date: Nov 2006
+% Author: Till Tantau
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\documentclass{standalone}
+
+\usepackage{tikz}
+\usetikzlibrary{mindmap,trees}
+\usepackage{verbatim}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{tikzpicture}
+  \path[mindmap,concept color=black,text=white]
+    node[concept] (root) {Multisymplectic Geometry {\&} ...}
+    [clockwise from=0]
+    child[concept color=blue!50!black] {
+      node[concept] {RL1: Higher Courant Algebroids}
+      [clockwise from=0]
+      child { node[concept] {WP1: Exact higher Courant algebroids} }
+      child { node[concept] {WP2: BV-modules {\&} Operads} }
+    }
+    child[concept color=green!50!black] {
+      node[concept] {RL2: Field Observables}
+      [clockwise from=-30]
+      child { node[concept] {WP1: $L_\infty$ observables vs multilocal observables in LFT} }
+      child { node[concept] {WP2: $L_\infty$ observables vs Leibniz algebras} }
+    }
+     child[concept color={orange!50!black}] {
+      node[concept] {RL3: Geometric integrators}
+      [clockwise from=-90]
+      child { node[concept] {WP1: Manifold associated with multisymplectic PDEs} }
+      child { node[concept] {WP2: symmetries and reduction in multisymplectic integrators} }
+    }       
+    child[concept color={red!50!black}] {
+      node[concept] {RL4: Groupoid symmetries}
+      [clockwise from=-120]
+      child { node[concept] {WP1: Poincarè groupoid in LFT } }
+      child { node[concept] {WP2: groupoidal homotopy comomentum map} }
+    }
+    ;
+    \node[above,font=\Large\bfseries] at (current bounding box.north) {MULTIPLEXUS};
+  ;
+\end{tikzpicture}
+\end{document}
+About

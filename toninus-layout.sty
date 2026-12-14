@@ -1,0 +1,172 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{\@currpath toninus-layout}[2026/12/14 Toninus palette, layout and title pages]
+\mode<presentation>
+
+% Historical palette and high-contrast variants for screen sharing.
+\definecolor{ToninusPine}{HTML}{00543F}
+% USWDS mint-5 mixed with equal parts white (sRGB, rounded).
+\definecolor{ToninusMist}{HTML}{EDFBF6}
+\definecolor{ToninusReview}{HTML}{821731}
+\definecolor{ToninusProposal}{HTML}{8A3B00}
+\definecolor{UniGreen}{RGB}{0,102,0}
+\setbeamercolor*{title page header}{fg=UniGreen}
+\setbeamercolor*{author}{fg=UniGreen}
+\setbeamercolor*{date}{fg=UniGreen}
+\setbeamercolor{title}{fg=UniGreen}
+\setbeamercolor{frametitle}{fg=UniGreen,bg=gray}
+\setbeamercolor{structure}{fg=UniGreen}
+\setbeamercolor{note page}{bg=white}
+\setbeamercolor{note title}{bg=white!90!black, fg=black}
+\definecolor{links}{HTML}{2A1B81}
+\hypersetup{colorlinks,linkcolor=,urlcolor=links}
+
+\setbeamerfont{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{frametitle}{%
+  \strut\insertframetitle\hfill{\small\insertframenumber}\strut
+  \par\noindent\makebox[\linewidth][c]{\rule[0.5\baselineskip]{\paperwidth}{0.55pt}}%
+  \par\vspace*{-\baselineskip}%
+}
+
+\setbeamertemplate{itemize items}[triangle]
+
+\setbeamertemplate{footnote}{%
+  \parindent 0em\noindent%
+  \usebeamercolor{footnote}\hbox to 0.8em{\hfil\insertfootnotemark}\insertfootnotetext\par%
+}
+
+\setbeamertemplate{subsection in toc}{%
+\leavevmode\leftskip=5.65ex%
+  \llap{\raisebox{0.2ex}{\textcolor{structure}{$\blacktriangleright$}}\kern1ex}%
+  \inserttocsubsection\par%
+}
+
+\mode<all>
+
+% Field lines behind the interview cover and checkpoint dividers only.
+\newcommand{\ToninusFieldLines}{%
+  \foreach \k in {0,...,12}{%
+    \pgfmathtruncatemacro{\shadeval}{65-3*\k}
+    \draw[ToninusPine!\shadeval!ToninusMist,line width=.42pt]
+      (-.03,{3.9-.286*\k})
+      .. controls ({.58+.145*\k},{.43-.084*\k}) and
+                  ({2.03+.134*\k},{1.48-.062*\k})
+      .. ({3.63+.235*\k},-.03);
+  }}
+
+\newcommand{\ToninusTitleCanvas}{%
+  \setbeamercolor{background canvas}{bg=ToninusMist}%
+  \setbeamertemplate{background}{%
+    \begin{tikzpicture}
+      \path[use as bounding box] (0,0) rectangle (\paperwidth,\paperheight);
+      \begin{scope}[overlay]
+        \clip (0,0) rectangle (\paperwidth,\paperheight);
+        \begin{scope}[xscale=.83,yscale=.72]
+          \ToninusFieldLines
+        \end{scope}
+        \begin{scope}[shift={(\paperwidth,\paperheight)},rotate=180,xscale=.83,yscale=.72]
+          \ToninusFieldLines
+        \end{scope}
+        \draw[ToninusPine!70!ToninusMist,line width=.55pt,rounded corners=3mm]
+          (3.2mm,3.2mm) rectangle (\paperwidth-3.2mm,\paperheight-3.2mm);
+      \end{scope}
+    \end{tikzpicture}}}
+
+% Opposite rounded corners follow the two families of curves on the page.
+\newcommand{\ToninusTitleBox}[2][]{%
+  \begin{tikzpicture}
+    \node[align=center,inner xsep=5mm,inner ysep=3.5mm,outer sep=0pt,#1] (T) {#2};
+    \begin{scope}[on background layer]
+      \draw[ToninusPine,line width=.85pt,fill=white!80!ToninusMist]
+         (T.north west)--([xshift=-5mm]T.north east)
+         to[out=0,in=90] ([yshift=-5mm]T.north east)
+         --(T.south east)--([xshift=5mm]T.south west)
+         to[out=180,in=-90] ([yshift=5mm]T.south west)--cycle;
+      \draw[ToninusPine!62!ToninusMist,line width=.5pt] ([yshift=1.1mm,xshift=-7mm]T.north east)
+         .. controls ([xshift=1mm,yshift=1mm]T.north east)
+         and ([xshift=1mm,yshift=1mm]T.north east) .. ([xshift=1.1mm,yshift=-7mm]T.north east);
+      \draw[ToninusPine!62!ToninusMist,line width=.5pt] ([yshift=-1.1mm,xshift=7mm]T.south west)
+         .. controls ([xshift=-1mm,yshift=-1mm]T.south west)
+         and ([xshift=-1mm,yshift=-1mm]T.south west) .. ([xshift=-1.1mm,yshift=7mm]T.south west);
+    \end{scope}
+  \end{tikzpicture}\par}
+
+% Only the cover carries the illustration and interview details.
+\newlength{\ToninusCoverWidth}
+\newcommand{\ToninusTitlePanel}[2]{%
+  \centering
+  % A wrapped title sits higher. Narrow its box to clear the upper curves.
+  \settowidth{\ToninusCoverWidth}{\usebeamerfont{title}#1}%
+  \ifdim\ToninusCoverWidth>.835\paperwidth
+    \setlength{\ToninusCoverWidth}{.68\paperwidth}%
+  \else
+    \setlength{\ToninusCoverWidth}{.835\paperwidth}%
+  \fi
+  \ToninusTitleBox[text width=\ToninusCoverWidth,inner xsep=3mm,inner ysep=2.2mm,
+    align=flush center,font={\usebeamerfont{title}\hyphenpenalty=10000\relax}]{%
+    \usebeamercolor[fg]{title}#1}%
+  \ifx\insertsubtitle\@empty\else
+    \vspace{.12cm}
+    \parbox{.86\paperwidth}{\centering\small\insertsubtitle\par}\par
+  \fi
+  \vspace{.22cm}
+  {\usebeamerfont{author}\usebeamercolor[fg]{author}#2\par}
+  \vspace{.25cm}
+  % Blend the white margins into the background without changing the source.
+  \tikz[blend mode=multiply]\node[inner sep=0pt]{%
+    \includegraphics[width=.82\paperwidth,
+      height=\ifx\insertsubtitle\@empty.47\else.35\fi\paperheight,
+      keepaspectratio]{Pictures/AI_Slop/title-geometry.png}};\par
+  \vspace{.23cm}
+  {\usebeamerfont{date}\usebeamercolor[fg]{date}\insertdate\enspace\textperiodcentered\enspace\interviewlocation\par}}
+\newcommand{\ToninusCover}{%
+  \begingroup
+  \ToninusTitleCanvas
+  \begin{frame}[plain,s]
+    \vfill
+    \ToninusTitlePanel{\inserttitle}{\insertauthor}
+    \vfill
+  \end{frame}%
+  \endgroup}
+
+% Wrap long section titles without extending the box into the field lines.
+\newlength{\ToninusSectionWidth}
+\defbeamertemplate{section page}{toninus interview}{%
+  \centering
+  \usebeamerfont{section title}\usebeamercolor[fg]{section title}%
+  \settowidth{\ToninusSectionWidth}{\insertsectionhead}%
+  \ifdim\ToninusSectionWidth>.65\paperwidth
+    \ToninusTitleBox{%
+      {\mdseries\thesection}\hspace{.55em}%
+      \rule[-.16em]{.045em}{1.02em}\hspace{.55em}%
+      \parbox[c]{.64\paperwidth}{\centering\hyphenpenalty=10000\insertsectionhead\par}}%
+  \else
+    \ToninusTitleBox{%
+      {\mdseries\thesection}\hspace{.55em}%
+      \rule[-.16em]{.045em}{1.02em}\hspace{.55em}%
+      \insertsectionhead}%
+  \fi}
+% Dated entries share a fixed left column, including multi-line descriptions.
+\newenvironment{ToninusTimeline}{%
+  \par\begingroup\setlength{\parskip}{0pt}\raggedright
+}{\par\endgroup}
+\newcommand{\ToninusEntry}[2]{%
+  \noindent\parbox[t]{.225\linewidth}{\raggedright\bfseries\color{ToninusPine}#1}%
+  \hfill\parbox[t]{.755\linewidth}{\raggedright#2}\par
+  \vspace{.52em}}
+\newcommand{\ToninusTimelineRule}{%
+  \par\nobreak\vfill
+  {\color{ToninusPine!55}\hrule height .55pt}%
+  \nobreak\vfill\vspace{.52em}}
+
+\newcommand{\ProfileEntry}[3]{%
+  \ToninusEntry{\makebox[1.75em][l]{#1}#2}{#3}}
+\newcommand{\ProfileLogo}[2]{%
+  \raisebox{-.5\height}[.44cm][.44cm]{\includegraphics[width=#1]{Logos/#2_logo}}}
+\newcommand{\ToninusProfileLogos}{%
+  \makebox[\linewidth]{%
+    \ProfileLogo{1.7cm}{Ucsc}\hfill
+    \ProfileLogo{1.32cm}{Kul}\hfill
+    \ProfileLogo{2.65cm}{Mpim}\hfill
+    \ProfileLogo{2.15cm}{Sur}\hfill
+    \ProfileLogo{1cm}{Civis}}}
+\endinput

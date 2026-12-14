@@ -1,0 +1,23 @@
+\ProvidesPackage{\@currpath interview-order}[2026/12/14 Interview running order]
+% Read just the first column of the Markdown table. Only Talk... macros run.
+\ExplSyntaxOn
+\ior_new:N \l_interview_file_ior
+\seq_new:N \l_interview_match_seq
+\tl_new:N \l_interview_order_tl
+\NewDocumentCommand{\InterviewOrder}{}{
+  \tl_clear:N \l_interview_order_tl
+  \ior_open:Nn \l_interview_file_ior {docs/interview-structure.md}
+  \ior_str_map_inline:Nn \l_interview_file_ior {
+    \regex_extract_once:nnNT { \A \| \s* ([A-Za-z]+) \s* \| } {##1} \l_interview_match_seq {
+      \tl_set:Nx \l_tmpa_tl {Talk\seq_item:Nn \l_interview_match_seq {2}}
+      \cs_if_exist:cTF {\l_tmpa_tl}
+        {\tl_put_right:Nx \l_interview_order_tl {\exp_not:c {\l_tmpa_tl}}}
+        {\PackageError{interview}{Unknown~block~\l_tmpa_tl}{Check~docs/interview-structure.md}}
+    }
+  }
+  \ior_close:N \l_interview_file_ior
+  \tl_if_empty:NT \l_interview_order_tl
+    {\PackageError{interview}{Empty~running~order}{Check~docs/interview-structure.md}}
+  \tl_use:N \l_interview_order_tl
+}
+\ExplSyntaxOff

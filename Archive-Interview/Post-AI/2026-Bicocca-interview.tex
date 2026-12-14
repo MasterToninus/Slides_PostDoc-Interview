@@ -1,0 +1,1378 @@
+%+------------------------------------------------------------------------+
+%| NOTE: Milano-Bicocca, 2026-IPD-071/01. English review draft, 15 min + Q&A.
+%|       File: 2026-Bicocca-interview.tex
+%| DATE: 2026-12-14 (five-part revision for 16 December 2026, Webex)
+%| Author: Antonio Michele Miti (research and five-part outline)
+%| Credits: Corpus, 2026 base, 2025 UniMiB talk and 2026 proposal.
+%|          Codex adapted slides, diagram, notes and teaching example.
+%|          MultiPlexus cover generated with ChatGPT.
+%|          Codex adapted the results and copied seven original Corpus frames.
+%+------------------------------------------------------------------------+
+% Compile here or from the repository root. Define \InterviewNotes for notes
+% or \InterviewExtras for the separate Q&A slides. See docs/interview-structure.md.
+
+\newif\ifHandout
+\ifdefined\InterviewNotes\Handouttrue\fi
+\ifHandout
+  \documentclass[handout,11pt]{beamer}
+  \setbeameroption{show notes}
+\else
+  \documentclass[11pt]{beamer}
+\fi
+\makeatletter
+\def\input@path{{../}{../../}}
+\makeatother
+\usetheme[interview]{toninus}
+\ReviewDrafttrue
+
+\title{Which observables survive reduction?}
+\author{Antonio Michele Miti}
+\date{16 December 2026}
+\newcommand{\interviewlocation}{Milano-Bicocca}
+
+\begin{document}
+
+\unless\ifdefined\InterviewExtras
+
+\ToninusCover
+
+\section{Academic trajectory} % 1:00
+
+% Corpus: Academic Resume. Dates refer to degrees and appointments.
+% Profile symbols and logos follow Sapienza 2026.
+\begin{frame}{Academic background}
+  \begin{ToninusTimeline}
+    \ProfileEntry{\faGraduationCap}{2010}{\textbf{BSc in Physics}\\University of Milano-Bicocca}
+    \ProfileEntry{\faGraduationCap}{2015}{\textbf{MSc in Physics}\\University of Milan}
+    \ToninusTimelineRule
+    \ProfileEntry{\faGraduationCap}{2021}{\textbf{PhD in Mathematics}\\Università Cattolica and KU Leuven}
+    \ToninusTimelineRule
+    \ProfileEntry{\faSearch}{2021--2022}{\textbf{Postdoctoral researcher}\\Max Planck Institute for Mathematics, Bonn}
+    \ProfileEntry{\faSearch}{2022--2024}{\textbf{Postdoctoral researcher}\\Università Cattolica, Brescia}
+    \ProfileEntry{\faSearch}{2024--2026}{\textbf{MSCA CIVIS-3i Fellow}\\Sapienza University of Rome, \emph{MultiSymORI}}
+  \end{ToninusTimeline}
+  \vfill
+  \ToninusProfileLogos
+  \note{\drafttext Suppose two descriptions of a field differ by a symmetry.
+  Which quantities can we still measure on the quotient? That question
+  connects my training in physics with my work in geometry. During my
+  PhD at Cattolica and KU Leuven I studied how to assign observables to
+  infinitesimal symmetries. After Bonn and Brescia, I made reduction
+  central to my own CIVIS-3i project at Sapienza. MultiSymORI brings
+  together observables, reduction and numerical integrators. At Bicocca I would like to compare
+  the reduction of observables with symmetry reduction in fluid models.}
+\end{frame}
+
+\section{Research Context} % 2:50
+
+% Research context. Corpus: symplectic geometry and covariant observables.
+\begin{frame}{Mathematics inspired by classical field theory}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.36\textwidth}
+      \centering
+      \includegraphics[height=.17\paperheight]{pendulum13.png}\par
+      \includegraphics[height=.28\paperheight]{pendulum-phase-space.png}
+    \end{column}
+    \begin{column}{.61\textwidth}
+      \drafttext\textbf{Mechanics}\par
+      A pendulum traces a curve in phase space:
+      \[
+        t\longmapsto(q(t),p(t))\in T^*S^1 .
+      \]
+      \textbf{Classical fields}\par
+      A scalar field is a section $\phi:X\to E$ over spacetime.
+      Its first jet records $\phi$ and its first derivatives at each event.
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{block}{What replaces the cotangent bundle?}
+    \drafttext Can we describe a field and its momenta without choosing
+    a preferred time direction?
+  \end{block}
+  \note{\drafttext For the pendulum, an angle and a momentum locate a
+  point on this cylinder. The motion traces a curve. A classical field
+  varies in space as well as time. Its first jet tells us how it varies
+  in every direction. What geometry plays the role of the cotangent
+  bundle if we want to treat all these directions together?}
+\end{frame}
+
+% Corpus: multicotangent bundle and extended multiphase space.
+\begin{frame}{States and multisymplectic geometry}
+  \begin{block}{A state on a Cauchy surface}
+    \drafttext For Klein--Gordon on a globally hyperbolic spacetime,
+    the data $(\phi|_\Sigma,\nabla_{\mathbf n}\phi|_\Sigma)$ on a
+    spacelike Cauchy surface determine a solution.
+  \end{block}
+  \vfill
+  \begin{block}{A local description on $n$-dimensional spacetime}
+    \drafttext A first-order Lagrangian gives a momentum
+    $p^\mu=\partial L/\partial(\partial_\mu\phi)$ for each direction.
+    The extended multiphase space $P$ carries a canonical
+    $(n+1)$-form $\omega$.
+  \end{block}
+  \vfill
+  \begin{defblock}[$n$-plectic form]
+    \drafttext A closed $(n+1)$-form $\omega$ on $P$ is $n$-plectic if
+    $v\mapsto\iota_v\omega$ is injective.
+    For $n=1$ this is a symplectic form.
+  \end{defblock}
+  \note{\drafttext Initial data are functions on an entire hypersurface.
+  A point of multiphase space only describes local variables. We obtain
+  the extended multiphase space by taking the $n$-forms on $E$ that
+  vanish on insertion of two vertical vectors. The negative exterior
+  derivative of the tautological form gives the multisymplectic form.
+  This distinction matters when comparing local currents with
+  observables on the space of solutions.}
+\end{frame}
+
+% Corpus: Lie infinity algebra of observables, specialised to a volume form.
+\begin{frame}{Observables and $L_\infty$-algebras}
+  \drafttext
+  \begin{center}
+  \begin{tabular}{@{}lll@{}}
+    \toprule
+    & Observable & Hamiltonian equation\\
+    \midrule
+    $n=1$ & function $f$ & $df=-\iota_{X_f}\omega$\\[4pt]
+    $n>1$ & $(n-1)$-form $\alpha$ & $d\alpha=-\iota_{X_\alpha}\omega$\\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  \vfill
+  \begin{exblock}[A volume form $\nu$ on $\mathbb R^3$]
+    \drafttext Hamiltonian observables are one-forms. Their bracket is
+    \[
+       \{\alpha,\beta\}=\iota_{X_\beta}\iota_{X_\alpha}\nu .
+    \]
+    Its Jacobiator is exact. A ternary bracket supplies a primitive.
+  \end{exblock}
+  \vfill
+  \begin{upshotblocktitle}[A Lie $2$-algebra of observables]
+    \drafttext The two brackets define an $L_\infty$-structure on the complex
+    \[
+       C^\infty(\mathbb R^3)\xrightarrow{d}\Omega^1_{\rm Ham}(\mathbb R^3).
+    \]
+  \end{upshotblocktitle}
+  \note{\drafttext Contract a volume form with a vector field.
+  The result is a two-form, so its potential is a one-form. For
+  $\nu=dx\wedge dy\wedge dz$, the one-form $-y\,dz$ generates
+  translation in $x$. Two contractions give the displayed bracket.
+  Three contractions give a function, up to sign. Its differential
+  measures the failure of Jacobi. Keeping this function is the first
+  step towards higher brackets.}
+\end{frame}
+
+% Corpus: reduction of states vs. observables and prequantization.
+\begin{frame}{Conservation, reduction and quantization}
+  \begin{block}{Conservation}
+    \drafttext A conserved momentum confines a trajectory to a
+    level set $N$. Let $G$ be a symmetry group preserving $N$.
+  \end{block}
+  \vfill
+  \begin{block}{Reduction}
+    \drafttext Which observables on $N/G$ lift to the original space?
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{@{}lll@{}}
+      \toprule
+      Reduce & Symplectic & Multisymplectic\\
+      \midrule
+      States & Phase space & Multiphase space\\
+      Observables & Poisson algebra & $L_\infty$-algebra\\
+      \bottomrule
+    \end{tabular}
+    \end{center}
+  \end{block}
+  \vfill
+  \begin{outlookblock}[Quantization]
+    \proposaltext Which bracket relations should quantization preserve?
+    Can we reduce before or after prequantization?
+  \end{outlookblock}
+  \note{\drafttext A conserved quantity lets us restrict the motion.
+  We can then identify states related by symmetries, or work directly
+  with observables. The latter route can still make sense when the
+  quotient is singular. Comparing these routes is the focus of my
+  results. Compatibility with prequantization is an open direction.
+  First, how can we keep track of an observable and its infinitesimal
+  symmetry together?}
+\end{frame}
+
+\section{Selected research contributions} % 5:15
+
+% Corpus: Multisymp. observables and Vinogradov algebroids.
+% Miti--Zambon, Theorem 4.20 and Remark 4.21. Speaking time 1:00.
+\begin{frame}{Observables and higher Courant algebroids}
+  \JournalWork{M.~Zambon}{2209.05836}
+  \vfill
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.45\textwidth}
+      \begin{block}{Symplectic case}
+        \drafttext A function and its field
+        \[
+          f\longmapsto X_f+f
+        \]
+        form a section of $TP\oplus\mathbb R$.
+      \end{block}
+    \end{column}
+    \begin{column}{.52\textwidth}
+      \begin{block}{$n$-plectic case}
+        \drafttext A Hamiltonian $(n-1)$-form gives
+        \[
+          \alpha\longmapsto X_\alpha+\alpha
+        \]
+        in $E_n=TP\oplus\wedge^{n-1}T^*P$.
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{thmblock}[Embedding of observables]
+    \drafttext The assignment extends to an $L_\infty$-embedding
+    \[
+      \psi\colon L_\infty(P,\omega)\hookrightarrow L_\infty(E_n,\omega).
+    \]
+    For $n\geq2$, the first correction is
+    \[
+      \psi_2(\alpha,\beta)
+        =-\tfrac12\bigl(\iota_{X_\alpha}\beta-\iota_{X_\beta}\alpha\bigr).
+    \]
+  \end{thmblock}
+  \note{\drafttext Start with the graph of the map from a Hamiltonian
+  function to its vector field. In mechanics this is already a Lie
+  algebra map for the twisted bracket. In higher degree, the two
+  brackets disagree by an exact term. The displayed contraction
+  measures the discrepancy at the next level. For a three-form,
+  these first two components are due to C.~Rogers. With M.~Zambon
+  we constructed the full embedding for arbitrary degree. The
+  higher components involve Bernoulli numbers. The target is the
+  Vinogradov algebra twisted by the same form $\omega$.}
+\end{frame}
+
+% Corpus: Relation to higher Courant algebroids. The second arrow
+% uses Fiorenza--Miti, Theorems A and B. Speaking time 0:40.
+\begin{frame}{From twisted to untwisted Courant algebras}
+  \PreprintWork{D.~Fiorenza}{2602.14702}
+  \vfill
+  \begin{thmblock}[A morphism one degree higher]
+    \drafttext A closed $(n+1)$-form $\omega$ determines an $L_\infty$-morphism
+    \[
+      \underbrace{\mathrm{Courant}^{(n-1)}_\omega}_{\text{twisted}}
+      \longrightarrow
+      \underbrace{\mathrm{Courant}^{(n)}}_{\text{untwisted}} .
+    \]
+  \end{thmblock}
+  \vfill
+  \begin{block}{How the map arises}
+    \drafttext
+    \begin{columns}[c,onlytextwidth]
+      \begin{column}{.45\linewidth}
+        \centering
+        $\begin{tikzcd}[ampersand replacement=\&,column sep=large,row sep=large]
+          \mathfrak g_{n,\omega}^{\geq0} \arrow[r,hook] \arrow[d]
+             \& \mathfrak g_{n,\omega} \arrow[d,"\Phi_\omega"] \\
+          \mathfrak g_{n+1}^{\geq0} \arrow[r,hook] \& \mathfrak g_{n+1}
+        \end{tikzcd}$
+      \end{column}
+      \begin{column}{.52\linewidth}
+        Each row models a Courant algebra via its homotopy fibre.
+        The commutative square induces the map between fibres.
+      \end{column}
+    \end{columns}
+  \end{block}
+  \note{\drafttext The first result puts observables inside a twisted
+  Courant algebra. This second map starts there. The change in degree
+  matters even when $\omega$ is not exact. Our model uses the Cartan
+  differential graded Lie algebra acting on shifted forms. We build
+  a morphism with linear and quadratic components that respects the
+  nonnegative truncations. Taking homotopy fibres produces the desired
+  arrow. We do not claim an isomorphism of Courant algebras.}
+\end{frame}
+
+% Coordinate illustration of the two routes in the Corpus. Speaking time 0:35.
+\begin{frame}{Does the bracket depend on the representative?}
+  \begin{exblock}[Translations on $T^*\mathbb R^2$]
+    \drafttext Translations in $q_2$ preserve $N=\{p_2=0\}$.
+    The quotient map on states is
+    \[
+      (q_1,p_1,q_2,0)\ \longmapsto\ (q_1,p_1).
+    \]
+    The functions $p_2$ and $0$ agree on $N$, yet
+    \[
+      \{q_2,p_2\}=1,\qquad \{q_2,0\}=0 .
+    \]
+  \end{exblock}
+  \vfill
+  \begin{upshotblocktitle}[Reducing observables]
+    \drafttext The function $q_2$ varies along the orbits. Restrict to functions
+    invariant on $N$ before quotienting by those vanishing on $N$.
+  \end{upshotblocktitle}
+  \note{\drafttext The two functions represent the same zero observable
+  after restriction. Bracketing them with an arbitrary function destroys
+  that equivalence. If $f$ is invariant on the constraint,
+  $\{f,p_2\}|_N=0$. Locally every vanishing function is a multiple of
+  $p_2$, so the Leibniz rule gives the ideal condition.}
+\end{frame}
+
+% Corpus: Algebraic multisymplectic reduction and Singular reduction.
+% Miti--Ryvkin, Theorem C (Lemma 4.5). Speaking time 0:50.
+\begin{frame}{Algebraic reduction of higher observables}
+  \JournalWork{L.~Ryvkin}{2506.00234}
+  \vfill
+  \begin{block}{Which representatives can we change?}
+    \drafttext In the translation example, $q_2$ varies along the orbit,
+    $q_1$ descends and $p_2$ vanishes on the constraint.
+    \[
+      \underbrace{A_0}_{\text{trivial}}
+        \ \subseteq\ \underbrace{A_{\rm N}}_{\text{reducible}}
+        \ \subseteq\ \underbrace{A_{\rm T}}_{\text{all observables}}
+      \qquad
+      A_{\rm red}=\frac{A_{\rm N}}{A_0}.
+    \]
+  \end{block}
+  \vfill
+  \begin{thmblock}[Reduction by a constraint triple]
+    \drafttext For a constraint BV-module over a constraint Gerstenhaber
+    algebra and a closed reducible $\omega$, all higher brackets descend:
+    \[
+      \bar\ell_k([a_1],\ldots,[a_k])=[\ell_k(a_1,\ldots,a_k)] .
+    \]
+  \end{thmblock}
+  \vfill
+  \drafttext This construction also applies when the orbit space is singular.
+  \note{\drafttext The three spaces come from the example. All entries
+  must be reducible. Changing any one by a trivial element should only
+  change the answer by a trivial element. In the geometric example,
+  multivectors act on differential forms by contraction. With L.~Ryvkin
+  we proved that the compatibility of this calculus with the constraint
+  triples passes to every bracket of the observables. This gives
+  an algebraic quotient even before a smooth quotient is available.}
+\end{frame}
+
+% Corpus: Reduction of states vs. reduction of observables and
+% Comparison with geometric reduction. Blacker--Miti--Ryvkin, Section 3.5.
+% Speaking time 1:00.
+\begin{frame}{Reduction of states and observables}
+  \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
+  \vfill
+  \drafttext Let a connected Lie group $G$ act on $(P,\omega)$, freely and
+  properly on a closed invariant submanifold $N$. Suppose
+  $j^*\omega=\pi^*\omega_N$.
+  \vfill
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.30\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=.21\paperheight,keepaspectratio]{Reduction}
+    \end{column}
+    \begin{column}{.67\textwidth}
+      \drafttext
+      $P\xleftarrow{\ j\ }N\xrightarrow{\ \pi\ }N/G$\par
+      \medskip
+      A reducible pair $(X,\alpha)$ descends by
+      \[
+        d\pi(X|_N)=X_N\circ\pi,\quad j^*\alpha=\pi^*\alpha_N .
+      \]
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{thmblock}[Comparison with geometric reduction (3.40)]
+    \drafttext Restriction and descent give a strict $L_\infty$-inclusion
+    \[
+      \underbrace{\frac{\mathrm{Ham}_\infty(P,\omega)_{[N]}}{I(N)}}_
+        {\text{reduce observables}}
+      \ \xhookrightarrow{\ \bar r_N\ }\
+      \underbrace{\mathrm{Ham}_\infty(N/G,\omega_N)}_
+        {\text{reduce states first}} .
+    \]
+  \end{thmblock}
+  \note{\drafttext Now suppose we have a smooth quotient. The restricted
+  form is basic and the vector field is projectable. Pulling back the
+  Hamiltonian equation on the quotient gives the original equation on
+  the constraint. Pullback by $\pi$ is injective, and contractions with
+  related vector fields commute with it. This proves strict compatibility
+  with every bracket. The kernel consists of pairs with vertical field
+  and vanishing restricted form, and forms with zero pullback in lower
+  degrees. Quotienting gives an injection. The reverse problem is to
+  lift a reduced observable. Surjectivity holds in the regular symplectic
+  setting of Theorem 4.17, and is not part of Theorem 3.40.}
+\end{frame}
+
+% Corpus: Hydrodynamical action, explicit HCMM and transgression.
+% Miti--Spera, Theorem 2.1, equations (2.6) and (2.11). Speaking time 1:10.
+\begin{frame}{Fluid symmetries and oriented knots}
+  \JournalWork{M.~Spera}{1805.01696}
+  \vfill
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.28\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=.25\paperheight,keepaspectratio]{tubes.pdf}
+    \end{column}
+    \begin{column}{.69\textwidth}
+      \drafttext On $(\mathbb R^3,\nu)$, take a rapidly decaying
+      divergence-free field $v$ and a vector potential $B_v$.
+      \[
+        \mathrm{curl}\,B_v=v,\quad f_1(v)=-B_v^\flat .
+      \]
+      Thus $d f_1(v)=-\iota_v\nu$.
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{thmblock}[Hydrodynamical homotopy comomentum map]
+    \drafttext We construct $f_2$ so that
+    \[
+      \{f_1(v),f_1(w)\}-f_1([v,w])=-d f_2(v,w).
+    \]
+  \end{thmblock}
+  \vfill
+  \begin{upshotblocktitle}[Transgression to the space of knots]
+    \drafttext For an oriented knot $C$, the correction integrates to zero.
+    \[
+      F_v(C)=\oint_C f_1(v),\qquad \{F_v,F_w\}=F_{[v,w]} .
+    \]
+  \end{upshotblocktitle}
+  \note{\drafttext Think of the core of a thin vortex tube. Its velocity
+  field preserves the volume form. We choose a vector potential in
+  Coulomb gauge. The negative of its metric dual gives a Hamiltonian
+  one-form. With M.~Spera we constructed the second component and
+  checked the homotopy comomentum identities. The error in the binary
+  bracket is exact, so its integral on a closed curve vanishes.
+  Transgressing the volume form gives the symplectic form on oriented
+  knots. This recovers the classical hydrodynamical comomentum map.
+  On an open arc the same computation leaves an endpoint term.}
+\end{frame}
+
+\section{Current research directions} % 2:25
+
+% Corpus: covariant observables. The example is a proposed test.
+\begin{frame}{Which current measures energy?}
+  \OngoingWork{F.~Zanello}
+  \begin{defblock}[Stress-energy current and charge]
+    \drafttext For a scalar field on a fixed background and a Killing field
+    $\xi$, the stress-energy tensor gives
+    \[
+      J^\mu_\xi=T^{\mu\nu}\xi_\nu,\qquad
+      Q_\xi(\Sigma)=\int_\Sigma J^\mu_\xi n_\mu\,d\Sigma .
+    \]
+  \end{defblock}
+  \vfill
+  \begin{outlookblock}[A comparison to test]
+    \proposaltext Does the comomentum current differ from the
+    stress-energy current on shell by $dB_\xi$?
+    If so, the charges differ by $\int_{\partial\Sigma} B_\xi$.
+  \end{outlookblock}
+  \note{\drafttext Take a time translation in Minkowski space. Its charge
+  is energy. The field equations give a divergence-free stress tensor,
+  and the Killing equation makes the contracted current conserved.
+  To compare with a differential form we contract the current vector
+  with the spacetime volume form. An exact difference between the two
+  current forms would disappear on a closed slice, provided the forms
+  are globally defined. A finite region retains a boundary contribution.
+  This scalar example is a test for our broader gauge-natural question.}
+\end{frame}
+
+% Corpus: The missing symmetry object and The BE-FOR-ERC phase.
+\begin{frame}{From global Poincar\'e symmetry to local observers}
+  \OngoingWork{A.~Frabetti, S.~Amiel and M.~D'Agostino}
+  \begin{defblock}[Groupoid of linear isometries]
+    \drafttext On a curved spacetime $(X,g)$, compare frames at
+    different events by composing arrows
+    \[
+       T_xX\xrightarrow{\ A\ }T_yX\xrightarrow{\ B\ }T_zX,
+       \qquad A^*g_y=g_x,\quad B^*g_z=g_y .
+    \]
+    A bisection assigns $A_x:T_xX\to T_{\varphi(x)}X$ over a
+    diffeomorphism $\varphi$. In general $A_x\ne d\varphi_x$.
+  \end{defblock}
+  \vfill
+  \begin{outlookblock}[First test on jets]
+    \proposaltext When does the action on first jets preserve both
+    jets of actual fields and the Lagrangian?
+  \end{outlookblock}
+  \note{\drafttext In flat spacetime a Poincar\'e transformation has
+  a derivative relating any two corresponding frames. On a curved
+  spacetime we can still compare tangent spaces even if no global
+  isometry connects the events. Start with a scalar field. Its
+  derivative transforms by the chain rule, so an independently chosen
+  frame map can disagree with the transformed derivative. Comparing
+  these actions on first jets tests which local symmetries can act
+  on actual fields.}
+\end{frame}
+
+% Corpus: Higher Dirac structures. Graph calculation is illustrative.
+\begin{frame}{Higher Dirac structures and their generators}
+  \OngoingWork{D.~Fiorenza and A.~Basu}
+  \begin{defblock}[Graph of a closed form]
+    \drafttext For a closed $(r+1)$-form $\eta$, consider
+    \[
+      L_\eta=\{X+\iota_X\eta\}\subset TP\oplus\textstyle\bigwedge^r T^*P .
+    \]
+    If $X-d\alpha$ lies in the graph, then so does
+    $(X+K)-d\alpha$ for every $K\in\ker\eta$.
+  \end{defblock}
+  \vfill
+  \begin{outlookblock}[Beyond graphs]
+    \proposaltext For a higher Dirac structure $L$, which brackets of
+    admissible forms are independent of the choice of generator?
+  \end{outlookblock}
+  \note{\drafttext The graph condition says exactly that
+  $d\alpha=-\iota_X\eta$. In the graph example the bracket obtained by
+  double contraction is unchanged when we add a kernel vector. In a
+  general higher Dirac structure, two lifts of the same form differ
+  by an element of $L\cap TP$. We want to understand which operations
+  descend and how their higher identities interact with reduction.
+  This brings us back to the original question about representatives.}
+\end{frame}
+
+\section{Research perspectives at~Milano-Bicocca} % 2:15
+
+\begin{frame}{Hamiltonian reduction in fluid models}
+  \begin{block}{A shared question \hfill\paperlink{2604.22622}}
+    \drafttext In the two-layer model of R.~Camassa, G.~Falqui, G.~Ortenzi,
+    M.~Pedroni and E.~Sforza, which bulk observables depend only on
+    the interface variables?
+  \end{block}
+  \vfill
+  \begin{block}{Complementary methods}
+    \proposaltext Start from the group's reduced fluid bracket.
+    I would vary the bulk field at fixed interface data to test
+    whether a current descends, then compare brackets.
+  \end{block}
+  \vfill
+  \begin{block}{Teaching}
+    \proposaltext Drawing on my geometry tutorials in Brescia, I could
+    lead a problem session on reducing $T^*\mathbb R^2$ by translations.
+  \end{block}
+  \note{\drafttext I began studying physics at Bicocca. I would now bring
+  a geometric question to a specific Hamiltonian model studied here.
+  A nonzero derivative along a fibre rules out descent. Vanishing
+  derivatives alone cannot compare distinct connected components.
+  This is a proposed interaction. In Brescia I taught exercises in
+  higher geometry and differential topology. Here students could
+  compare the two representatives of zero from the earlier example
+  before trying the same reasoning on a fluid observable.}
+\end{frame}
+
+\begin{frame}{A first calculation: Klein--Gordon on a circle}
+  \drafttext
+  \[
+     u_{tt}=u_{xx}-m^2u,\qquad x\in\mathbb R/(2L\mathbb Z),
+     \qquad u(-x)=u(x).
+  \]
+  \vfill
+  \begin{exblock}[{Two routes to the same grid on $[0,L]$}]
+    \proposaltext
+    \begin{enumerate}
+      \item Restrict to even fields, then discretize with Neumann
+      conditions and reflected ghost points.
+      \item Use periodic centred differences on $2N$ nodes,
+      then restrict to even data.
+    \end{enumerate}
+  \end{exblock}
+  \vfill
+  \begin{outlookblock}[Proposed diagnostic]
+    \proposaltext For restriction $R$ and discrete spatial operators $A_h$,
+    \[
+       \delta_h(u)=\|R A_h^{\rm per}u-A_h^{\rm Neu}Ru\|_\infty .
+    \]
+  \end{outlookblock}
+  \note{\drafttext Take even initial displacement and velocity. Reflection
+  selects a fixed sector, not a gauge quotient or an application of
+  the preceding theorem. The point is to test the order of two
+  operations in an example with a known control. On a uniform grid
+  with $h=L/N$, the first second difference uses twice the first
+  interior value because the left neighbour is its mirror. The same
+  argument works at the other end. Thus the spatial operators should
+  agree up to roundoff. This is a proposed benchmark. I have not
+  presented a numerical run.}
+\end{frame}
+
+\section*{Appendix}
+
+% Original Corpus frames, including their numbers, notes and overlays.
+% The main deck is 11pt. Match the 10pt Corpus inside this group only.
+\begingroup
+\ReviewDraftfalse
+\makeatletter
+\renewcommand{\normalsize}{%
+  \fontsize{10}{12}\selectfont
+  \abovedisplayskip=10pt plus 2pt minus 5pt
+  \abovedisplayshortskip=0pt plus 3pt
+  \belowdisplayshortskip=6pt plus 3pt minus 3pt
+  \belowdisplayskip=\abovedisplayskip
+  \let\@listi\@listI}
+\renewcommand{\small}{%
+  \fontsize{9}{11}\selectfont
+  \abovedisplayskip=8.5pt plus 3pt minus 4pt
+  \abovedisplayshortskip=0pt plus 2pt
+  \belowdisplayshortskip=4pt plus 2pt minus 2pt
+  \belowdisplayskip=\abovedisplayskip
+  \def\@listi{\leftmargin\leftmargini \topsep 4pt plus 2pt minus 2pt
+    \parsep 2pt plus 1pt minus 1pt \itemsep\parsep}}
+\renewcommand{\footnotesize}{\fontsize{8}{9.5}\selectfont}
+\renewcommand{\scriptsize}{\fontsize{7}{8}\selectfont}
+\renewcommand{\tiny}{\fontsize{5}{6}\selectfont}
+\normalsize
+\setlength{\leftmargini}{2em}
+\setlength{\leftmarginii}{2em}
+\setlength{\labelsep}{.5em}
+\setlength{\topsep}{8pt plus 2pt minus 4pt}
+\setlength{\beamer@leftmargin}{1em}
+\setlength{\beamer@rightmargin}{1em}
+\setlength{\textwidth}{\dimexpr\paperwidth-2em\relax}
+\setlength{\linewidth}{\textwidth}
+\setlength{\hsize}{\textwidth}
+\setlength{\columnwidth}{\textwidth}
+\setlength{\oddsidemargin}{\dimexpr1em-1in\relax}
+% Retain the Corpus bibliography label without adding a bibliography slide.
+\@namedef{b@Callies2016}{{\hypersetup{urlcolor=}\href{https://arxiv.org/abs/1304.2051}{CFRZ16}}}
+\makeatother
+\renewcommand{\theframenumber}{\insertframenumber}
+
+\renewcommand{\insertframenumber}{9}
+% Source: supplementary-frames.tex, item 1
+\begin{frame}{Symplectic geometry}
+\begin{columns}[T]
+	\begin{column}{.50\linewidth}
+		\centering
+		\textit{ "geometric approach" to mechanics \dots}
+		%
+		\begin{columns}
+			\begin{column}{.50\linewidth}
+				\begin{center}
+					\includegraphics[width=0.8\linewidth]{Pictures/pendulum13}
+				\end{center}
+			\end{column}
+			\begin{column}{.50\linewidth}
+				\begin{center}
+					\includegraphics[width=0.45\linewidth]{Pictures/pendulum-phase-space}
+				\end{center}
+			\end{column}
+		\end{columns}
+		%
+		\begin{defblock}[Symplectic Manifold]
+			\includestandalone[width=0.95\textwidth]{\InterviewRoot Pictures/figure-sym}
+		\end{defblock}
+		%
+		\begin{exblock}[$M = T^\ast Q$ is symplectic]
+			$\omega = d \theta $ with
+			$$ \left.\theta\right\vert_{(q,p)} (v) = p (\pi_\ast v) ~.$$
+		\end{exblock}
+	\end{column}
+	\vrule{}
+	\pause
+	\begin{column}{.50\linewidth}
+		\centering
+		\textit{ "algebraic approach" to mechanics \dots}
+		\vspace{1em}
+		\begin{defblock}[Classical Observables]
+			Unital, associative, commutative algebra $C^\infty(M)$.
+		\end{defblock}
+		%
+		\vspace{1em}
+		\pause
+		\begin{defblock}[Hamiltonian vector fields]
+			$v_f \in \mathfrak{X}(M)$ such that:
+			$$\iota_{v_f} \omega = -df \quad \text{(exact)}$$ %$\in B^1(M)$
+			\small$v_f$ = \emph{Ham.v.f. pertaining to $f\in C^\infty(M)$}.
+		\end{defblock}
+		%
+		\begin{defblock}[Poisson Algebra of Observables]
+			$C^\infty(M)$ is a Poisson algebra with
+			$$\{f,g\} = \iota_{v_g} \iota_{v_f} \omega = \omega(v_f,v_g) ~.$$
+		\end{defblock}
+	\end{column}
+\end{columns}
+\end{frame}
+\note[itemize]{
+	\footnotesize
+
+	\item We work in the framework of multisymplectic geometry which is one of the possible generalizations of the well-established field of symplectic geometry.
+
+	\item To recall what symplectic geometry is let me assume a particular point of view: mechanics.
+	\\
+	Idea:"
+	Symplectic geometry is a branch of differential geometry studying symplectic manifolds; it originated as a formalization of the mathematical apparatus of classical mechanics and geometric optics."{\href{https://ncatlab.org/nlab/show/symplectic+geometry}{nlab}}
+
+	Namely, a sym. mfd. is the geometric structure encoding the phase space of conservative, ordinary, classical, mechanical systems.
+
+	\item $\theta$ = \emph{tautological 1-form}.
+		$\theta$ evaluated at $p\in T^*Q$ in the fibre of $q\in Q$ and contracted with $v$ coincides with the form $p$ evaluated at $q$ and contracted with the push forward of $v$.
+
+	\item We identify a special class of vector fields.
+		Out of them one can define a Lie bracket.
+
+	\item Poisson is a Lie algebra with the extra property of compatibility with the associative product (Leibniz rule)
+}
+
+\renewcommand{\insertframenumber}{12}
+% Source: 2021-CTU-interview.tex, item 5
+% Source: 2022-UniBo-interview.tex, item 3
+\begin{frame}[fragile]{Multisymplectic manifolds} %Fragile -->workaround tikzcd
+	\begin{defblock}[$n$-plectic manifold ~\emph{(Cantrijn, Ibort, De Le\'on)}]
+	\includestandalone[width=0.95\textwidth]{\InterviewRoot Pictures/figure-multisym}
+	\end{defblock}
+	%
+	\begin{defblock}[Non-degenerate $(n+1)$-form]
+		\begin{columns}
+			\begin{column}{.45\linewidth}
+				\centering{
+				The $\omega^\flat$ (flat) bundle map is injective.
+				}
+			\end{column}
+			\begin{column}{.5\linewidth}
+						\vspace{-.5em}
+				\[
+				\begin{tikzcd}[column sep= small,row sep=0ex,
+				/tikz/column 1/.append style={anchor=base east}]
+				    \omega^\flat \colon T M \ar[r]& \Lambda^n T^\ast M \\
+                           (x,u) \ar[r, mapsto]& (x,\iota_{u} \omega_x)
+				\end{tikzcd}
+				\]
+			\end{column}
+		\end{columns}
+	\end{defblock}
+	%
+	\pause
+	\begin{defblock}[Hamiltonian $(n-1)$-forms]
+		\begin{displaymath}
+			\Omega^{n-1}_{ham}(M,\omega) 	:=
+			\biggr\{ \sigma \in  \Omega^{n-1}(M) \; \biggr\vert \;
+				\exists \mathscr{v}_\sigma \in \mathfrak{X}(M) ~:~
+				\tikz[baseline,remember picture]{\node[rounded corners,
+                        fill=orange!10,draw=orange!30,anchor=base]
+                        (target) {$d \sigma = -\iota_{\mathscr{v}_\sigma} \omega$ };
+                }
+				~\biggr\}
+			\end{displaymath}
+	\end{defblock}
+	%
+	%
+	\pause
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=orange!10,draw=orange!30,anchor=base]
+                 (base) at ($(current page.east)-(2.25,1.8)$) [rotate=-0,text width=4cm,align=center] {\small\textcolor{red}{Hamilton-DeDonder-Weyl \\equation}};
+		}
+	\begin{tikzpicture}[overlay,remember picture]
+        \path[->] (base.west) edge[bend left,red](target.south west);
+    \end{tikzpicture}
+	\pause
+	\vfill
+	%
+	\begin{block}{Examples:}
+		\vspace{-.5em}
+		\setbeamercovered{transparent}
+		\begin{itemize}[<+->]
+			\item[$\bullet$] $n=1$ \qquad\qquad\qquad $\Rightarrow$\quad $\omega$ is a symplectic form
+			\item[$\bullet$]  $n=(dim(M)-1)$ \quad$\Rightarrow$\quad $\omega$ is a volume form
+			%Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
+			%\item[$\bullet$] Let $G$ a semisimple Lie group and $\langle\cdot,\cdot \rangle$  its killing form. Then $\langle [\cdot,\cdot],\cdot \rangle$ extends to a biinvariant multisymplectic form $\omega$.
+			\item[$\bullet$] Let $Q$ a smooth manifold, the multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.%
+			\quad
+			\textit{(cfr, \href{https://arxiv.org/abs/physics/9801019}{GIMMSY} construction for classical field theories)}
+		\end{itemize}
+	\end{block}
+
+%
+\end{frame}
+\note[itemize]{
+	\item Multisymplectic ($n$-plectic) geometry is a generalization of symplectic geometry where a closed, non degenerate $n+1$-form $(n\geq 1)$  takes the place of the symplectic 2-form
+
+	\item multisymplectic means \emph{going higher} in the degree of $\omega$
+
+	\item non degeneracy means $\iota_v\omega = 0 \Leftrightarrow v=0$.
+
+	\item examples
+		\begin{itemize}
+			\item[$\bullet$] 1-plectic $=$ symplectic
+			\item[$\bullet$] Any oriented $(n+1)$-dimensional manifold is $n$-plectic w.r.t. the volume form.
+			\item[$\bullet$] The multicotangent bundle $\Lambda^n T^\ast Q$ is naturally $n$-plectic.
+		\end{itemize}
+
+	\item We recognize the special class of forms, called Hamiltonian, determining the Hamiltonian vector fields.
+	Not every $n-1$ form admits an Hamiltonian vector field.
+	When it exists, non degeneracy guarantees unicity.
+
+	\item Observe also that, by degree reason, when $n$ is equal to $1$ or $dim(M)+1$ an injective flat map $\flat$ is also bijective.
+
+	\item It is important to stress that mechanical systems are not the only source instances of this class of of structures.
+				e.g. any semisimple Lie groups has associated a 2-plectic structure and any oriented $n+1$ dimensional manifold is naturally $n$-plectic.
+
+
+}
+
+\renewcommand{\insertframenumber}{14}
+% Source: 2023-UniTO-interview.tex, item 8
+% Source: 2025-UCSC-interview.tex, item 8
+% Source: 2025-UniMiB-interview.tex, item 5
+% Source: 2026-Sapienza-interview.tex, item 11
+% Source: 2022-UCSC-interview.tex, item 4
+% Source: 2023-Sapienza-interview.tex, item 5
+% Source: 2023-UniMiB-interview.tex, item 5
+\begin{frame}{Observables in \textbf{multisymplectic geometry}}
+	%
+	\begin{defblock}[Hamiltonian $(n-1)$-forms]
+		\begin{displaymath}
+			\Omega^{n-1}_{ham}(M,\omega) 	:=
+			\biggr\{ \sigma \in  \Omega^{n-1}(M) \; \biggr\vert \;
+				\exists \vHam_\sigma \in \mathfrak{X}(M) ~:~
+				\tikz[baseline,remember picture]{\node[rounded corners,
+                        fill=orange!5,draw=orange!30,anchor=base]
+                        (target) {$d \sigma = -\iota_{\vHam_\sigma} \omega$ };
+                }
+				~\biggr\}
+			\end{displaymath}
+	\end{defblock}
+	%
+	\onslide<2>{
+		\tikz[overlay,remember picture]
+		{
+			\node[rounded corners,
+                 fill=orange!5,draw=orange!30,anchor=base]
+                 (base) at ($(current page.north east)-(2,1)$) [rotate=-0,text width=3.5cm,align=center] {\footnotesize{\textcolor{red}{Hamilton-DeDonder-Weyl \\equation}}};
+		}
+		\begin{tikzpicture}[overlay,remember picture]
+                \path[->] (base.south east) edge[bend left,red](target.east);
+	    \end{tikzpicture}
+	}
+	%
+	\vspace{-1em}
+	\pause
+	\begin{columns}[T]
+		\setlength{\belowdisplayskip}{5pt}
+		\begin{column}{.50\linewidth}
+			%
+			\centering \it
+			$-$ symplectic case $-$
+			\onslide<3->{
+			\begin{thmblock}[Observables Poisson algebra]
+				$C^\infty(M,\omega)$ endowed with
+				\vspace{-.5em}
+				\begin{displaymath}
+					\lbrace \sigma_1, \sigma_2 \rbrace =
+					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega
+					~= \mathcal{L}_{\vHam_1} \sigma_2
+				\end{displaymath}
+				forms a Poisson algebra.
+			\end{thmblock}
+			}
+			%
+			\onslide<4->{
+			\vspace{1em}
+			\begin{itemize}
+				\item[\cmark] Skew-symmetric;
+				\item[\cmark] multiplication of observables;
+				\item[\cmark] Leibniz Rule;
+				\item[\cmark] Jacobi equation;
+			\end{itemize}
+			}
+		\end{column}
+		%
+		\onslide<1->{\vrule{}}
+		%
+		\begin{column}{.50\linewidth}
+			\centering \it
+			$-$ $n$-plectic case $-$
+			\onslide<5->{
+			\begin{thmblock}[Observables $L_\infty$-algebra]
+				$\Omega^{n-1}_{ham}(M,\omega)$ endowed with
+				\vspace{-.5em}
+				\begin{displaymath}
+					\lbrace \sigma_1, \sigma_2 \rbrace =
+					~ - \iota_{\vHam_1}\iota_{\vHam_2} \omega
+				\end{displaymath}
+				can be extended to a \\ $L_\infty-algebra$.
+			\end{thmblock}
+			}
+			%
+			\onslide<6->{
+			\begin{itemize}
+				\item[\cmark] Skew-symmetric;
+				\item[\xmark] multiplication of observables;
+				\item[\xmark] Jacobi equation;
+				%\\ \hspace*{4.25em} full-fledged Jacobi equation;
+				\item[\smark] Jacobi equation \emph{up to homotopies}.
+			\end{itemize}
+			}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\renewcommand{\insertframenumber}{19}
+% Source: supplementary-frames.tex, item 5
+\begin{frame}{Geometry of symmetries}\label{frame:geometrysymmetries}
+	Basic mechanical structures are encoded in geometry. but there is another complementary geometrical property that's natural in physics: symmetry!
+	\begin{alertblock}{Upshot}
+		Continous symmetries are described by actions of a Lie group on $M$.
+	\end{alertblock}
+	\begin{block}{Noether}
+		Presence of symmetries $\quad \Rightarrow \quad$ existence of conserved quantities.
+	\end{block}
+	\begin{block}{Key concept:}
+		Noether current are encoded in a \emph{moment map}  $\mu :M \rightarrow \mathfrak{g}^*$ (the dual of the comoment map $f$.
+	\end{block}
+  \begin{columns}[T]
+       \begin{column}{.6\textwidth}
+			\begin{block}{Symplectic reduction:}
+			\begin{itemize}
+				\item System dynamics should be restricted to level set of conserved observables in order to efficiently store dynamical properties.
+				\item Under certain assumptions, $\mu^{-1}( 0 )/G$ is a symplectic manifold with an "induced" symplectic structure.
+			\end{itemize}
+			\end{block}
+    \end{column}
+    \begin{column}{.4\textwidth}
+			\includegraphics[width=\textwidth]{Pictures/Reduction}
+      \end{column}
+	\end{columns}
+\end{frame}
+
+\renewcommand{\insertframenumber}{20}
+% Source: 2023-UniTO-interview.tex, item 9
+% Source: 2025-UCSC-interview.tex, item 9
+% Source: 2025-UniMiB-interview.tex, item 6
+% Source: 2026-Sapienza-interview.tex, item 12
+% Source: 2022-UCSC-interview.tex, item 5
+% Source: 2023-Sapienza-interview.tex, item 6
+% Source: 2023-UniMiB-interview.tex, item 6
+\begin{frame}[t]{Symmetries in \textbf{multisymplectic geometry}}\label{frame:HCMMandConserved}
+	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  preserving the $n$-plectic form $\omega$,
+	\vfill
+
+	\vspace{-1em}
+	\begin{columns}[T]
+		\setlength{\belowdisplayskip}{5pt}
+		\begin{column}{.50\linewidth}
+			%
+			\centering \it
+			\onslide<2->{
+				$-$ symplectic case $-$
+				\begin{defblock}[Comoment map pertaining to $v$]
+					Lie algebra morphism
+					$$ f: \mathfrak{g} \to C^\infty(M) $$
+					such that
+					$$ d~f (x) = -\iota_{v_x} \omega \qquad \forall x \in \mathfrak{g}~.$$
+				\end{defblock}
+			}
+		\end{column}
+		%
+		\onslide<2->{\vrule{}}
+		%
+		\begin{column}{.50\linewidth}
+			\centering \it
+			\onslide<3->{
+				$-$ $n$-plectic case $-$
+				\begin{defblock}[Homotopy comoment map \tiny (HCMM)]
+					$L_\infty$-morphism
+					$$ (f_k) : \mathfrak{g} \to L_\infty (M,\omega)$$
+					such that
+					$$ d~f_1(x) = -\iota_{v_x} \omega \qquad \forall x \in \mathfrak{g}~.$$
+				\end{defblock}
+			}
+		\end{column}
+	\end{columns}
+	%
+	\pause
+	\vfill
+	\centering
+	\onslide<4->{\textbf{-- Conserved quantities --}}
+	%
+	\vspace{-.5em}
+	\begin{columns}[T]
+		\setlength{\belowdisplayskip}{5pt}
+		\begin{column}{.50\linewidth}
+			%
+			\centering \it
+			\onslide<4->{
+			\begin{propblock}[Noether Theorem]
+				\small Fixed $H\in C^\infty_{\text{Ham}}(M)$ ($\mathfrak{g}$-invariant) ,
+				$$\mathcal{L}_{v_H} f(x) = 0 \qquad \forall x \in \mathfrak{g}$$
+			\end{propblock}
+			}
+		\end{column}
+		%
+		\onslide<5->{\vrule{}}
+		%
+		\begin{column}{.50\linewidth}
+			\centering \it
+			\onslide<5->{
+			\begin{propblock}[RWZ16 Theorem]
+				\small Fixed $H\in \Omega^{n-1}_{\text{Ham}}(M)$ ($\mathfrak{g}$-invariant),
+				$$\mathcal{L}_{v_H} f_k(p) \in B^k(M) \qquad \forall p \in Z_k(\mathfrak{g})$$
+			\end{propblock}
+			}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\renewcommand{\insertframenumber}{23}
+% Source: 2021-CTU-interview.tex, item 7
+% Source: 2022-UniBo-interview.tex, item 5
+\begin{frame}[fragile]{Homotopy comomentum maps}
+	Consider a Lie algebra action $v:\mathfrak{g} \to \mathfrak{X}(M)$  \underline{preserving the $n$-plectic form $\omega$}.
+	\vfill
+	\begin{defblock}[Homotopy comomentum map \emph{(Callies, Fregier, Rogers, Zambon)}]
+		\ifHandout
+			\begin{adjustbox}{max totalsize={\linewidth}{.25\paperheight},center}%
+				\begin{minipage}{\linewidth}%
+					\includestandalone[mode=tex]{\InterviewRoot Pictures/figure-lifting}%
+				\end{minipage}%
+			\end{adjustbox}
+		\else
+			\ToninusLiftingDiagram
+		\fi
+	\end{defblock}
+	\vfill
+	\onslide<4->{
+	\begin{lemblock}[HCMM unfolded  \cite{Callies2016}]
+			%
+			HCMM is a sequence of (graded-skew) multilinear maps:
+			\begin{displaymath}
+				(f)  = \big\lbrace f_k: \; \Lambda^k{\mathfrak g} \to L^{1-k} \subseteq \Omega^{n-k}(M)
+				~\big\vert~ 0\leq k \leq n+1  \big\rbrace
+			\end{displaymath}
+			\emph{fulfilling:}%\emph{such that:}
+			\begin{itemize}
+				\item<5-> $f_0 = 0 $, $f_{n+1} = 0$
+				\item<6-> $d f_k (p) = f_{k-1} (\partial p)  - (-1)^{\frac{k(k+1)}{2}} \iota(v_p) \omega
+				\qquad\scriptstyle \forall p \in \Lambda^k(\mathfrak{g}),\; \forall k=1,\dots n+1$
+			\end{itemize}
+		\end{lemblock}
+	}
+
+\end{frame}
+\note[itemize]{
+	\item  An infinitesimal symmetry is a lie algebra morphism such that $\mathcal{L}_{v_x} \omega = 0 ~ \forall x \in \mathfrak{g}$.
+	\\ (It is also call an infinitesimal multisymplectic action and $v_x$ is the infinitesimal generator of the action, corresponding to $x \in \mathfrak g$.)
+	\item Essentially, admitting a comoment maps mean that $v$ acts via Hamiltonian vector fields.
+	\item In mechanical terms, a moment map is a tool associated with a Hamiltonian action of a Lie group on a symplectic manifold, used to construct conserved quantities for the action.(see \ref{frame:HCMMandConserved} in appendix.
+}
+
+\renewcommand{\insertframenumber}{26}
+% Source: 2026-Sapienza-interview.tex, item 30
+\begin{frame}{1. Motivation: fields, symmetries, observables}
+\begin{columns}[T]
+  \begin{column}{0.57\textwidth}
+    \small
+    Classical field theory on curved spacetimes still lacks a framework that is simultaneously:
+    \begin{itemize}
+      \item \textbf{covariant}: no preferred time slicing;
+      \item \textbf{geometric}: close to symplectic mechanics;
+      \item \textbf{homotopical}: compatible with $L_\infty$-observables;
+      \item \textbf{local}: able to treat gauge and spacetime symmetries together.
+    \end{itemize}
+    \vspace{0.3em}
+    \textbf{MultiPlexus:} use $k$-plectic geometry, groupoids, homotopy momentum maps and reduction to close this gap.
+  \end{column}
+  \begin{column}{0.40\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{motivation-funnel}
+  \end{column}
+\end{columns}
+\takehome{One geometric language for fields, symmetries and observables.}
+\end{frame}
+\note{
+Timing: 60 seconds.
+Open with the problem, not with definitions. In ordinary mechanics, geometry is very efficient: symplectic forms encode dynamics, observables and symmetries. For fields, especially on curved spacetimes, the analogous picture is fragmented. Stress that the project is not just abstract generalization: it tries to make covariance, observables and conservation laws part of one structure. Mention that the key words are multisymplectic geometry, groupoids and homotopy momentum maps, but keep them as signposts.
+}
+
+\endgroup
+
+\begin{frame}{How I used AI to prepare this talk}
+  \drafttext
+  \begin{itemize}\setlength{\itemsep}{.3em}
+    \item \textbf{Outline.} I supplied the five sections, research
+    topics and collaborations.
+    \vfill
+    \item \textbf{Drafting.} Codex adapted my earlier slides and
+    speaker notes, checked sources and suggested a teaching exercise.
+    \vfill
+    \item \textbf{Examples.} Codex proposed the numerical check and drew
+    the Borromean diagram in the backup slides.
+    \vfill
+    \item \textbf{Production.} ChatGPT generated the MultiPlexus
+    cover and the MultiPlexus illustration in the appendix. Codex
+    prepared the LaTeX and this disclosure.
+  \end{itemize}
+  \vfill
+  \href{https://github.com/MasterToninus/Slides_PostDoc-Interview/blob/main/docs/AI/FULL_AI_DISCLOSURE.md}{\small AI-use record and sources}
+\end{frame}
+
+\else % Q&A slides only
+
+\begin{frame}{What can we lose by looking at pairs?}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.43\textwidth}
+      \centering
+      % Cyclic crossing order: teal over orange, orange over purple, purple over teal.
+      \begin{tikzpicture}[scale=.90,line width=2.7pt]
+        \definecolor{sea}{HTML}{007969}
+        \definecolor{rust}{HTML}{CB5617}
+        \definecolor{iris}{HTML}{634DAB}
+        \draw[sea] (-.97,0) circle (1.46);
+        \draw[white,line width=6pt] (.97,0) circle (1.46);
+        \draw[rust] (.97,0) circle (1.46);
+        \draw[white,line width=6pt] (0,1.68) circle (1.46);
+        \draw[iris] (0,1.68) circle (1.46);
+        \foreach \a in {-48,48}{
+          \draw[white,line width=6pt] (-.97,0) ++({\a-10}:1.46) arc ({\a-10}:{\a+10}:1.46);
+          \draw[sea] (-.97,0) ++({\a-12}:1.46) arc ({\a-12}:{\a+12}:1.46);}
+        \foreach \a in {72,168}{
+          \draw[white,line width=6pt] (.97,0) ++({\a-10}:1.46) arc ({\a-10}:{\a+10}:1.46);
+          \draw[rust] (.97,0) ++({\a-12}:1.46) arc ({\a-12}:{\a+12}:1.46);}
+      \end{tikzpicture}\par
+      \small Borromean rings
+    \end{column}
+    \begin{column}{.54\textwidth}
+      \drafttext Remove any ring. The other two separate.
+      \[
+        \mathrm{lk}_{12}=\mathrm{lk}_{23}=\mathrm{lk}_{31}=0 .
+      \]
+      All three together are linked. The Milnor triple invariant detects it:
+      \[
+         |\bar\mu_{123}|=1 .
+      \]
+      \hfill\paperlink{0901.1612}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{block}{A question for Hamiltonian systems}
+    \drafttext When we simplify a model, which operations on observables survive?
+  \end{block}
+  \note{\drafttext I studied physics here at Bicocca. My path to geometry
+  started from questions about what a physical description retains.
+  Cover any one of these rings. In the remaining pair one strand always
+  passes above the other, so they can be separated. All three pairwise
+  linking numbers give the same answer as for three unlinked circles.
+  The triple invariant distinguishes the two configurations.
+  This motivates looking beyond binary data. I am not identifying
+  Milnor's invariant with a ternary bracket. My question concerns the
+  operations retained when we reduce a Hamiltonian model.}
+\end{frame}
+
+\begin{frame}{Three spaces keep track of the constraint}
+  \drafttext In the translation example, $N=\{p_2=0\}$.
+  \vfill
+  \begin{center}
+  \renewcommand{\arraystretch}{1.7}
+  \begin{tabular}{@{}lll@{}}
+    \toprule
+    & Functions on $T^*\mathbb R^2$ & Example\\
+    \midrule
+    $A_{\rm T}$ & All functions & $q_2$\\
+    $A_{\rm N}$ & Invariant along the orbits on $N$ & $q_1$\\
+    $A_0$ & Vanishing on $N$ & $p_2$\\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  \vfill
+  \begin{upshotblocktitle}[First restrict, then divide]
+    \drafttext $A_0\subseteq A_{\rm N}\subseteq A_{\rm T}$ and
+    $\{A_{\rm N},A_0\}\subseteq A_0$.
+    The reduced Poisson algebra is $A_{\rm N}/A_0$.
+  \end{upshotblocktitle}
+  \note{\drafttext Think of the middle space as a filter. We keep functions
+  whose restriction to the constraint does not change along an orbit.
+  If $f$ passes this test then $\{f,p_2\}$ vanishes on the constraint.
+  Every vanishing function here is a multiple of $p_2$, so the Leibniz
+  rule gives the ideal condition. The Jacobi identity gives closure of
+  the normalizer. We can now compute a bracket without specifying how
+  the functions were extended away from the constraint. Can the same
+  three spaces control all higher brackets at once?}
+\end{frame}
+
+\begin{frame}{Reduction of higher observables}
+  \JournalWork{L.~Ryvkin}{2506.00234}
+  \begin{block}{Input}
+    \drafttext A constraint Gerstenhaber algebra $G$, a constraint
+    BV-module $(V,d)$ over $G$, and a closed element
+    $\omega\in V_{\rm N}^{k+1}$.
+  \end{block}
+  \vfill
+  \begin{thmblock}[Reduction of observables (C, Lemma 4.5)]
+    \drafttext The observables $H=\mathrm{Ham}(V,\omega)$ form a
+    constraint $L_\infty$-algebra. In particular, every bracket descends:
+    \[
+      \bar\ell_j([a_1],\ldots,[a_j])
+         =[\ell_j(a_1,\ldots,a_j)]\quad\text{on }H_{\rm N}/H_0 .
+    \]
+  \end{thmblock}
+  \vfill
+  \drafttext This algebraic construction does not require a smooth orbit space.
+  \note{\drafttext In the geometric model think of multivector fields for
+  $G$, differential forms for $V$, and contraction for the action.
+  The adjective constraint says that these objects come with triples
+  like the ones we just saw and compatible operations. In degree zero
+  we retain the form together with its Hamiltonian generator. In lower
+  degrees we keep the corresponding pieces of the complex of forms.
+  With L.~Ryvkin we proved that the resulting operations respect
+  the triples. This gives one criterion for the entire family of brackets.
+  It does not assert that every observable on a geometric quotient lifts.
+  Our earlier work with C.~Blacker compared those two constructions.}
+\end{frame}
+
+\begin{frame}{Where the proof uses the geometry}
+  \drafttext If $a_1$ is replaced by $a_1+b$ with $b\in H_0$,
+  multilinearity leaves one term to control:
+  \[
+     \ell_j(b,a_2,\ldots,a_j)\ \stackrel{?}{\in}\ H_0,
+     \qquad a_i\in H_{\rm N}.
+  \]
+  \vfill
+  \begin{block}{For $j\geq 3$, on Hamiltonian pairs}
+    \drafttext Up to sign, the bracket contracts the cocycle:
+    \[
+       \iota_{X_j}\cdots\iota_{X_2}\iota_{X_b}\omega .
+    \]
+    The first contraction lands in $V_0$. Each remaining admissible
+    contraction keeps it there.
+  \end{block}
+  \vfill
+  \drafttext The binary bracket also uses the Lie bracket of generators.
+  \note{\drafttext Multilinearity only reduces the problem to one changed
+  input. It cannot prove the inclusion. First we need closure on the
+  middle space. This follows because projecting a Hamiltonian pair to
+  its generator and contracting an admissible element are compatible
+  with the constraints. Now take a trivial pair. Its generator is
+  trivial in the constraint triple, so contracting the chosen admissible
+  cocycle gives a trivial element. Repeated contractions preserve that
+  property. The binary operation has a second component involving the
+  Lie bracket, and the unary operation uses compatibility of the
+  differential. Finally the higher Jacobi identities pass to classes.
+  That is why the construction works for the whole algebra.}
+\end{frame}
+
+\begin{frame}{Why is the comparison map injective?}
+  \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
+  \medskip
+  \drafttext Under the hypotheses of Theorem 3.40, write
+  $P\xleftarrow{\ j\ }N\xrightarrow{\ \pi\ }N/G$.
+  \vfill
+  \begin{block}{Restrict and descend}
+    \drafttext A reducible pair $(X,\alpha)$ gives $(X_N,\alpha_N)$ with
+    \[
+      \pi^*\alpha_N=j^*\alpha,\qquad
+      d\pi\circ X|_N=X_N\circ\pi,\qquad
+      \pi^*\omega_N=j^*\omega .
+    \]
+    Hence $\pi^*(d\alpha_N+\iota_{X_N}\omega_N)=0$.
+    Pullback by the surjective submersion $\pi$ is injective.
+  \end{block}
+  \vfill
+  \begin{propblock}[The kernel]
+    \drafttext The pair maps to zero precisely when $X|_N$ is vertical
+    and $j^*\alpha=0$. Dividing by the kernel gives an injection.
+  \end{propblock}
+  \note{\drafttext Repeated contractions commute with pullback for
+  related vector fields. This is the proof mechanism for strictness.
+  In lower degrees the kernel condition is simply vanishing pullback.}
+\end{frame}
+
+\begin{frame}{A homotopy comomentum map in dimension three}
+  \JournalWork{M.~Spera}{1805.01696}
+  \medskip
+  \drafttext Take the volume form $\nu$ on $\mathbb R^3$ and the
+  Lie algebra $\mathfrak g$ of fluid symmetries in our construction.
+  \vfill
+  \begin{block}{Two components}
+    \drafttext
+    \[
+      \begin{aligned}
+        f_1:\mathfrak g&\longrightarrow\Omega^1(\mathbb R^3),
+          & d f_1(v)&=-\iota_v\nu,\\
+        f_2:\textstyle\bigwedge^2\mathfrak g&\longrightarrow C^\infty(\mathbb R^3),
+          & -d f_2(v,w)&=\{f_1(v),f_1(w)\}-f_1([v,w]).
+      \end{aligned}
+    \]
+  \end{block}
+  \drafttext The second component also satisfies a coherence identity
+  on triples. Its differential alone does not determine it.
+  \vfill
+  \begin{upshotblocktitle}[Why closed curves matter]
+    \drafttext For an open path $\gamma$, the correction survives as
+    $f_2(v,w)(\gamma(0))-f_2(v,w)(\gamma(1))$.
+  \end{upshotblocktitle}
+  \note{\drafttext This is the two-term case of the homotopy comomentum
+  map in the Corpus. See Theorem 2.1 and equation (2.11).}
+\end{frame}
+
+\begin{frame}{Local fields, solutions and initial data}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.36\textwidth}
+      \centering\includegraphics[width=.98\linewidth]{Covariant.png}
+    \end{column}
+    \begin{column}{.60\textwidth}
+      \drafttext
+      \textbf{Local.} A first jet records the field and its derivatives at one event.
+      \medskip
+
+      \textbf{Global.} A solution satisfies the Euler--Lagrange equations on spacetime.
+      \medskip
+
+      \textbf{Initial data.} For Klein--Gordon on a globally hyperbolic
+      spacetime one can identify solutions with their Cauchy data.
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{upshotblocktitle}[From currents to observables]
+    \drafttext A local current $j$ gives $F_\Sigma(\phi)=\int_\Sigma(j^1\phi)^*j$
+    when the integral exists. Conservation requires control of boundary flux.
+  \end{upshotblocktitle}
+  \note{\drafttext The Corpus sketch distinguishes the jet bundle from
+  the space of sections. Compare homologous slices by Stokes. Without
+  a Cauchy surface, restricting a solution need not give a bijection.}
+\end{frame}
+
+\begin{frame}{At Bicocca: from local currents to charges}
+  \drafttext For a scalar field on a globally hyperbolic spacetime,
+  start with compact Cauchy surfaces $\Sigma$ without boundary.
+  \vfill
+  \begin{block}{A. Compare observable algebras}
+    \drafttext
+    \[
+      j\longmapsto Q_j[\phi]=\int_\Sigma j[\phi],
+      \qquad Q_{j+dB}=Q_j .
+    \]
+    When does integration intertwine the local bracket and the
+    Poisson bracket on solutions?
+  \end{block}
+  \vfill
+  \begin{block}{B. Test the map on spacetime symmetries}
+    \drafttext For a Killing field $\xi$, compare the Noether current
+    with the stress-energy current $J^\mu_\xi=T^{\mu\nu}\xi_\nu$.
+  \end{block}
+  \note{\drafttext In the fluid example we integrated a one-form on a
+  closed curve. Now the integration domain is a Cauchy surface. Exact
+  currents are invisible under the assumptions on the slide. The open
+  questions are the full kernel and compatibility of brackets. I would
+  start with the scalar theory, where the Peierls bracket provides
+  a comparison on suitable functionals, then introduce linear gauge
+  fields. For stress-energy, the distinction between an exact correction
+  and a term that vanishes on solutions matters in a region with boundary.
+  Local changes of frame motivate the groupoid approach on curved backgrounds.}
+\end{frame}
+
+\begin{frame}{What should a discrete reduction preserve?}
+  \begin{remblock}[First check: the boundary stencil]
+    \drafttext At the reflection point $x=0$, both routes give
+    \[
+      (A_hu)_0=2(u_1-u_0)/h^2-m^2u_0 .
+    \]
+  \end{remblock}
+  \vfill
+  \begin{outlookblock}[Next check: the symplectic form]
+    \proposaltext Compare the periodic pairing on even data with
+    twice the half-grid pairing, using half weights at the endpoints.
+  \end{outlookblock}
+  \vfill
+  \drafttext\textbf{The goal at Bicocca:} identify which observables,
+  brackets and conservation laws survive each step of a field model.
+  \note{\drafttext If the operator test fails, I would check the endpoint
+  stencil before interpreting the discrepancy geometrically. Agreement
+  would only test the equations. Every interior point has two preimages
+  on the circle, whereas each endpoint has one. This explains the
+  normalization of the symplectic pairing. A later test would include
+  the time integrator and a discrete conservation law. The goal is to
+  say precisely which structure has been retained. Thank you.}
+\end{frame}
+
+\fi
+\end{document}
