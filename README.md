@@ -54,6 +54,10 @@ The Corpus, the annual base and all [Post-AI](Archive-Interview/Post-AI/) interv
 
 All bibliography databases stay at the root. The [Pre-AI folder](Archive-Interview/Pre-AI/) alone contains `interview-archive.sty`, `beamerthemetoninus-legacy.sty` and `custom-style-legacy.sty` beside the historical sources. The [supplementary frames](Archive-Interview/Pre-AI/supplementary-frames.tex) are also represented in the Corpus.
 
+## Repository history
+
+On 14 December 2026, ChatGPT squashed the repository's entire Git history up to that point into [a single commit](https://github.com/MasterToninus/Slides_PostDoc-Interview/commit/d10c71121a0984d9c05611256bdb019276872c6d). All files from the 19:19 CET snapshot were preserved. The shorter history has little practical impact because this working archive of interview slides was never intended for publication.
+
 ## License
 
 [GNU General Public License, version 3](LICENSE).
