@@ -4,39 +4,37 @@ La tabella determina l'ordine della [base generica](../2026-15mins-interview.tex
 
 | ID del blocco | Tempo | Contenuto e obiettivo |
 | --- | ---: | --- |
-| Profile | | **Profile** |
+| Profile | | **Academic trajectory** |
 | Path | 1:00 | Fisica, dottorato in matematica, postdoc e progetto personale MultiSymORI. |
-| Context | | **Research context** |
-| Fields | 0:35 | **Mathematics inspired by classical field theory.** Dal pendolo ai campi classici. Quale geometria sostituisce il fibrato cotangente? |
-| States | 0:45 | **States and multisymplectic geometry.** Distinguere dati di Cauchy e variabili locali. Forma canonica sullo spazio delle multifasi esteso. |
-| Forms | 0:50 | **Observables and $L_\infty$-algebras.** Forme hamiltoniane, jacobiatore esatto e parentesi ternaria nell'esempio di volume. |
-| Questions | 0:40 | **Conservation, reduction and quantization.** Momento conservato, confronto fra due riduzioni, compatibilità con la prequantizzazione come domanda aperta. |
-| Results | | **Key results** |
-| Courant | 1:15 | Con M. Zambon, immersione delle osservabili. Con D. Fiorenza, morfismo fra algebre di Courant tramite fibre omotopiche. |
-| Constraint | 0:45 | Il vincolo $p_2=0$ e le traslazioni in $q_2$ mostrano perché occorre restringere le osservabili. |
-| Reduction | 1:25 | C. Blacker, A. M. Miti e L. Ryvkin, teorema 3.40. Spiegare la discesa delle forme basiche e perché si ottiene un'inclusione. |
-| Fluids | 1:05 | Con M. Spera. Integrare la correzione esatta su un nodo chiuso. Linking nelle note e nella riserva di Milano. |
-| Outlook | | **What next?** |
-| Currents | 0:55 | Con F. Zanello. Confrontare correnti e cariche del tensore energia-impulso, esplicitando il termine al bordo. |
-| Groupoids | 0:45 | Con A. Frabetti, S. Amiel e M. D'Agostino. Bisezioni, trasformazioni di osservatori e compatibilità con i jet di sezioni. |
-| Dirac | 0:45 | Con D. Fiorenza e A. Basu. Dal grafico di una forma chiusa alla scelta del generatore in una struttura di Dirac superiore. |
-| Host | | **Why [host]?** |
-| Fit | 2:15 | Domanda comune, competenze complementari, proposta didattica e primo calcolo nelle due selezioni. |
+| Context | | **Research Context** |
+| Fields | 0:35 | Dal pendolo ai campi classici attraverso stati, osservabili e simmetrie. |
+| Forms | 0:30 | Forma multisimplettica, forme hamiltoniane e parentesi superiori. |
+| Questions | 0:40 | Mappa di comomento omotopica, riduzione e quantizzazione. |
+| Results | | **Selected research contributions** |
+| Reduction | 2:00 | Algebra ridotta, immersione nel caso regolare e triple di vincoli. |
+| Courant | 1:45 | Dalla prequantizzazione alle algebre di Courant superiori e alle fibre omotopiche. |
+| Fluids | 1:30 | Filamenti vorticosi e trasgressione della mappa di comomento allo spazio dei nodi. |
+| Outlook | | **Current research directions** |
+| Currents | 0:55 | Con F. Zanello. Jet infiniti, teorie gauge-natural e tensore energia-impulso. |
+| Groupoids | 0:45 | Con A. Frabetti, S. Amiel e M. D’Agostino. Dai gruppi di Poincaré e Spin ai gruppoidi. |
+| Dirac | 0:45 | Con D. Fiorenza e A. Basu. Coppie hamiltoniane, fibra omotopica e problema del twist. |
+| Host | | **Research perspectives** |
+| Fit | 2:15 | Due possibili collaborazioni da adattare alla sede. Gli esempi iniziali riguardano integrabilità e fluidodinamica topologica. |
 
-**Tempi di prova** La base generica prevede 13 minuti di contenuto. Per Bicocca la stima è di 12:40. Restano 2:20 per apertura, transizioni e chiusura. La sintesi sui dati di Cauchy, i momenti locali e le osservabili apre l'appendice, seguita dalle sette slide del Corpus per le domande. A Napoli la durata non è indicata.
+**Tempi di prova** La base segue la presentazione Bicocca approvata il 15 dicembre 2026. La stima di 12:40 lascia 2:20 per apertura, transizioni e chiusura. Verificare la durata a voce. A Napoli la durata non è indicata.
 
 ## Varianti e anteprima
 
-I titoli delle due presentazioni sono **Academic trajectory**, **Research Context**, **Selected research contributions**, **Current research directions** e **Research perspectives at Milano-Bicocca** oppure **Research perspectives at Federico II**. Gli identificatori della tabella si riferiscono alla base generica.
+Le prime quattro sezioni sono comuni. La quinta si adatta alla sede. Nella base generica, modifica `\date`, `\interviewlocation` e, se necessario, `\HostName`, `\HostContactA` e `\HostContactB`. Lasciando vuoti gli ultimi tre campi, la versione generica non indica interlocutori. Personalizza i due blocchi e le note di `\TalkFit` in base alle ricerche della sede.
 
 | Versione | Divisori numerati | Risultati | Sede | Appendix | Disclosure |
 | --- | --- | --- | --- | --- | --- |
-| Bicocca, 49 pagine | 2, 4, 8, 12, 16 | 9-11 | 17-18 | 19, sintesi a p. 20, sette frame del Corpus con overlay 21-48 | 49 |
+| Generica e Bicocca, 48 pagine | 2, 4, 8, 12, 16 | 9-11 | 17 | 18, sintesi a p. 19, sette frame del Corpus con overlay 20-47 | 48 |
 | Napoli, 22 pagine | 2, 4, 9, 14, 18 | 10-13 | 19-20 | 21 | 22 |
 
-Per Bicocca, i 5:15 della sezione 3 sono distribuiti su tre slide. La slide 6 (2:00) confronta riduzione geometrica e triple di vincoli, la 7 (1:45) parte dalla prequantizzazione per motivare i due risultati sugli algebroidi di Courant superiori e la 8 (1:30) presenta i nodi come filamenti vorticosi. La [scheda di Bicocca](selection-guidelines/2026-Bicocca.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
+Per Bicocca, i 5:15 della sezione 3 sono distribuiti su tre slide. La slide 6 (2:00) confronta riduzione geometrica e triple di vincoli, la 7 (1:45) parte dalla prequantizzazione per motivare i due risultati sugli algebroidi di Courant superiori e la 8 (1:30) presenta i nodi come filamenti vorticosi. La [scheda di Bicocca](selection-guidelines/2026-Bicocca-info.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
 
-- **[Milano-Bicocca](selection-guidelines/2026-Bicocca.md)**. Riduzione di fasci di Poisson, allacciamento triplo dei vortici, tempi di primo passaggio e confronto fra discretizzazione e restrizione a campi pari. Il risultato con L. Ryvkin compare nella parte principale. La riserva separata contiene la formulazione completa, gli anelli borromei e il controllo dello stencil.
+- **[Milano-Bicocca](selection-guidelines/2026-Bicocca-info.md)**. Presentazione approvata. Nella slide 12 compaiono Falqui e Lorenzoni per la geometria di Poisson e Ricca per la fluidodinamica topologica. Cristadoro resta nelle note orali.
 - **[Napoli Federico II](selection-guidelines/2026-Napoli.md)**. Palatini, esercitazione su Stokes e calcolo di bordo per Maxwell. In riserva il confronto fra Peierls e dati di Cauchy per Klein-Gordon. Per un colloquio senza presentazione usare le pp. 11-12 e 19-20 come traccia orale.
 
 Per riordinare una delle due presentazioni, sposta il blocco da `\begin{frame}` a `\end{frame}` insieme al commento sulla fonte. Le note sono già nel frame. Per spostare una sezione, includi `\section{...}` e i frame che la seguono. Dopo `\else % Q&A slides only` trovi le slide di riserva, nove per Bicocca e quattro per Napoli.
@@ -55,17 +53,19 @@ pdflatex -output-directory=build "-jobname=$nome-extras" "\def\InterviewExtras{}
 
 ## Riserva per le domande
 
-Le quattro slide seguenti riguardano la base generica. Le riserve specifiche sono separate dal PDF principale. Per inserire un blocco nella tabella controlla che la macro esista nei sorgenti da compilare e ridistribuisci i minuti.
+La base generica comprende le nove slide di riserva di Bicocca, adattate per l’uso in altre sedi. Si compilano a parte. Restano disponibili, fuori dalla scaletta, i blocchi della versione precedente `States` per i dati di Cauchy, `Constraint` per il vincolo sul momento e i quattro esempi seguenti. Per usarli, inserisci l’ID nella tabella e ridistribuisci i minuti.
 
 - `Covariant` distingue jet, soluzioni e dati di Cauchy. Riprende la figura di *Open questions on covariant observables*.
 - `Comomentum` sviluppa l’esempio con M. Spera e confronta curva chiusa e cammino aperto ([teorema 2.1, eq. 2.11](https://arxiv.org/pdf/1805.01696#page=8)).
 - `Descent` esplicita proiettabilità, forme basiche e nucleo della mappa di riduzione ([teorema 3.40](https://arxiv.org/pdf/2206.03137#page=21)).
 - `Linking` usa il disegno del link di Hopf per introdurre il confronto con gli anelli borromei.
 
-Per ottenere solo la riserva dalla root, con la cartella `build` presente, esegui due volte il comando seguente.
+Per compilare presentazione, note e riserva dalla root, con la cartella `build` presente, esegui due volte ciascun comando.
 
 ```powershell
-pdflatex -output-directory=build -jobname=interview-extras '\def\InterviewExtras{}\input{2026-15mins-interview.tex}'
+pdflatex -output-directory=build 2026-15mins-interview.tex
+pdflatex -output-directory=build -jobname=2026-15mins-interview-notes '\def\InterviewNotes{}\input{2026-15mins-interview.tex}'
+pdflatex -output-directory=build -jobname=2026-15mins-interview-extras '\def\InterviewExtras{}\input{2026-15mins-interview.tex}'
 ```
 
 Per Courant, il quadro storico del Corpus è aggiornato con [A. M. Miti e M. Zambon, teorema 4.20](https://arxiv.org/pdf/2209.05836#page=22) e [D. Fiorenza e A. M. Miti, teoremi A e B](https://arxiv.org/pdf/2602.14702#page=2). Il testo esteso si trova nelle note. I tre progetti di ricerca restano lavori in corso.
@@ -76,6 +76,6 @@ Per Courant, il quadro storico del Corpus è aggiornato con [A. M. Miti e M. Zam
 - Per sospendere una slide, anteponi `%` alla riga. Per ripristinarla, togli il prefisso. Dopo ogni modifica ricontrolla i tempi. La durata e la descrizione sono annotazioni editoriali.
 - La prima colonna contiene un identificatore di sole lettere. Per esempio `Reduction` richiama `\TalkReduction` nel sorgente. Per aggiungere una slide definisci una nuova macro con prefisso `Talk` e inserisci la sua riga. Le formule, i titoli proiettati e le note si modificano nel TeX.
 - Per una selezione specifica, copia i frame in ordine nel file d'archivio, con le note al loro interno. Aggiorna sede, data, luogo, contributo personale, obiettivi comuni e disclosure. Controlla bando, convocazione e tempo disponibile.
-- Il rosso segnala formulazioni proposte dall'AI, l'arancione ipotesi o campi da personalizzare. La modalità di revisione è attiva nella base. Disattivala nella copia destinata alla presentazione dopo la revisione dell'autore.
+- Il rosso segnala formulazioni proposte dall'AI, l'arancione ipotesi o campi da personalizzare. La modalità di revisione è attiva nella base per le nuove formulazioni. Il testo già approvato resta in nero. Disattivala nella copia destinata alla presentazione dopo la revisione dell'autore.
 
 [Linee guida](guidelines/README.md) · [Schede delle selezioni](selection-guidelines/README.md) · [Corpus e stile](../Corpus-interview.tex)

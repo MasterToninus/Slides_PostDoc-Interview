@@ -8,6 +8,10 @@
   \tl_clear:N \l_interview_order_tl
   \ior_open:Nn \l_interview_file_ior {docs/interview-structure.md}
   \ior_str_map_inline:Nn \l_interview_file_ior {
+    % A blank line ends the running-order table. Ignore later reference tables.
+    \tl_if_blank:nT {##1} {
+      \tl_if_empty:NF \l_interview_order_tl {\ior_map_break:}
+    }
     \regex_extract_once:nnNT { \A \| \s* ([A-Za-z]+) \s* \| } {##1} \l_interview_match_seq {
       \tl_set:Nx \l_tmpa_tl {Talk\seq_item:Nn \l_interview_match_seq {2}}
       \cs_if_exist:cTF {\l_tmpa_tl}

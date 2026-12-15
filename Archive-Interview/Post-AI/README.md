@@ -2,9 +2,9 @@
 
 [2026 Napoli Federico II](2026-Napoli-interview.tex) · [Call and oral preparation](../../docs/selection-guidelines/2026-Napoli.md). Optional review draft for 17 December.
 
-The two December drafts share a [five-part outline](../../docs/interview-structure.md). The default builds keep their archived order. Use the preview option to test another order.
+The two December talks share a [five-part outline](../../docs/interview-structure.md). Each archived source has its own running order.
 
-[2026 Milano-Bicocca](2026-Bicocca-interview.tex) · [Timing and comparison with 2025](../../docs/selection-guidelines/2026-Bicocca.md). Review draft for 16 December, not marked as delivered.
+[2026 Milano-Bicocca](2026-Bicocca-interview.tex) · [Timing and comparison with 2025](../../docs/selection-guidelines/2026-Bicocca-info.md). Approved on 15 December for the interview on 16 December. This talk is the basis for the [15-minute template](../../2026-15mins-interview.tex).
 
 Save each interview-specific selection from the author-maintained [corpus](../../Corpus-interview.tex) here as `YYYY-Institution-interview.tex`. Compile here or from the [repository root](../../README.md#build). Keep the shared path setup before the theme and other project packages.
 

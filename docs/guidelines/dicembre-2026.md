@@ -4,7 +4,7 @@
 
 ## Milano-Bicocca · 16 dicembre
 
-La convocazione prevede circa 15 minuti più domande su Webex e consente di condividere un file. **Bozza corrente in cinque sezioni**, con 13 minuti stimati di contenuto. Vedi la [scaletta](../interview-structure.md). [Istruzioni della selezione](../selection-guidelines/2026-Bicocca.md)
+La convocazione prevede circa 15 minuti più domande su Webex e consente di condividere un file. **Presentazione approvata il 15 dicembre 2026**, con 12:40 di contenuto stimato. Vedi la [scaletta](../interview-structure.md). [Istruzioni della selezione](../selection-guidelines/2026-Bicocca-info.md)
 
 ### Variante precedente per ripassare le slide di riserva
 

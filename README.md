@@ -9,7 +9,7 @@ The [pre-AI archive](Archive-Interview/Pre-AI/) holds the earlier interviews. Sa
 | Source | Purpose |
 | --- | --- |
 | [Corpus-interview.tex](Corpus-interview.tex) | Author-maintained collection of reusable frames and visual reference for new slides. |
-| [2026-15mins-interview.tex](2026-15mins-interview.tex) | Editable English draft for a 15-minute interview, with notes and host-specific fields. |
+| [2026-15mins-interview.tex](2026-15mins-interview.tex) | Reusable English version of the approved Bicocca talk. Edit the host details and the two collaboration topics for the next interview. |
 | [docs/interview-structure.md](docs/interview-structure.md) | The table sets the running order of the 15-minute base. Recompile it to preview changes. |
 | [Milano-Bicocca](Archive-Interview/Post-AI/2026-Bicocca-interview.tex) and [Napoli Federico II](Archive-Interview/Post-AI/2026-Napoli-interview.tex) | Edit the sections and frames directly in each source. Define `\InterviewNotes` for the annotated handout or `\InterviewExtras` for the separate Q&A slides. |
 
