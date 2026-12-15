@@ -31,10 +31,10 @@ I titoli delle due presentazioni sono **Academic trajectory**, **Research Contex
 
 | Versione | Divisori numerati | Risultati | Sede | Appendix | Disclosure |
 | --- | --- | --- | --- | --- | --- |
-| Bicocca, 52 pagine | 2, 4, 8, 15, 19 | 9-14 | 20-21 | 22, sintesi a p. 23, sette frame del Corpus con overlay 24-51 | 52 |
+| Bicocca, 49 pagine | 2, 4, 8, 12, 16 | 9-11 | 17-18 | 19, sintesi a p. 20, sette frame del Corpus con overlay 21-48 | 49 |
 | Napoli, 22 pagine | 2, 4, 9, 14, 18 | 10-13 | 19-20 | 21 | 22 |
 
-Per Bicocca, le sei slide sui risultati occupano in totale 5:15. Le due slide su Courant richiedono 1:00 e 0:40, l'esempio delle traslazioni 0:35, la riduzione algebrica 0:50, il confronto geometrico 1:00 e l'idrodinamica 1:10. La [scheda di Bicocca](selection-guidelines/2026-Bicocca.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
+Per Bicocca, i 5:15 della sezione 3 sono distribuiti su tre slide. La slide 6 (2:00) confronta riduzione geometrica e triple di vincoli, la 7 (1:45) parte dalla prequantizzazione per motivare i due risultati sugli algebroidi di Courant superiori e la 8 (1:30) presenta i nodi come filamenti vorticosi. La [scheda di Bicocca](selection-guidelines/2026-Bicocca.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
 
 - **[Milano-Bicocca](selection-guidelines/2026-Bicocca.md)**. Riduzione di fasci di Poisson, allacciamento triplo dei vortici, tempi di primo passaggio e confronto fra discretizzazione e restrizione a campi pari. Il risultato con L. Ryvkin compare nella parte principale. La riserva separata contiene la formulazione completa, gli anelli borromei e il controllo dello stencil.
 - **[Napoli Federico II](selection-guidelines/2026-Napoli.md)**. Palatini, esercitazione su Stokes e calcolo di bordo per Maxwell. In riserva il confronto fra Peierls e dati di Cauchy per Klein-Gordon. Per un colloquio senza presentazione usare le pp. 11-12 e 19-20 come traccia orale.

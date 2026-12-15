@@ -2,6 +2,7 @@
 %| NOTE: Milano-Bicocca, 2026-IPD-071/01. English review draft, 15 min + Q&A.
 %|       File: 2026-Bicocca-interview.tex
 %| DATE: 2026-12-14 (research perspectives revised for 16 December, Webex)
+%|       2026-12-15 (slide 5 and three research contributions on slides 6--8)
 %| Author: Antonio Michele Miti (research and five-part outline)
 %| Credits: Corpus, 2026 base, 2025 UniMiB talk and 2026 proposal.
 %|          Codex adapted slides, diagram and notes and checked the transport example.
@@ -10,6 +11,8 @@
 %|          Codex formatted the author's mechanics slide and adapted the notes.
 %|          Codex combined the appendix blocks selected by the author for slide 4.
 %|          Codex merged the two follow-up slides into one appendix example.
+%|          Codex redrew the lift and revised slide 5 and its speaker notes.
+%|          Codex condensed section 3, adapted the notes and drew the trefoil.
 %+------------------------------------------------------------------------+
 % Compile here or from the repository root. Define \InterviewNotes for notes
 % or \InterviewExtras for the separate Q&A slides. See docs/interview-structure.md.
@@ -55,6 +58,8 @@
     \ProfileEntry{\faSearch}{2024--2026}{\textbf{MSCA CIVIS-3i Fellow}\\Sapienza University of Rome, \emph{MultiSymORI}}
   \end{ToninusTimeline}
   \vfill
+  \ToninusTimelineRule
+  %
   \ToninusProfileLogos
   \note{\drafttext Suppose two descriptions of a field differ by a symmetry.
   Which quantities can we still measure on the quotient? That question
@@ -148,281 +153,229 @@
   we fix a conserved momentum and reduce by symmetry?}
 \end{frame}
 
-% Corpus: reduction of states vs. observables and prequantization.
-\begin{frame}{Conservation, reduction and quantization}
-  \begin{block}{Conservation}
-    \drafttext A conserved momentum confines a trajectory to a
-    level set $N$. Let $G$ be a symmetry group preserving $N$.
-  \end{block}
+% Author's slide 5. CFRZ, Def./Prop. 5.1. The full lift is in the appendix.
+% Research context, 0:40.
+\begin{frame}{Momentum maps, reduction and prequantization}
+  \noindent{\small M.~Callies, Y.~Fr\'egier, C.~L.~Rogers and M.~Zambon\hfill
+    \href{https://arxiv.org/pdf/1304.2051\#page=12}{Def./Prop.~5.1}\par}
+  \begin{defblock}[Homotopy comomentum map]
+    \begin{columns}[c,onlytextwidth]
+      \begin{column}{.38\linewidth}
+        \centering
+        $\begin{tikzcd}[ampersand replacement=\&,column sep=1.6em,row sep=2.1em]
+          \& L_\infty(M,\omega) \arrow[d,two heads,"\pi_{\mathrm{Ham}}"] \\
+          \mathfrak g \arrow[ur,dashed,"f"] \arrow[r,"v"']
+          \& \mathfrak X_{\mathrm{Ham}}(M,\omega)
+        \end{tikzcd}$
+      \end{column}
+      \begin{column}{.59\linewidth}
+        \drafttext
+        An $L_\infty$-morphism $f=(f_1,\ldots,f_n)$\\
+        lifting the infinitesimal action $v$.
+        \par\medskip
+        \centering
+        \tikz[baseline]{\node[rounded corners,fill=orange!10,
+          draw=orange!30,anchor=base]
+          {$d f_1(\xi)=-\iota_{v_\xi}\omega$};}
+        \quad $\xi\in\mathfrak g$
+      \end{column}
+    \end{columns}
+  \end{defblock}
   \vfill
-  \begin{block}{Reduction}
-    \drafttext Which observables on $N/G$ lift to the original space?
-    \begin{center}
-    \renewcommand{\arraystretch}{1.3}
-    \begin{tabular}{@{}lll@{}}
-      \toprule
-      Reduce & Symplectic & Multisymplectic\\
-      \midrule
-      States & Phase space & Multiphase space\\
-      Observables & Poisson algebra & $L_\infty$-algebra\\
-      \bottomrule
-    \end{tabular}
-    \end{center}
-  \end{block}
-  \vfill
-  \begin{outlookblock}[Quantization]
-    \proposaltext Which bracket relations should quantization preserve?
-    Can we reduce before or after prequantization?
+  \begin{outlookblock}[Reduction]
+    \drafttext Let $N\subset M$ be a $G$-invariant constraint with smooth quotient.\par
+    \proposaltext Which observables on $N/G$ lift to $M$?
   \end{outlookblock}
-  \note{\drafttext A conserved quantity lets us restrict the motion.
-  We can then identify states related by symmetries, or work directly
-  with observables. The latter route can still make sense when the
-  quotient is singular. Comparing these routes is the focus of my
-  results. Compatibility with prequantization is an open direction.
-  First, how can we keep track of an observable and its infinitesimal
-  symmetry together?}
+  \vfill
+  \begin{outlookblock}[Prequantization]
+    \drafttext Restrict the prequantum data on $M$ to $N$.\par
+    \proposaltext When do they descend to a prequantization of $N/G$?
+  \end{outlookblock}
+  \note{\drafttext Start at $\mathfrak g$. The action sends $\xi$ to $v_\xi$.
+  The first component of the lift gives a Hamiltonian form $f_1(\xi)$
+  whose vector field is precisely $v_\xi$. The higher components encode
+  compatibility with the brackets.\par\smallskip
+  For translations in $q_2$, set $p_2=0$. The coordinate $q_1$ descends,
+  while $q_2$ varies along each orbit. Can we lift every
+  observable on the quotient?\par\smallskip
+  I will start with this lifting problem. Then I will explain how
+  prequantization motivates our work on higher Courant algebroids.}
 \end{frame}
 
 \section{Selected research contributions} % 5:15
 
-% Corpus: Multisymp. observables and Vinogradov algebroids.
-% Miti--Zambon, Theorem 4.20 and Remark 4.21. Speaking time 1:00.
-\begin{frame}{Observables and higher Courant algebroids}
-  \JournalWork{M.~Zambon}{2209.05836}
-  \vfill
-  \begin{columns}[T,onlytextwidth]
-    \begin{column}{.45\textwidth}
-      \begin{block}{Symplectic case}
-        \drafttext A function and its field
-        \[
-          f\longmapsto X_f+f
-        \]
-        form a section of $TP\oplus\mathbb R$.
-      \end{block}
-    \end{column}
-    \begin{column}{.52\textwidth}
-      \begin{block}{$n$-plectic case}
-        \drafttext A Hamiltonian $(n-1)$-form gives
-        \[
-          \alpha\longmapsto X_\alpha+\alpha
-        \]
-        in $E_n=TP\oplus\wedge^{n-1}T^*P$.
-      \end{block}
-    \end{column}
-  \end{columns}
-  \vfill
-  \begin{thmblock}[Embedding of observables]
-    \drafttext The assignment extends to an $L_\infty$-embedding
+% Blacker--Miti--Ryvkin, Sec. 3.5, Thm. 3.40.
+% Miti--Ryvkin, Thm. C, Cor. 4.15 and Example 4.25. Speaking time 2:00.
+\begin{frame}{Reduction of multisymplectic observables}
+  \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
+  \begin{thmblock}[Comparison with geometric reduction]
+    \drafttext Suppose $G$ acts freely and properly on $N$ and $j^*\omega=\pi^*\omega_N$.\par
+    Then $M\xleftarrow{j}N\xrightarrow{\pi}N/G$ induces a strict $L_\infty$-embedding
     \[
-      \psi\colon L_\infty(P,\omega)\hookrightarrow L_\infty(E_n,\omega).
-    \]
-    For $n\geq2$, the first correction is
-    \[
-      \psi_2(\alpha,\beta)
-        =-\tfrac12\bigl(\iota_{X_\alpha}\beta-\iota_{X_\beta}\alpha\bigr).
-    \]
-  \end{thmblock}
-  \note{\drafttext Start with the graph of the map from a Hamiltonian
-  function to its vector field. In mechanics this is already a Lie
-  algebra map for the twisted bracket. In higher degree, the two
-  brackets disagree by an exact term. The displayed contraction
-  measures the discrepancy at the next level. For a three-form,
-  these first two components are due to C.~Rogers. With M.~Zambon
-  we constructed the full embedding for arbitrary degree. The
-  higher components involve Bernoulli numbers. The target is the
-  Vinogradov algebra twisted by the same form $\omega$.}
-\end{frame}
-
-% Corpus: Relation to higher Courant algebroids. The second arrow
-% uses Fiorenza--Miti, Theorems A and B. Speaking time 0:40.
-\begin{frame}{From twisted to untwisted Courant algebras}
-  \PreprintWork{D.~Fiorenza}{2602.14702}
-  \vfill
-  \begin{thmblock}[A morphism one degree higher]
-    \drafttext A closed $(n+1)$-form $\omega$ determines an $L_\infty$-morphism
-    \[
-      \underbrace{\mathrm{Courant}^{(n-1)}_\omega}_{\text{twisted}}
-      \longrightarrow
-      \underbrace{\mathrm{Courant}^{(n)}}_{\text{untwisted}} .
+      \underbrace{\frac{\mathrm{Ham}_\infty(M,\omega)_{[N]}}{I(N)}}_
+        {\text{reduce observables}}
+      \ \xhookrightarrow{\ \bar r_N\ }\
+      \underbrace{\vphantom{\frac{\mathrm{Ham}_\infty(M,\omega)_{[N]}}{I(N)}}%
+        \mathrm{Ham}_\infty(N/G,\omega_N)}_
+        {\text{reduce states first}} .
     \]
   \end{thmblock}
   \vfill
-  \begin{block}{How the map arises}
-    \drafttext
-    \begin{columns}[c,onlytextwidth]
-      \begin{column}{.45\linewidth}
-        \centering
-        $\begin{tikzcd}[ampersand replacement=\&,column sep=large,row sep=large]
-          \mathfrak g_{n,\omega}^{\geq0} \arrow[r,hook] \arrow[d]
-             \& \mathfrak g_{n,\omega} \arrow[d,"\Phi_\omega"] \\
-          \mathfrak g_{n+1}^{\geq0} \arrow[r,hook] \& \mathfrak g_{n+1}
-        \end{tikzcd}$
-      \end{column}
-      \begin{column}{.52\linewidth}
-        Each row models a Courant algebra via its homotopy fibre.
-        The commutative square induces the map between fibres.
-      \end{column}
-    \end{columns}
-  \end{block}
-  \note{\drafttext The first result puts observables inside a twisted
-  Courant algebra. This second map starts there. The change in degree
-  matters even when $\omega$ is not exact. Our model uses the Cartan
-  differential graded Lie algebra acting on shifted forms. We build
-  a morphism with linear and quadratic components that respects the
-  nonnegative truncations. Taking homotopy fibres produces the desired
-  arrow. We do not claim an isomorphism of Courant algebras.}
-\end{frame}
-
-% Coordinate illustration of the two routes in the Corpus. Speaking time 0:35.
-\begin{frame}{Does the bracket depend on the representative?}
-  \begin{exblock}[Translations on $T^*\mathbb R^2$]
-    \drafttext Translations in $q_2$ preserve $N=\{p_2=0\}$.
-    The quotient map on states is
-    \[
-      (q_1,p_1,q_2,0)\ \longmapsto\ (q_1,p_1).
-    \]
-    The functions $p_2$ and $0$ agree on $N$, yet
-    \[
-      \{q_2,p_2\}=1,\qquad \{q_2,0\}=0 .
-    \]
-  \end{exblock}
-  \vfill
-  \begin{upshotblocktitle}[Reducing observables]
-    \drafttext The function $q_2$ varies along the orbits. Restrict to functions
-    invariant on $N$ before quotienting by those vanishing on $N$.
-  \end{upshotblocktitle}
-  \note{\drafttext The two functions represent the same zero observable
-  after restriction. Bracketing them with an arbitrary function destroys
-  that equivalence. If $f$ is invariant on the constraint,
-  $\{f,p_2\}|_N=0$. Locally every vanishing function is a multiple of
-  $p_2$, so the Leibniz rule gives the ideal condition.}
-\end{frame}
-
-% Corpus: Algebraic multisymplectic reduction and Singular reduction.
-% Miti--Ryvkin, Theorem C (Lemma 4.5). Speaking time 0:50.
-\begin{frame}{Algebraic reduction of higher observables}
   \JournalWork{L.~Ryvkin}{2506.00234}
-  \vfill
-  \begin{block}{Which representatives can we change?}
-    \drafttext In the translation example, $q_2$ varies along the orbit,
-    $q_1$ descends and $p_2$ vanishes on the constraint.
+  \begin{thmblock}[Reduction by constraint triples]
+    \drafttext
     \[
       \underbrace{A_0}_{\text{trivial}}
         \ \subseteq\ \underbrace{A_{\rm N}}_{\text{reducible}}
         \ \subseteq\ \underbrace{A_{\rm T}}_{\text{all observables}}
       \qquad
-      A_{\rm red}=\frac{A_{\rm N}}{A_0}.
+      A_{\rm red}=A_{\rm N}/A_0 .
     \]
+    For a constraint BV-module and a closed reducible $\omega$, all higher
+    brackets descend to $A_{\rm red}$, even for singular quotients.
+  \end{thmblock}
+  \vfill
+  \drafttext A Hamiltonian pair on $N/G$ \textbf{may have no lift} to $M$.
+  \note{\drafttext With C.~Blacker and L.~Ryvkin we compared two ways of
+  reducing a system. Let a connected Lie group $G$ act on $M$. Write
+  $j$ for the inclusion of a closed invariant submanifold $N$ and
+  $\pi$ for the quotient map. Assume the action on $N$ is free and
+  proper and the restricted form is basic.\par\smallskip
+  To compare the two sides we restrict the Hamiltonian form and project
+  its vector field. Dividing by the kernel gives an injection into the
+  observables of the reduced space. It preserves each bracket exactly.
+  The reverse problem is to lift a pair.\par\smallskip
+  With L.~Ryvkin we isolated the algebra behind the left side.
+  For translations in $q_2$ on $T^*\mathbb R^2$, $q_1$ descends,
+  $p_2$ vanishes on $N=\{p_2=0\}$, and $q_2$ varies along the orbits.
+  This is the constraint triple. Changing any reducible input by a
+  trivial one changes the bracket by a trivial term.\par\smallskip
+  Theorem~C uses a constraint BV-module over a constraint
+  Gerstenhaber algebra and a closed reducible $\omega$.
+  In Example~4.25, a Hamiltonian field on the quotient has no lift
+  preserving $\omega$. This prevents the Hamiltonian pair from lifting.}
+\end{frame}
+
+% Miti--Zambon, Eq. (1), Thm. 4.20 and Remark 4.21.
+% Fiorenza--Miti, Thms. A--C. Speaking time 1:45.
+\begin{frame}{Higher Courant algebroids and prequantization}
+  \begin{block}{The symplectic model}
+    \drafttext A prequantum connection identifies the lift of a function $f$
+    with $(X_f,f)$. How does this extend to Hamiltonian forms?
   \end{block}
   \vfill
-  \begin{thmblock}[Reduction by a constraint triple]
-    \drafttext For a constraint BV-module over a constraint Gerstenhaber
-    algebra and a closed reducible $\omega$, all higher brackets descend:
+  \JournalWork{M.~Zambon}{2209.05836}
+  \begin{thmblock}[$L_\infty$-embedding of observables]
+    \drafttext Each Hamiltonian $(n-1)$-form on $M$ lifts to a section of the
+    $\omega$-twisted higher Courant algebroid $TM\oplus\wedge^{n-1}T^*M$.
     \[
-      \bar\ell_k([a_1],\ldots,[a_k])=[\ell_k(a_1,\ldots,a_k)] .
+      L_\infty(M,\omega)\ \xhookrightarrow{\ \psi\ }\
+      \mathrm{Courant}^{(n-1)}_\omega ,
+      \qquad \psi_1(\alpha)=(X_\alpha,\alpha) .
     \]
   \end{thmblock}
   \vfill
-  \drafttext This construction also applies when the orbit space is singular.
-  \note{\drafttext The three spaces come from the example. All entries
-  must be reducible. Changing any one by a trivial element should only
-  change the answer by a trivial element. In the geometric example,
-  multivectors act on differential forms by contraction. With L.~Ryvkin
-  we proved that the compatibility of this calculus with the constraint
-  triples passes to every bracket of the observables. This gives
-  an algebraic quotient even before a smooth quotient is available.}
-\end{frame}
-
-% Corpus: Reduction of states vs. reduction of observables and
-% Comparison with geometric reduction. Blacker--Miti--Ryvkin, Section 3.5.
-% Speaking time 1:00.
-\begin{frame}{Reduction of states and observables}
-  \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
-  \vfill
-  \drafttext Let a connected Lie group $G$ act on $(P,\omega)$, freely and
-  properly on a closed invariant submanifold $N$. Suppose
-  $j^*\omega=\pi^*\omega_N$.
-  \vfill
-  \begin{columns}[c,onlytextwidth]
-    \begin{column}{.30\textwidth}
-      \centering
-      \includegraphics[width=\linewidth,height=.21\paperheight,keepaspectratio]{Reduction}
-    \end{column}
-    \begin{column}{.67\textwidth}
-      \drafttext
-      $P\xleftarrow{\ j\ }N\xrightarrow{\ \pi\ }N/G$\par
-      \medskip
-      A reducible pair $(X,\alpha)$ descends by
-      \[
-        d\pi(X|_N)=X_N\circ\pi,\quad j^*\alpha=\pi^*\alpha_N .
-      \]
-    \end{column}
-  \end{columns}
-  \vfill
-  \begin{thmblock}[Comparison with geometric reduction (3.40)]
-    \drafttext Restriction and descent give a strict $L_\infty$-inclusion
+  \PreprintWork{D.~Fiorenza}{2602.14702}
+  \begin{thmblock}[From twisted to untwisted Courant algebras]
+    \drafttext For any closed $(n+1)$-form $\omega$, homotopy fibres yield an\\
+    $L_\infty$-morphism to the untwisted algebra one degree higher
     \[
-      \underbrace{\frac{\mathrm{Ham}_\infty(P,\omega)_{[N]}}{I(N)}}_
-        {\text{reduce observables}}
-      \ \xhookrightarrow{\ \bar r_N\ }\
-      \underbrace{\mathrm{Ham}_\infty(N/G,\omega_N)}_
-        {\text{reduce states first}} .
+      \mathrm{Courant}^{(n-1)}_\omega\ \longrightarrow\
+      \mathrm{Courant}^{(n)} .
     \]
   \end{thmblock}
-  \note{\drafttext Now suppose we have a smooth quotient. The restricted
-  form is basic and the vector field is projectable. Pulling back the
-  Hamiltonian equation on the quotient gives the original equation on
-  the constraint. Pullback by $\pi$ is injective, and contractions with
-  related vector fields commute with it. This proves strict compatibility
-  with every bracket. The kernel consists of pairs with vertical field
-  and vanishing restricted form, and forms with zero pullback in lower
-  degrees. Quotienting gives an injection. The reverse problem is to
-  lift a reduced observable. Surjectivity holds in the regular symplectic
-  setting of Theorem 4.17, and is not part of Theorem 3.40.}
+  \note{\drafttext My second motivation is prequantization. In the
+  symplectic case, assume $[\omega/2\pi]$ is integral. A connection of
+  curvature $\omega$ on a circle bundle splits the lifted vector field
+  into the horizontal lift of $X_f$ and a vertical part determined by $f$.
+  This realizes the Poisson algebra inside the sections of the Atiyah
+  algebroid.\par\smallskip
+  With M.~Zambon we extended this algebraic picture to an $n$-plectic
+  manifold. A Hamiltonian $(n-1)$-form and its vector field give a
+  section of $TM\oplus\wedge^{n-1}T^*M$. The bracket is twisted by
+  $\omega$. The binary brackets differ by an exact term.
+  The second component of the embedding corrects this difference. C.~Rogers treated the $2$-plectic
+  case.\par\smallskip
+  With D.~Fiorenza we described these algebras as homotopy fibres.
+  This gives a conceptual construction of the first arrow and a
+  second arrow from the twisted algebra to the untwisted one a degree
+  higher. The second construction only needs a closed form. The two
+  maps describe the algebraic part of the prequantization problem.}
 \end{frame}
 
-% Corpus: Hydrodynamical action, explicit HCMM and transgression.
-% Miti--Spera, Theorem 2.1, equations (2.6) and (2.11). Speaking time 1:10.
-\begin{frame}{Fluid symmetries and oriented knots}
+% Miti--Spera, Eqs. (2.4)--(2.7), Thms. 2.1, 2.3 and 4.2.
+% Speaking time 1:30.
+\begin{frame}{A multisymplectic approach to knots}
   \JournalWork{M.~Spera}{1805.01696}
   \vfill
   \begin{columns}[c,onlytextwidth]
-    \begin{column}{.28\textwidth}
+    \begin{column}{.27\textwidth}
       \centering
-      \includegraphics[width=\linewidth,height=.25\paperheight,keepaspectratio]{tubes.pdf}
+      % Trefoil. Redraw the three overpasses at the crossings.
+      \begin{tikzpicture}[x=.405cm,y=.405cm,line cap=round,line join=round,
+          filament/.style={draw=ToninusPine,line width=6.7pt,
+            postaction={draw=teal!85!black,line width=5.1pt},
+            postaction={draw=teal!68!white,line width=3pt},
+            postaction={draw=teal!26!white,line width=.9pt}}]
+        \draw[filament] plot[domain=0:360,samples=181,smooth,variable=\t]
+          ({sin(\t)+2*sin(2*\t)},{2*cos(2*\t)-cos(\t)}) -- cycle;
+        \foreach \angle in {0,120,240}{
+          \begin{scope}[rotate=\angle]
+            \clip (1.299,.75) circle[radius=7.6pt];
+            \draw[filament,preaction={draw=white,line width=9.2pt}]
+              plot[domain=0:32,samples=17,smooth,variable=\t]
+              ({sin(\t)+2*sin(2*\t)},{2*cos(2*\t)-cos(\t)});
+          \end{scope}
+        }
+        \draw[white,line width=1pt,-{Stealth[length=4.5pt,width=4pt]}]
+          plot[domain=54:68,samples=9,variable=\t]
+          ({sin(\t)+2*sin(2*\t)},{2*cos(2*\t)-cos(\t)});
+        \node[anchor=west,text=ToninusPine] at (1.35,1.9) {$\gamma$};
+      \end{tikzpicture}
     \end{column}
-    \begin{column}{.69\textwidth}
-      \drafttext On $(\mathbb R^3,\nu)$, take a rapidly decaying
-      divergence-free field $v$ and a vector potential $B_v$.
-      \[
-        \mathrm{curl}\,B_v=v,\quad f_1(v)=-B_v^\flat .
-      \]
-      Thus $d f_1(v)=-\iota_v\nu$.
+    \begin{column}{.70\textwidth}
+      \begin{block}{Vortex filaments in an ideal fluid}
+        \drafttext When vorticity concentrates along a smooth,
+        oriented, embedded loop $\gamma\subset\mathbb R^3$, the filament
+        defines a knot.
+      \end{block}
     \end{column}
   \end{columns}
   \vfill
-  \begin{thmblock}[Hydrodynamical homotopy comomentum map]
-    \drafttext We construct $f_2$ so that
+  \begin{block}{From the $2$-plectic volume form to a symplectic form on knots}
+    \drafttext
+    \setlength{\abovedisplayskip}{.35em}
+    \setlength{\belowdisplayskip}{.2em}
     \[
-      \{f_1(v),f_1(w)\}-f_1([v,w])=-d f_2(v,w).
+      \nu=dx\wedge dy\wedge dz
+      \qquad\longmapsto\qquad
+      \Omega_\gamma(u,v)=\int_{S^1}\nu(\dot\gamma,u,v)\,dt .
+    \]
+  \end{block}
+  \vfill
+  \begin{thmblock}[Transgression to the hydrodynamical comomentum map]
+    \drafttext For a fluid symmetry $b$, the first component of our homotopy
+    comomentum map gives the classical observable on knot space.
+    \[
+      f_1(b)\ \longmapsto\ F_b(\gamma)=\oint_\gamma f_1(b),
+      \qquad d f_1(b)=-\iota_b\nu .
     \]
   \end{thmblock}
-  \vfill
-  \begin{upshotblocktitle}[Transgression to the space of knots]
-    \drafttext For an oriented knot $C$, the correction integrates to zero.
-    \[
-      F_v(C)=\oint_C f_1(v),\qquad \{F_v,F_w\}=F_{[v,w]} .
-    \]
-  \end{upshotblocktitle}
-  \note{\drafttext Think of the core of a thin vortex tube. Its velocity
-  field preserves the volume form. We choose a vector potential in
-  Coulomb gauge. The negative of its metric dual gives a Hamiltonian
-  one-form. With M.~Spera we constructed the second component and
-  checked the homotopy comomentum identities. The error in the binary
-  bracket is exact, so its integral on a closed curve vanishes.
-  Transgressing the volume form gives the symplectic form on oriented
-  knots. This recovers the classical hydrodynamical comomentum map.
-  On an open arc the same computation leaves an endpoint term.}
+  \note{\drafttext Picture a thin vortex tube in an incompressible fluid.
+  Concentrate its vorticity on the core. An embedded closed core,
+  up to orientation-preserving reparametrization, is an oriented knot.\par\smallskip
+  The volume form is $2$-plectic. Insert the tangent to the loop and
+  integrate along it. This gives a symplectic form on knot space,
+  where $u$ and $v$ describe deformations of the filament.\par\smallskip
+  With M.~Spera we constructed a homotopy comomentum map for
+  volume-preserving symmetries. For a rapidly decaying divergence-free
+  field $b$, take $B_b$ with $\operatorname{curl}B_b=b$.
+  Then $f_1(b)=-B_b^\flat$. The bracket correction is $-d f_2(b,c)$.
+  It integrates to zero on a closed loop, so the resulting functions
+  recover the classical comomentum map.\par\smallskip
+  For links, the one-forms in our Massey construction are first integrals
+  in involution for the associated flow. Integrating a form along a
+  closed curve also suggests how to pass from currents to charges.}
 \end{frame}
 
 \section{Current research directions} % 2:25
