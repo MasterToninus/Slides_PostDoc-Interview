@@ -131,6 +131,20 @@ Il lavoro sulle [simmetrie e le parentesi covarianti](https://arxiv.org/abs/2111
 2. **Il problema analitico resta aperto.** Subito prima di (34) gli autori rinviano l’analisi funzionale dello spazio delle tetradi. Per il [primo obiettivo del bando](https://www.unina.it/documents/d/guest/IR_MA_IPD_2026_07_bando#page=2) chiedere quali completamenti rendano regolari le restrizioni a $\Sigma$ e quali immagini siano chiuse e ammettano un complemento. Su uno spazio di Hilbert una forma debolmente simplettica può dare una mappa iniettiva verso il duale senza essere suriettiva.
 3. **La simmetria va specificata.** Il [§2.3, eq. (52) e (57)–(60)](https://arxiv.org/pdf/2311.15714#page=13) distingue trasformazioni interne di Lorentz e trasformazioni sulla sezione. La (59) concerne generatori a divergenza nulla su $\Sigma$. Per confrontarli con i campi vettoriali di spaziotempo di Blohmann bisogna scegliere un’estensione, verificarne l’ammissibilità e fissare il sollevamento alle tetradi. Una rotazione interna di Lorentz lascia invariata la metrica.
 
+## Primitiva invariante e correnti
+
+Nella slide 7 si considera un’azione di gauge prolungata a $J^\infty E$ che preserva la primitiva scelta $\Theta$. Con $D=d+\delta$ e $\omega_\infty=D\Theta$, la formula di Cartan dà
+
+$$
+D f_1(\xi)=D\iota_{v_\xi}\Theta
+=\mathcal L_{v_\xi}\Theta-\iota_{v_\xi}\omega_\infty
+=-\iota_{v_\xi}\omega_\infty.
+$$
+
+Le contrazioni successive di $\Theta$ forniscono le componenti superiori della mappa di comomento omotopica. Si vedano [M. Callies, Y. Frégier, C. Rogers e M. Zambon, §8.1](https://arxiv.org/pdf/1304.2051#page=22) e la [proposizione 1.3 di C. Blohmann](https://arxiv.org/pdf/2103.07670#page=5). L’ipotesi riguarda la primitiva stessa. Se si cambia primitiva, occorre verificarne l’invarianza.
+
+Per il tensore energia-impulso si considerano anche i sollevamenti delle simmetrie di spaziotempo che preservano $\Theta$. La ricostruzione del tensore dalle correnti resta una domanda aperta nel progetto con F. Zanello. Sui jet, la componente orizzontale di $f_1$ dà la corrente a meno del segno fissato dalle convenzioni, come illustrano le [equazioni (8)–(9) di Blohmann](https://arxiv.org/pdf/2103.07670#page=12).
+
 ## Che cosa dà Blohmann
 
 Il riferimento è C. Blohmann, [*The Homotopy Momentum Map of General Relativity*](https://academic.oup.com/imrn/article/2023/10/8212/6571511), IMRN 2023, 8212–8250. Nel bicomplesso variazionale su $J^\infty\mathrm{Lor}(M)$, $d$ è il differenziale orizzontale e $\delta$ quello verticale. Le convenzioni sono
