@@ -2,7 +2,7 @@
 %| NOTE: Optional English slides for Federico II, IPD-07-2026-DMA. Draft.
 %|       File: 2026-Napoli-interview.tex
 %| DATE: 2026-12-16 (adaptation for the interview on 17 December 2026)
-%|       2026-12-16 (author approved the displayed text through slide 6)
+%|       2026-12-16 (author approved the text on slides 1--6 and 10--12)
 %| Author: Antonio Michele Miti (research, source talks and selection)
 %| Credits: Bicocca at 1171d56, Corpus, Napoli draft of 14 December,
 %|          call pp. 2--4 and docs/ai-science/2026-Napoli.md.
@@ -32,6 +32,8 @@
 %|          2026-12-16: Codex shortened the cover location as requested.
 %|          2026-12-16: Codex drafted the example and notes for appendix 37
 %|          on the presymplectic constraint algorithm at the author's request.
+%|          2026-12-16: At the author's request Codex clarified the gauge group,
+%|          its generators and the hypersurface on slide 12 and in its notes.
 %|          ChatGPT generated the MultiPlexus cover and appendix artwork.
 %+------------------------------------------------------------------------+
 % Previous Napoli draft and technical credits
@@ -74,8 +76,8 @@
 
 % Rehearsal plan only. The call sets no talk or Q&A duration.
 % 1:45 + 3:45 + 2:25 + 4:15 = 12:10, excluding transitions and questions.
-% Antonio approved the displayed text through slide 6 (PDF pp. 1--8).
-% Codex removed the review colour there. Notes retain their review status.
+% Antonio approved the text through slide 6 and in section 4 (PDF pp. 1--8 and 13--16).
+% Codex removed the review colours there. Notes retain their review status.
 \section{Research Context} % 1:45
 
 % Author's slide. Research context, 0:35.
@@ -474,7 +476,7 @@
 % Theorems 4.1--4.2 and equations (8)--(9), (25), (30).
 \begin{frame}{Space-time kinematics}
   \begin{defblock}[Spacetime]
-    \drafttext A spacetime $(M,g)$ is a time-oriented Lorentzian four-manifold.
+    A spacetime $(M,g)$ is a time-oriented Lorentzian four-manifold.
     \[
       g\in\Gamma(\mathrm{Lor}(M)),\qquad
       \mathrm{Lor}(M)_x=\{b\in S^2T_x^*M\mid
@@ -483,7 +485,7 @@
   \end{defblock}
   \vfill
   \begin{propblock}[Premultisymplectic structure]
-    \drafttext The Hilbert--Einstein Lagrangian is of \textbf{order~II} in the metric $g$.\\
+    The Hilbert--Einstein Lagrangian is of \textbf{order~II} in the metric $g$.\\
     Its Lepage four-form $\Theta_{\rm EH}$ induces a closed five-form on metric jets.
     \[
       \mathcal J=J^\infty\mathrm{Lor}(M),\qquad
@@ -493,7 +495,7 @@
   \vfill
   \begin{propblock}[Homotopy comomentum map\hfill
     {\small\emph{(\href{https://arxiv.org/pdf/2103.07670\#page=25}{Blohmann})}}]
-    \drafttext\centering
+    \centering
     The lifted action of spacetime vector fields on $J^\infty\mathrm{Lor}(M)$\\
     admits a \textbf{homotopy comomentum map}.
   \end{propblock}
@@ -522,7 +524,7 @@
 % Palatini--Cartan bundles and tetrad freedom, 1:30.
 \begin{frame}{Tetrads and connections in Palatini gravity}
   \begin{defblock}[Tetrad bundle]
-    \drafttext Fix $V\simeq TM$ with a fibrewise Minkowski metric $\eta$.\\
+    Fix $V\simeq TM$ with a fibrewise Minkowski metric $\eta$.\\
     A tetrad is a section $e$ of the bundle $\mathcal T\to M$.
     \[
       \mathcal T=\mathrm{Iso}^{+}(TM,V),\qquad
@@ -531,7 +533,7 @@
   \end{defblock}
   \vfill
   \begin{propblock}[Palatini--Cartan multiphase space]
-    \drafttext Let $P\to M$ be the oriented orthonormal frame bundle of $(V,\eta)$\\
+    Let $P\to M$ be the oriented orthonormal frame bundle of $(V,\eta)$\\
     and $C(P)\to M$ the bundle of principal connections on $P$.\\
     With $e$ and $\omega\in\Gamma(C(P))$ independent, the Lagrangian is of \textbf{order~I}.
     \par\smallskip
@@ -545,7 +547,7 @@
   \end{propblock}
   \vfill
   \begin{remblock}[Freedom in the choice of tetrad]
-    \drafttext Different tetrads can induce the same Lorentzian metric $g=e^*\eta$.
+    Different tetrads can induce the same Lorentzian metric $g=e^*\eta$.
   \end{remblock}
   \note{\drafttext The plus sign in $\mathrm{Iso}^+(TM,V)$ selects
   orientation-preserving tetrads. A frame in $P_x$ identifies Minkowski
@@ -573,44 +575,54 @@
 % GIMMSY I, (4B.2)--(4B.3). CFRZ, section 8.1. BMR, sections 3.2--3.3 and 4.4.
 \begin{frame}{From tetrad gauge freedom to reduction}
   \begin{defblock}[Local Lorentz action]
-    \drafttext The gauge group $\operatorname{Aut}_M(P)$ acts on the tetrad $e$
-    and the connection $\omega$ while preserving the metric $g$.
+    The \textbf{gauge group} $\operatorname{Aut}_M(P)$ consists of all automorphisms
+    of the principal bundle $P$ that cover the identity on $M$.
     \par\smallskip
-    Its canonical lift to $(Z,\Omega)$ preserves the tautological form $\Theta$.
+    These local Lorentz transformations act on $(e,\omega)$ and preserve $g$.\\
+    The canonical lift to $(Z,\Omega)$ preserves the tautological form $\Theta$.
   \end{defblock}
   \vfill
   \begin{propblock}[Homotopy comomentum map]
-    \drafttext The lifted action admits a \textbf{strict} homotopy comomentum map.
+    The lifted action admits a \textbf{strict} homotopy comomentum map.
     \[
       \mu_1(\lambda)=-\iota_{\lambda_Z}\Theta .
     \]
+    Here $\lambda\in\operatorname{Lie}(\operatorname{Aut}_M(P))$ is an infinitesimal Lorentz transformation\\
+    and $\lambda_Z$ is the vector field it generates on $Z$.
   \end{propblock}
   \vfill
   \begin{outlookblock}[Reduction by the Lorentz gauge group]
-    \proposaltext Can we reduce the $L_\infty$-algebra of observables on $Z$?
+    Can we reduce the $L_\infty$-algebra of observables on $Z$?
     \par\smallskip
-    Does reduction on a hypersurface $\Sigma$ give the same brackets?
+    We integrate currents over an oriented hypersurface $\Sigma^3\subset M$.\\
+    Does reducing the field data on $\Sigma$ give the same brackets?
   \end{outlookblock}
-  \note{\drafttext Two tetrads can give the same metric. A local Lorentz
-  transformation changes the tetrad and the connection while fixing
-  each point of spacetime. Its
+  \note{\drafttext A gauge transformation changes the internal frame
+  while fixing each spacetime point. In a local trivialisation over
+  $U\subset M$, a smooth map $h:U\to\mathrm{SO}(1,3)$ describes this
+  transformation. It sends $e$ to $he$ and preserves the metric.
+  The
   \href{https://arxiv.org/pdf/physics/9801019\#page=39}{canonical lift}
   to the multiphase space preserves $\Theta$.
   \par\smallskip
-  Here $\lambda$ is an infinitesimal Lorentz transformation and
-  $\lambda_Z$ is its generator on $Z$. We use $\exp(-t\lambda)$
-  so that the infinitesimal action preserves Lie brackets.
+  Locally, $\lambda$ is a smooth $\mathfrak{so}(1,3)$-valued function.
+  To obtain $\lambda_Z$, differentiate the lifted action of
+  $\exp(-t\lambda)$ at $t=0$. This sign ensures that the
+  infinitesimal action preserves Lie brackets.
   Contracting the invariant primitive $-\Theta$ with $\lambda_Z$
   gives a Hamiltonian three-form. The map is strict because inserting
   two such generators into $\Theta$ gives zero.
   \par\smallskip
-  \proposaltext I would compare two ways of computing brackets.
+  \proposaltext To integrate a three-form, choose an oriented
+  hypersurface $\Sigma$ in spacetime. For a first test, take $\Sigma$
+  compact and without boundary. It need not be a Cauchy surface.
+  \par\smallskip
   First, apply the
   \href{https://arxiv.org/pdf/2206.03137\#page=16}{reduction of observables}
   from slide~5, developed with C.~Blacker and L.~Ryvkin, then integrate
-  the reduced currents over $\Sigma$. Alternatively, start with the
-  data on $\Sigma$ and reduce by the gauge symmetry there.
-  When do these two procedures give the same brackets?}
+  the reduced currents over $\Sigma$. Alternatively, pull back $e$ and
+  $\omega$ to $\Sigma$ and reduce the data by the gauge group of
+  $P|_\Sigma$. When do these two procedures give the same brackets?}
 \end{frame}
 
 \section*{Appendix}

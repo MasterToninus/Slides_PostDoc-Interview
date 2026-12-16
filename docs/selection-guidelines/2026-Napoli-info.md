@@ -21,6 +21,6 @@ Il progetto riguarda la formulazione hamiltoniana covariante della gravità. I t
 
 ## Stato della revisione
 
-**Approvazione del 16 dicembre 2026.** Antonio ha approvato il testo visibile fino alla slide 6 inclusa, *Higher Courant algebroids and prequantization* (pp. 1–8 del PDF). Le note orali e il testo dalla slide 7 in poi restano in revisione.
+**Approvazione del 16 dicembre 2026.** Antonio ha approvato il testo visibile fino alla slide 6 inclusa, *Higher Courant algebroids and prequantization* (pp. 1–8 del PDF). Ha approvato anche il testo proiettato della sezione 4, *Research perspectives at Federico II* (slide 10–12, pp. 13–16 del PDF incluso il divisore). Restano in revisione il testo delle slide 7–9, le note orali, l’appendice e la riserva separata.
 
 **Verifica del 16 dicembre.** Nel bando e nell’avviso non è emerso un formato specifico di dichiarazione AI per le slide del candidato. Le [linee guida di Ateneo](https://www.unina.it/it/w/linee-guida-ia) trattano didattica e ricerca. La [discussione matematica segnalata dall’IMU](https://www.mathunion.org/cop/documents/documents-produced-or-endorsed-cop) è un riferimento di comunità. La disclosure segue la prassi del repository. Il bando richiedeva titoli e pubblicazioni. Non risultano una proposta o lettera dedicate da confrontare. La revisione del talk è parziale. La presentazione al colloquio resta da confermare.
