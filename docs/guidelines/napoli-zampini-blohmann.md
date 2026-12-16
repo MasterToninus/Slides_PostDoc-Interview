@@ -1,12 +1,12 @@
 # Napoli · Alessandro Zampini e la mappa momento di Christian Blohmann
 
-[Colloquio del 17 dicembre](../selection-guidelines/2026-Napoli-info.md) · [Dossier su Palatini](napoli-palatini.md) · [Slide 11–12 e riserva 4–7](../../Archive-Interview/Post-AI/2026-Napoli-interview.tex)
+[Colloquio del 17 dicembre](../selection-guidelines/2026-Napoli-info.md) · [Obiettivi del bando e contributo](napoli-palatini.md#dal-bando-al-mio-contributo) · [Dinamica di Palatini](napoli-palatini.md#da-palatini-alle-equazioni-del-moto) · [Esempio BMR in Palatini](napoli-palatini.md#riduzione-bmr-di-palatini) · [Bernardy e BMR](#dai-campi-alle-osservabili) · [Cariche di Lorentz](#un-primo-test-in-palatini) · [Slide 10–12 e riserva 4–7](../../Archive-Interview/Post-AI/2026-Napoli-interview.tex)
 
 **Quali correnti definiscono osservabili sui dati gravitazionali modulo gauge?** È il punto in cui il programma di Napoli incontra il lavoro di Antonio sulla riduzione. Per rispondere occorre distinguere tre operazioni. Si costruisce una corrente locale, la si integra su un’ipersuperficie e si verifica se la funzione ottenuta è costante lungo le direzioni di gauge. Il bordo può cambiare l’ultimo passaggio.
 
 ### Risposta breve in inglese
 
-> In your work on Palatini gravity, the constraint on the Yang–Mills momentum is imposed before varying the action. I would like to understand which local currents give observables on the resulting constrained data. Blohmann gives us a useful reference point in metric gravity. The horizontal part of the first component of his homotopy momentum map is minus the Noether current. I would start with one spacetime symmetry that is admissible in both descriptions and track the boundary term. Then I would ask whether the bracket of two such observables is independent of the representatives, as in our work on multisymplectic reduction.
+> I see a direct link between the second and third aims of the project. Once we know the null directions on the final constraint manifold, we can ask which charges distinguish gauge orbits. In my work with Casey Blacker and Leonid Ryvkin, we reduced observables by identifying the changes that leave their brackets well defined. I would start here with a Lorentz transformation and compute its pairing with admissible variations. A surface term can survive even though the transformation leaves the metric unchanged. That calculation would tell us which directions we can remove for the boundary conditions we chose.
 
 ## Dalla serie di Napoli al progetto
 
@@ -50,15 +50,97 @@ $$
 
 **Quanto è già noto?** Barbero, Margalef-Bentabol, Varo e Villaseñor confrontano [metrica, tetradi e cariche in presenza di bordo](https://arxiv.org/abs/2103.06362) e dimostrano un’equivalenza di spazi delle fasi covarianti per [Palatini con torsione e non metricità](https://arxiv.org/abs/2105.07053). Il confronto va calibrato su questi risultati. Per l’intervista il punto ulteriore è seguire le componenti superiori e la riduzione delle osservabili. L’equivalenza delle cariche nei casi trattati lascia da verificare la compatibilità delle mappe momento omotopiche.
 
-## Il riferimento diretto a Blacker–Miti–Ryvkin
+## Dai campi alle osservabili
 
-[J. Bernardy, §4](https://arxiv.org/pdf/2505.09492#page=18) indica esplicitamente il confronto con Blacker–Miti–Ryvkin e segnala il lavoro con C. Blohmann sulle simmetrie della relatività generale. Anche il [seminario di Blohmann al Mittag-Leffler](https://www.mittag-leffler.se/seminar/christian-blohmann-homotopy-reduction-of-the-homotopy-momentum-map-of-general-relativity/) riguarda questa direzione.
+**La domanda di Bernardy.** Nel [§4, p. 18](https://arxiv.org/pdf/2505.09492#page=18) J. Bernardy cita esplicitamente Blacker–Miti–Ryvkin (BMR). Chiede come associare alla sua riduzione dei campi un’algebra ridotta di forme hamiltoniane compatibile con quella di BMR. La difficoltà è che il luogo dei campi selezionati potrebbe non essere descritto da un’equazione differenziale regolare sui jet. Anche quando il quoziente dei campi ha senso, quale struttura multisimplettica si dovrebbe usare per definirne le osservabili?
 
-- **Campi.** Per Bernardy, $\phi\in Z$ se $(j^\infty\phi)^*\mu$ è esatto nel complesso totale di Chevalley–Eilenberg e de Rham. Il [teorema 3.4](https://arxiv.org/pdf/2505.09492#page=15) richiede le ipotesi di località dell’azione e di $\mu$ nelle sezioni di un algebroide di Lie e la decomposizione (3.4). Il criterio combina la chiusura del pullback di $\mu_1(a)$ con l’annullamento del pullback di $\iota_{\xi_a}\iota_{\xi_b}\delta\gamma$ per ogni coppia. La sola conservazione delle correnti copre la prima condizione.
-- **Osservabili.** In [C. Blacker, A. M. Miti e L. Ryvkin, teorema 3.40](https://arxiv.org/pdf/2206.03137#page=21), si quozientano le osservabili riducibili per l’ideale delle banali. Sotto le ipotesi del teorema si ottiene un morfismo stretto e iniettivo di algebre $L_\infty$ verso le osservabili del quoziente geometrico. La suriettività richiederebbe altro.
-- **Dati.** La varietà finale di Napoli riguarda dati su $\Sigma$. Una mappa di restrizione dai campi deve rispettare vincoli e simmetrie. In assenza di una superficie globale di Cauchy occorre esaminare sia l’estendibilità sia l’unicità modulo gauge. Identificare direttamente $Z$, il vincolo $N$ della riduzione algebrica e la varietà finale salterebbe proprio questo problema.
+Per il colloquio distinguerei quattro spazi. Indico con $M$ lo spaziotempo, con $F\to M$ il fibrato dei campi e con $P$ la varietà ambiente di BMR.
 
-**Domanda per la discussione.** Per le correnti associate a due generatori ammissibili, quali termini dipendono dalla scelta dei sollevamenti? Si può verificare quali appartengano all’ideale delle osservabili banali e quali invece contribuiscano a una carica di bordo?
+| Oggetto | Che cosa contiene | Che cosa bisogna verificare |
+| --- | --- | --- |
+| $\mathrm{Sol}_{\rm PC}$ | Coppie $(e,\omega)$ che risolvono le [equazioni di Palatini–Cartan](napoli-palatini.md#da-palatini-alle-equazioni-del-moto) | Equazioni del moto e condizioni al bordo |
+| $Z_\mu\subset\Gamma(M,F)$ | Campi che soddisfano la condizione omotopica di Bernardy per una data azione e una data $\mu$ | Quali soluzioni soddisfano entrambe le condizioni del teorema 3.4? |
+| $M_\infty$ | Dati finali dell’algoritmo presimplettico di Napoli | Quali dati provengono da soluzioni e quali trasformazioni inducono le stesse classi? |
+| $N\subset P$ | Sottoinsieme che si sceglie per ridurre le osservabili nel senso di BMR | Tangenza dell’azione, proprietà della forma e riducibilità di ogni coppia candidata |
+
+### 1. Bernardy seleziona campi
+
+Posto $s_\phi=j^\infty\phi$, un campo appartiene a $Z_\mu$ quando $s_\phi^*\mu$ è esatto nel complesso totale di Chevalley–Eilenberg e de Rham. La condizione riguarda l’intera famiglia $\mu_k$. Per il [teorema 3.4](https://arxiv.org/pdf/2505.09492#page=15), con azione hamiltoniana locale delle sezioni di un algebroide di Lie, decomposizione (3.4) e mappa momento omotopica locale, equivale a richiedere per ogni $a,b$
+
+$$
+d_M(s_\phi^*\mu_1(a))=0,\qquad
+s_\phi^*(\iota_{\xi_a}\iota_{\xi_b}\delta\gamma)=0 .
+$$
+
+La prima condizione esprime conservazione. La seconda valuta la corrente presimplettica **su due variazioni di simmetria**, usando le parti evolutive $\xi$. È un’uguaglianza locale di forme. Per provare che una trasformazione è nulla per la forma integrata sui dati bisogna invece accoppiarla con **ogni variazione ammessa** e controllare il bordo. Viceversa un integrale nullo su una sezione può nascondere una densità esatta ma diversa da zero.
+
+La [proposizione 3.5 e il teorema 3.6](https://arxiv.org/pdf/2505.09492#page=15) riguardano la preservazione di $Z_\mu$. Per il gruppo diffeologico il testo enuncia l’invarianza per la componente connessa per archi dell’identità e rinvia la prova al lavoro con Blohmann. Il [seminario di Blohmann](https://www.mpim-bonn.mpg.de/node/13319) discute la relatività generale metrica. Il settore interno di Lorentz in Palatini richiede una verifica propria.
+
+### 2. BMR seleziona quali coppie passano al quoziente
+
+Per l’[applicazione a Palatini](napoli-palatini.md#riduzione-bmr-di-palatini) il primo modello usa la legge di Gauss di Lorentz sui dati di una sezione chiusa. Il dossier esplicita ambiente, gruppo, ideale e parentesi dei generatori tangenziali. In quella sezione la lettera $M$ indica l’ambiente di BMR, qui indicato con $P$.
+
+Consideriamo una varietà pre-$n$-plettica $(P,\Omega)$ e un’azione infinitesimale tangente a $N$, con $\Omega$ invariante lungo $N$. Per leggere i criteri geometricamente supponiamo qui che $i:N\hookrightarrow P$ sia l’inclusione di una sottovarietà regolare chiusa. Scrivo $\mathcal D$ per il modulo delle direzioni fondamentali lungo $N$. In grado zero si parte da una coppia $(X,\alpha)$ con $\iota_X\Omega=-d_P\alpha$.
+
+| Controllo sulla coppia | Condizione nel caso regolare |
+| --- | --- |
+| Il flusso infinitesimo preserva il vincolo e si proietta | $X\vert_N$ è tangente e $[X,\xi_P]\vert_N\in\mathcal D$ per ogni generatore $\xi$ |
+| La forma è basica lungo il vincolo | $i^*(\iota_{\xi_P}\alpha)=0$ e $i^*(\mathcal L_{\xi_P}\alpha)=0$ |
+| La coppia riducibile rappresenta zero | $X\vert_N\in\mathcal D$ e $i^*\alpha=0$ |
+
+Le prime due righe sono condizioni indipendenti, come mostra l’[esempio 3.19](https://arxiv.org/pdf/2206.03137#page=15). L’ultima definisce in grado zero l’ideale delle osservabili banali. Poiché questo è un ideale $L_\infty$, cambiare un rappresentante per un suo elemento lascia invariata la classe delle parentesi. Le [definizioni 3.12, 3.14, 3.18 e 3.21–23](https://arxiv.org/pdf/2206.03137#page=14) usano ideali di annullamento anche per $N$ singolare.
+
+**Il risultato utilizzabile.** Per il [§3.5 e il teorema 3.40](https://arxiv.org/pdf/2206.03137#page=21), se $G$ è connesso, $N$ è una sottovarietà regolare chiusa e invariante, l’azione su $N$ è libera e propria e $\Omega$ è riducibile, si ottiene un morfismo stretto iniettivo
+
+$$
+\frac{\mathrm{Ham}_\infty(P,\Omega)_{[N]}}{I_{\mathrm{Ham}_\infty}(N)}
+\hookrightarrow \mathrm{Ham}_\infty(N/G,\Omega_N).
+$$
+
+Questo identifica le osservabili che discendono dall’ambiente. La suriettività e l’applicazione a spazi diffeologici di campi richiedono argomenti ulteriori. In particolare, **esattezza e annullamento lungo il vincolo sono proprietà diverse**. Una forma esatta può avere restrizione diversa da zero. L’eventuale passaggio alla coomologia del complesso è un’altra operazione.
+
+### 3. Dove interviene davvero la componente superiore
+
+Nella convenzione di [Bernardy, eq. (2.6)](https://arxiv.org/pdf/2505.09492#page=7), per generatori fissati,
+
+$$
+\ell_2(\mu_1(a),\mu_1(b))-\mu_1([a,b])=-d_{\rm tot}\mu_2(a,b).
+$$
+
+Qui $d_{\rm tot}$ è il differenziale esterno sullo spazio dei jet, somma delle parti orizzontale e verticale. Dopo pullback lungo una sezione olonoma e integrazione su una sezione compatta orientata $\Sigma$, Stokes dà
+
+$$
+\int_\Sigma s_\phi^*\!\left(\ell_2(\mu_1(a),\mu_1(b))-\mu_1([a,b])\right)
+=-\int_{\partial\Sigma}s_\phi^*\mu_2(a,b).
+$$
+
+In quattro dimensioni si integrano 3-forme su $\Sigma$ e una 2-forma sul suo bordo. Se $\Sigma$ è chiusa, il difetto integrato sparisce. Per leggere il membro sinistro come una parentesi fra **cariche hamiltoniane** bisogna ancora provare che la trasgressione rispetti le parentesi, fissare il comportamento della sezione sotto le simmetrie e controllare l’integrabilità. L’identità dà un test preciso per la componente binaria. Non dimostra la compatibilità a tutti gli ordini.
+
+## Un primo test in Palatini
+
+**Inizierei dalle rotazioni interne di Lorentz.** Lasciano invariata $g=e^*\eta$ e permettono di testare cosa accade alle variabili in più nella formulazione tetradica. Qui si usa la convenzione di Oliveri e Speziale per $j$, tenendo separato il segno della componente orizzontale di $\mu_1$ in Blohmann. Per una trasformazione con parametro $\lambda$ indipendente dai campi uso $\delta_\lambda e=\lambda e$, $\delta_\lambda\omega=-D_\omega\lambda$. Con $B_{IJ}=\tfrac12\epsilon_{IJKL}e^K\wedge e^L$ e potenziale tetradico $\theta=B_{IJ}\wedge\delta\omega^{IJ}$, sulle soluzioni e per una variazione linearizzata ammessa, [Oliveri–Speziale, (VI.20) e (VI.23)–(VI.28)](https://arxiv.org/pdf/1912.01016#page=28) ottengono le seguenti formule. Il simbolo $\simeq$ indica la restrizione alle soluzioni.
+
+$$
+j_\lambda\simeq-d_M(B_{IJ}\lambda^{IJ}),\qquad
+\Omega_\Sigma(\delta,\delta_\lambda)\simeq
+-\int_{\partial\Sigma}\lambda^{IJ}\delta B_{IJ}.
+$$
+
+- **Sezione chiusa o parametro nullo al bordo.** L’accoppiamento si annulla. Resta da controllare la tangenza ai vincoli e alle condizioni al contorno. L’esattezza di $j_\lambda$ lascia aperta la condizione locale di Bernardy sulla doppia contrazione.
+- **Parametro libero al bordo.** Se la variazione di carica è diversa da zero per qualche variazione ammessa, la trasformazione non è nel nucleo di questa forma. Con il potenziale corretto di (VI.19), gli autori mostrano invece la cancellazione delle cariche interne di Lorentz. Bisogna dichiarare quale problema al bordo si sta riducendo.
+- **Due termini di bordo da tenere distinti.** $B_{IJ}\lambda^{IJ}$ è il potenziale della corrente di un solo generatore. $\mu_2(a,b)$ misura il difetto di compatibilità con la parentesi per due generatori. Per studiare il secondo sceglierei anche una simmetria che muova la base. Nella costruzione per contrazioni con $L+\gamma$, se $\gamma$ ha grado verticale uno, due contrazioni puramente verticali danno zero. Questo controllo di grado riguarda quella specifica costruzione, senza presumere che sia applicabile a Palatini.
+
+### Come impostare il confronto senza identificare gli spazi
+
+1. **Sul fibrato dei multimomenti.** Per il fibrato $E$ delle configurazioni $(e,\omega)$ su $M$, partire da $P=\Lambda^4_1T^*E$ con forma tautologica $\Theta$. Il [§4.4 di BMR, lemmi 4.19–20 e teorema 4.21](https://arxiv.org/pdf/2206.03137#page=33) fornisce candidati espliciti $(\widetilde v,-\iota_{\widetilde v}\Theta)$ nella convenzione $\Omega=-d\Theta$ del dossier (in BMR $\Omega=d\theta$, dunque $\theta=-\Theta$) per $v$ proiettabile che preserva il modulo fondamentale. La riducibilità dimostrata lì riguarda il livello zero della mappa momento canonica dell’azione sollevata. Il vincolo primario di [Vey, (36)–(37)](https://arxiv.org/pdf/1404.3546#page=16) fissa invece $p_e=0$ e $p_\omega$ in funzione di $e$. Per il sollevamento canonico di Lorentz il [test sul grafico primario](napoli-palatini.md#test-di-orizzontalità-della-5-forma) dà invarianza e fallimento dell’orizzontalità della 5-forma. Il [controllo sulle singole coppie](napoli-palatini.md#6-osservabili-riducibili-e-banali-per-la-5-forma) distingue le correnti escluse, le coppie banali e le classi non nulle. Il [controllo analitico del rango](napoli-palatini.md#il-rango-su-tutto-il-grafico-di-legendre) usa la libertà del primo jet locale di Lorentz e l’invertibilità della tetrade. L’annullamento di $U_N$ riguarda il grafico esteso, prima della trasgressione e delle equazioni del moto.
+2. **Sui jet.** Per le correnti esplicite confrontare [Berra-Montiel, Cortes-Cruz e Molgado, (84)](https://arxiv.org/pdf/2606.31070#page=24), che lavorano senza bordo. Per applicare Bernardy serve una mappa momento omotopica locale per l’azione scelta su $(e,\omega)$. Verificare l’invarianza di una forma di Lepage appropriata o costruire le componenti mancanti. La mappa covariante e la costruzione metrica di Blohmann danno due riferimenti distinti. Testare le due condizioni del teorema 3.4 prima di postulare che una soluzione appartenga a $Z_\mu$.
+3. **Sulla sezione.** Per i campi che superano questi test, confrontare la corrente ottenuta tramite la trasformazione di Legendre con la sua rappresentante sui jet. Integrare inizialmente su $\Sigma$ chiusa. Verificare se il risultato dipende solo dai dati in $M_\infty$ e se è costante lungo il nucleo scelto. Ripetere con bordo tenendo i termini di superficie. Sullo spazio dei dati con una 2-forma si studiano funzioni e una parentesi binaria. Le componenti superiori restano da seguire a livello delle correnti locali.
+
+**Primo obiettivo circoscritto.** Per una coppia di generatori ammessi che preservano la sezione, confrontare la classe della parentesi delle correnti con la parentesi delle cariche ridotte, specificando in quale passaggio si usa un termine esatto, un elemento dell’ideale BMR o una condizione al bordo. Poiché per Lorentz fallisce l’orizzontalità della 5-forma sul solo vincolo primario, partirei dalla legge di Gauss sui dati della sezione e confronterei le correnti ammissibili con le cariche così ridotte. È una domanda per il progetto, distinta dall’esistenza della connessione piatta congetturata nel §2.4 del lavoro di Napoli.
+
+### Risposta alla domanda sul contributo personale
+
+> The Naples construction gives a constrained space of data and identifies candidate gauge directions. I would start from one step earlier, with local Hamiltonian currents. Bernardy explicitly asks how her reduction of fields compares with our reduction of observables. The distinction I would test in Palatini gravity is between an exact current and a trivial observable. A Lorentz current can be exact on shell and still carry a surface charge. In our construction I must also check that the Hamiltonian vector field projects and that the form is basic along the constraint. My first goal would be to compare the two brackets for a fixed pair of admissible symmetries, first on a closed slice and then with a boundary.
 
 ## Rassegna ragionata di Alessandro Zampini
 
@@ -68,7 +150,7 @@ Per i lavori centrali sono stati esaminati i passaggi citati sopra. Le altre sch
 
 ### Campi, simmetrie e riduzione
 
-- **01 · 2023** [Spazio delle soluzioni III. Palatini](https://arxiv.org/abs/2311.15714). La mappa di Palatini vincola il momento. Il nucleo della forma finale e il problema della proiettabilità portano alle due domande della slide 12.
+- **01 · 2023** [Spazio delle soluzioni III. Palatini](https://arxiv.org/abs/2311.15714). La mappa di Palatini vincola il momento. Il calcolo formale del nucleo è il riferimento per la slide 11. La slide 12 propone un test sulle osservabili ridotte. La proiezione della parentesi in §2.4 è un problema distinto.
 - **02 · 2022** [Spazio delle soluzioni I. Dalla particella a Maxwell](https://arxiv.org/abs/2208.14136). Il §6.3 illustra il ruolo della connessione piatta in gauge di Coulomb. È il caso di controllo per capire dove vive la parentesi.
 - **03 · 2022** [Spazio delle soluzioni II. Gauge non abeliano](https://arxiv.org/abs/2208.14155). I §§1.2.1–3 spiegano come l’immersione coisotropa permetta di lavorare sullo spazio esteso anche quando il problema di Gribov ostacola una scelta globale di gauge.
 - **04 · 2021** [Simmetrie e parentesi covarianti su varietà presimplettiche](https://arxiv.org/abs/2111.13066). Per Klein–Gordon e Maxwell, mappa momento, correnti energia-impulso e cariche permettono di confrontare una parentesi fra funzioni con le parentesi superiori fra correnti.
