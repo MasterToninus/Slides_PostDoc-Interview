@@ -1,10 +1,16 @@
 # Il colloquio postdoc in matematica pura
 
-[Leggibilità, profilo cronologico e prova di condivisione](slide-visibility.md)
+Qui trovi le indicazioni su stile, durata e contenuti. La [scheda scientifica di ciascun talk](../README.md#interazioni-scientifiche) raccoglie i lavori degli interlocutori, i possibili temi comuni e i calcoli di supporto. Per i requisiti ufficiali consulta [bandi e convocazioni](../selection-guidelines/README.md).
+
+| Per preparare… | Materiali |
+| --- | --- |
+| Stile e leggibilità | [Tema, profilo, blocchi matematici, citazioni e condivisione](slide-visibility.md) |
+| Durata e ordine dei contenuti | [Base da 15 minuti](../interview-structure.md) · [Prova cronometrata](#prova-cronometrata) |
+| Milano-Bicocca | [Scaletta approvata, tempi e appendice](2026-Bicocca.md) · [Revisione del 15 dicembre](2026-Bicocca-revisione.md) |
+| Napoli Federico II | [Scaletta, varianti orali e riserva](2026-Napoli.md) · [Quattro domande di prova](2026-Napoli.md#quattro-domande-di-prova) |
+| Prove orali | [Due prove per dicembre 2026](dicembre-2026.md) |
 
 **Un problema, un risultato proprio, un prossimo passo.** Un matematico fuori settore deve saper ripetere la domanda. Uno specialista deve capire quale ostacolo hai superato e quale ipotesi ti è servita.
-
-[Due prove per dicembre 2026](dicembre-2026.md) · [Dossier Palatini](napoli-palatini.md) · [Convocazioni e commissioni](../selection-guidelines/README.md)
 
 ## Prima di scegliere le slide
 

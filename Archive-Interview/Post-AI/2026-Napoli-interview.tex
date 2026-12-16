@@ -2,9 +2,10 @@
 %| NOTE: Optional English slides for Federico II, IPD-07-2026-DMA. Draft.
 %|       File: 2026-Napoli-interview.tex
 %| DATE: 2026-12-16 (adaptation for the interview on 17 December 2026)
+%|       2026-12-16 (author approved the displayed text through slide 6)
 %| Author: Antonio Michele Miti (research, source talks and selection)
 %| Credits: Bicocca at 1171d56, Corpus, Napoli draft of 14 December,
-%|          call pp. 2--4 and docs/guidelines/napoli-palatini.md.
+%|          call pp. 2--4 and docs/ai-science/2026-Napoli.md.
 %|          Codex adapted the selection, English text, notes and LaTeX.
 %|          2026-12-16: removed frame 3 and revised the two Napoli
 %|          frames with Codex using the call, Vey and Ciaglia et al.
@@ -18,6 +19,19 @@
 %|          revised the gauge and quotient discussion and corrected
 %|          signs, degrees, hypotheses and notes in this copy (AI-0064).
 %|          Corpus frame 28 (GIMMSY) added at the author's request.
+%|          2026-12-16: Codex revised slides 10--11 and notes on Blohmann's
+%|          metric jets, Palatini multiphase space, tetrad gauge freedom
+%|          and the differential order of the two Lagrangians. Codex
+%|          simplified the propositions, clarified the bundles on slide 11
+%|          and shortened the remark and slide 10 definition as requested.
+%|          2026-12-16: Codex revised slide 12 and notes on the Lorentz action
+%|          and simplified the comomentum formula and reduction questions
+%|          at the author's request.
+%|          2026-12-16: Codex set the quotient on slide 5 in words
+%|          supplied by the author.
+%|          2026-12-16: Codex shortened the cover location as requested.
+%|          2026-12-16: Codex drafted the example and notes for appendix 37
+%|          on the presymplectic constraint algorithm at the author's request.
 %|          ChatGPT generated the MultiPlexus cover and appendix artwork.
 %+------------------------------------------------------------------------+
 % Previous Napoli draft and technical credits
@@ -50,7 +64,7 @@
 \title{Postdoc Interview}
 \author{Antonio Michele Miti}
 \date{17 December 2026}
-\newcommand{\interviewlocation}{Napoli Federico II (Teams)}
+\newcommand{\interviewlocation}{Napoli Federico II}
 
 \begin{document}
 
@@ -60,7 +74,8 @@
 
 % Rehearsal plan only. The call sets no talk or Q&A duration.
 % 1:45 + 3:45 + 2:25 + 4:15 = 12:10, excluding transitions and questions.
-% Review colours apply to the Napoli changes. The common text is from Bicocca.
+% Antonio approved the displayed text through slide 6 (PDF pp. 1--8).
+% Codex removed the review colour there. Notes retain their review status.
 \section{Research Context} % 1:45
 
 % Author's slide. Research context, 0:35.
@@ -132,7 +147,7 @@
         \makebox[.65\linewidth][l]{$\omega$ is a symplectic form.}
       \item[$\bullet$] $n=\dim M-1$ \hfill $\Rightarrow$\quad
         \makebox[.65\linewidth][l]{$\omega$ is a volume form.}
-      \item[$\bullet$] \drafttext For $1\le n\le\dim Q$, the multicotangent bundle
+      \item[$\bullet$] For $1\le n\le\dim Q$, the multicotangent bundle
         $\Lambda^n T^\ast Q$ is naturally $n$-plectic
         \emph{(cf. the \href{https://arxiv.org/abs/physics/9801019}{GIMMSY}
         construction for classical field theories)}.
@@ -202,12 +217,12 @@
   \small
   \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
   \begin{defblock}[Reduced $L_\infty$-algebra of observables]
-    {\drafttext Let $\mathfrak g$ act tangentially to $N\subset M$ and preserve $\omega$ along $N$.}
+    {Let $\mathfrak g$ act tangentially to $N\subset M$ and preserve $\omega$ along $N$.}
     \[
       \mathrm{Ham}_\infty(M,\omega)_N
-      := \mathrm{Ham}_\infty(M,\omega)_{[N]}\big/I(N).
+      = \text{reducible forms modulo the vanishing ideal}.
     \]
-    {\drafttext \textbf{Regular case.} Let $G$ be connected and $N$ a closed
+    {\textbf{Regular case.} Let $G$ be connected and $N$ a closed
     invariant submanifold. If $G$ acts freely and properly on $N$
     and $j^*\omega=\pi^*\omega_N$, we obtain a strict $L_\infty$-embedding}
     \[
@@ -454,132 +469,148 @@
 
 \section{Research perspectives at~Federico~II} % 4:15
 
-% Project keywords, 1:00. IPD-07-2026-DMA, pp. 2--3.
-\begin{frame}{Hamiltonian analysis of Einstein's equations}
-  \begin{block}{Covariant Hamiltonian field theory\hfill
-    \href{https://www.unina.it/documents/d/guest/IR_MA_IPD_2026_07_bando\#page=2}{\footnotesize IPD-07-2026-DMA}}
-    \drafttext How can we describe gravity on spacetimes that are
-    \textbf{not globally hyperbolic}?
-  \end{block}
+% Space-time kinematics, 1:00.
+% Bernal--Sanchez, section 2. Blohmann, sections 1.2 and 3.1,
+% Theorems 4.1--4.2 and equations (8)--(9), (25), (30).
+\begin{frame}{Space-time kinematics}
+  \begin{defblock}[Spacetime]
+    \drafttext A spacetime $(M,g)$ is a time-oriented Lorentzian four-manifold.
+    \[
+      g\in\Gamma(\mathrm{Lor}(M)),\qquad
+      \mathrm{Lor}(M)_x=\{b\in S^2T_x^*M\mid
+        \operatorname{sign}(b)=(-{+}{+}{+})\}.
+    \]
+  \end{defblock}
   \vfill
-  \begin{block}{From Yang--Mills theory to Palatini gravity}
-    \drafttext Start with Yang--Mills theory on \textbf{jet bundles}.
-    Take the \textbf{topological limit} and impose the
-    \textbf{Palatini constraint} on the momenta.
-  \end{block}
+  \begin{propblock}[Premultisymplectic structure]
+    \drafttext The Hilbert--Einstein Lagrangian is of \textbf{order~II} in the metric $g$.\\
+    Its Lepage four-form $\Theta_{\rm EH}$ induces a closed five-form on metric jets.
+    \[
+      \mathcal J=J^\infty\mathrm{Lor}(M),\qquad
+      \Omega_{\rm EH}=(d+\delta)\Theta_{\rm EH}\in\Omega^5(\mathcal J).
+    \]
+  \end{propblock}
   \vfill
-  \begin{block}{Three geometric questions}
-    \begin{enumerate}\setlength{\itemsep}{.3em}
-      \drafttext
-      \item Can we run the \textbf{presymplectic constraint algorithm}
-        globally on Hilbert manifolds?
-      \item Which \textbf{gauge symmetries} span the presymplectic kernel?
-        What role do Lorentz rotations and boundary diffeomorphisms play?
-      \item What geometry does the \textbf{space of fields modulo gauge} carry?
-    \end{enumerate}
-  \end{block}
-  \note{\drafttext The starting point is a difficulty with initial data.
-  Without a global Cauchy surface, we cannot assume that data on a
-  hypersurface determine a global solution, even up to gauge.
-  A covariant description on jets still makes sense.
+  \begin{propblock}[Homotopy comomentum map\hfill
+    {\small\emph{(\href{https://arxiv.org/pdf/2103.07670\#page=25}{Blohmann})}}]
+    \drafttext\centering
+    The lifted action of spacetime vector fields on $J^\infty\mathrm{Lor}(M)$\\
+    admits a \textbf{homotopy comomentum map}.
+  \end{propblock}
+  \note{\drafttext A Cauchy hypersurface meets every inextendible
+  timelike curve exactly once. The project asks how to formulate
+  Hamiltonian dynamics without assuming such a hypersurface exists.
   \par\smallskip
-  The project led by D.~Franco asks for a global analysis of the
-  constraints. I would specify the Sobolev spaces and boundary traces
-  before checking whether $\iota_X\Omega=dH$ admits tangent solutions.
-  For a weak form, annihilating the kernel alone need not suffice.
+  Fix $M$ and solve for the metric $g$. In vacuum with cosmological
+  constant $\Lambda=0$, the equation is $\operatorname{Ric}(g)=0$.
+  With matter, we would solve for the geometry and matter together.
   \par\smallskip
-  On the final constraint surface I would test internal Lorentz
-  transformations and possible boundary diffeomorphisms separately.
-  The choice of admissible variations matters for the quotient.
-  How does the tetrad constrain the momentum?}
+  Scalar curvature contains second derivatives of the metric.
+  The Hilbert--Einstein Lagrangian thus depends only on the second
+  jet, even though we work on infinite jets. Adding a boundary form
+  gives the Lepage four-form. Here $d$ is horizontal and $\delta$
+  vertical. Higher jet directions lie in the kernel of the five-form.
+  \par\smallskip
+  The lifted action preserves the Lepage form. Successive contractions
+  give the four components of the comomentum map. On a metric section
+  the first component gives minus the Noether current. On solutions
+  that current is exact, so its charge is a boundary integral.
+  Which symmetries become visible when we change the field variables?}
 \end{frame}
 
-% Ciaglia et al., sections 2.2--2.3, (34)--(35), (53)--(62).
-% Palatini and the final constraint manifold, 1:30.
-\begin{frame}{Which transformations are gauge in Palatini gravity?}
-  \begin{block}{Constrained Yang--Mills theory\hfill\paperlink{2311.15714}}
-    \drafttext F.~M.~Ciaglia and coauthors impose the momentum
-    constraint \textbf{before} variation. In coframe notation,
+% Standard tetrad definition. See Baez, gr-qc/9410018, pp. 3--4.
+% Palatini--Cartan bundles and tetrad freedom, 1:30.
+\begin{frame}{Tetrads and connections in Palatini gravity}
+  \begin{defblock}[Tetrad bundle]
+    \drafttext Fix $V\simeq TM$ with a fibrewise Minkowski metric $\eta$.\\
+    A tetrad is a section $e$ of the bundle $\mathcal T\to M$.
     \[
-      S_{\rm P}[e,\omega]=\int_M B_{IJ}(e)\wedge F_\omega^{IJ},
-      \qquad B_{IJ}(e)=\tfrac12\epsilon_{IJKL}e^K\wedge e^L.
+      \mathcal T=\mathrm{Iso}^{+}(TM,V),\qquad
+      e_x:T_xM\xrightarrow{\sim}V_x,\qquad g=e^*\eta .
     \]
-  \end{block}
+  \end{defblock}
   \vfill
-  \begin{block}{The final constraint manifold}
-    \drafttext The presymplectic algorithm selects data on $\Sigma$
-    that admit tangent evolution. On the final manifold, test only
-    against variations tangent to the constraints.
+  \begin{propblock}[Palatini--Cartan multiphase space]
+    \drafttext Let $P\to M$ be the oriented orthonormal frame bundle of $(V,\eta)$\\
+    and $C(P)\to M$ the bundle of principal connections on $P$.\\
+    With $e$ and $\omega\in\Gamma(C(P))$ independent, the Lagrangian is of \textbf{order~I}.
+    \par\smallskip
+    The extended multiphase space $Z$ is the bundle of four-forms on $Y$
+    that vanish on pairs of vertical vectors for $Y\to M$. Its tautological four-form
+    $\Theta$ defines a $4$-plectic structure.
     \[
-      i_\infty:M_\infty\hookrightarrow M_{\rm ext},\qquad
-      \Omega_\infty=i_\infty^*\Omega_{\rm ext},\qquad
-      K=\ker\Omega_\infty.
+      Y=\mathcal T\times_M C(P),\qquad
+      Z=\Lambda^4_1 T^*Y,\qquad \Omega=-d\Theta\in\Omega^5(Z).
     \]
-  \end{block}
+  \end{propblock}
   \vfill
-  \begin{upshotblocktitle}[The role of boundary conditions]
-    \drafttext Which infinitesimal Lorentz transformations and
-    diffeomorphisms of $\Sigma$ preserve the allowed data and generate
-    directions in $K$?
-  \end{upshotblocktitle}
-  \note{\drafttext The call and the paper share the same starting point.
-  An independent momentum in the topological theory would give
-  $F_\omega=0$. Restricting it first gives the Palatini equations.
-  For an invertible coframe the connection is torsion-free on shell.
+  \begin{remblock}[Freedom in the choice of tetrad]
+    \drafttext Different tetrads can induce the same Lorentzian metric $g=e^*\eta$.
+  \end{remblock}
+  \note{\drafttext The plus sign in $\mathrm{Iso}^+(TM,V)$ selects
+  orientation-preserving tetrads. A frame in $P_x$ identifies Minkowski
+  space with $V_x$. A tetrad identifies $T_xM$ with $V_x$ and pulls
+  $\eta$ back to a metric on $M$.
   \par\smallskip
-  The paper uses an inverse tetrad and a density. The authors run the
-  algorithm formally on extended data and find internal Lorentz
-  generators and transformations generated by divergence-free vector
-  fields on the slice. Extending this analysis to Hilbert manifolds
-  requires control of domains, traces and tangency at each step.
+  A section of $C(P)$ specifies a principal connection on $P$.
+  A section of $Y\to M$ is a pair $(e,\omega)$ of independent fields.
+  In $B_{IJ}(e)\wedge F_\omega^{IJ}$
+  only the curvature contains derivatives, through $d\omega$.
+  In vacuum with invertible $e$, solving $D_\omega e=0$ for $\omega$
+  and substituting back recovers the second-order Einstein equations.
   \par\smallskip
-  G.~Canepa, A.~S.~Cattaneo and M.~Schiavina start with tangential
-  data. Their initial kernel consists of shifts $(0,v)$ with $e\wedge v=0$.
-  Here the test is on the final constraint manifold. Which functions
-  are constant along its gauge directions?}
+  At $y\in Y$, a multimomentum $z\in Z_y$ is a four-form on $T_yY$.
+  The subscript $1$ means that inserting two vectors tangent to
+  the fibre of $Y\to M$ gives zero.
+  \par\smallskip
+  If $h$ preserves $\eta$, then $(he)^*\eta=e^*\eta$.
+  For $h_t=\exp(t\lambda)$, write $\delta_\lambda e=\lambda e$
+  and $\delta_\lambda\omega=-D_\omega\lambda$.
+  How does this freedom act on the multiphase space?}
 \end{frame}
 
-% BMR, sections 3.2 and 3.5. Bernardy, section 4. Blohmann, Theorems 4.1--4.2.
-% From gauge to the quotient, 1:45.
-\begin{frame}{Which observables survive gauge reduction?}
-  \begin{block}{From currents to functions on constrained data}
-    \drafttext Suppose a current $j$ defines a charge on $M_\infty$.
-    For the charge to descend, it must be constant along gauge orbits.
+% Local Lorentz action and reduction, 1:45. See docs/ai-science/2026-Napoli.md, BMR section 5.
+% GIMMSY I, (4B.2)--(4B.3). CFRZ, section 8.1. BMR, sections 3.2--3.3 and 4.4.
+\begin{frame}{From tetrad gauge freedom to reduction}
+  \begin{defblock}[Local Lorentz action]
+    \drafttext The gauge group $\operatorname{Aut}_M(P)$ acts on the tetrad $e$
+    and the connection $\omega$ while preserving the metric $g$.
+    \par\smallskip
+    Its canonical lift to $(Z,\Omega)$ preserves the tautological form $\Theta$.
+  \end{defblock}
+  \vfill
+  \begin{propblock}[Homotopy comomentum map]
+    \drafttext The lifted action admits a \textbf{strict} homotopy comomentum map.
     \[
-      Q_j[\phi]=\int_\Sigma j[\phi],
-      \qquad dQ_j(U)=0\quad\text{for all }U\in K.
+      \mu_1(\lambda)=-\iota_{\lambda_Z}\Theta .
     \]
-  \end{block}
+  \end{propblock}
   \vfill
-  \JournalWork{C.~Blacker and L.~Ryvkin}{2206.03137}
-  \begin{block}{Reduction of observables}
-    \drafttext Trivial observables form an ideal in the algebra of
-    reducible observables. This makes the reduced brackets
-    independent of representatives.
-  \end{block}
-  \vfill
-  \begin{outlookblock}[A first test for Palatini gravity]
-    \proposaltext When does the surface term
-    $Q_{j+d\beta}-Q_j=\int_{\partial\Sigma}\beta$ vanish?
-    For charges that descend, do their Hamiltonian generators project
-    to the quotient?
+  \begin{outlookblock}[Reduction by the Lorentz gauge group]
+    \proposaltext Can we reduce the $L_\infty$-algebra of observables on $Z$?
+    \par\smallskip
+    Does reduction on a hypersurface $\Sigma$ give the same brackets?
   \end{outlookblock}
-  \note{\drafttext My closest connection to the project is the passage
-  from gauge directions to the quotient. A charge must first depend
-  only on the chosen data. Its differential tests the connected gauge
-  directions. Discrete symmetries require a separate check.
+  \note{\drafttext Two tetrads can give the same metric. A local Lorentz
+  transformation changes the tetrad and the connection while fixing
+  each point of spacetime. Its
+  \href{https://arxiv.org/pdf/physics/9801019\#page=39}{canonical lift}
+  to the multiphase space preserves $\Theta$.
   \par\smallskip
-  J.~Bernardy asks how her reduction of fields compares with our
-  reduction of observables. On slide 5 the ideal makes the bracket
-  independent of representatives. Applying this idea here requires
-  a choice of admissible functionals and projectable generators.
-  The algebraic theorem alone gives no Hilbert manifold structure.
+  Here $\lambda$ is an infinitesimal Lorentz transformation and
+  $\lambda_Z$ is its generator on $Z$. We use $\exp(-t\lambda)$
+  so that the infinitesimal action preserves Lie brackets.
+  Contracting the invariant primitive $-\Theta$ with $\lambda_Z$
+  gives a Hamiltonian three-form. The map is strict because inserting
+  two such generators into $\Theta$ gives zero.
   \par\smallskip
-  \proposaltext For a fixed Lorentz parameter $\lambda$, the bare
-  tetrad potential gives a surface term $-\int_{\partial\Sigma}
-  \lambda^{IJ}\delta B_{IJ}$ on shell. It vanishes if $\lambda$ has
-  interior support. For spacetime symmetries I would compare with
-  C.~Blohmann's metric currents. They cannot detect internal rotations.}
+  \proposaltext I would compare two ways of computing brackets.
+  First, apply the
+  \href{https://arxiv.org/pdf/2206.03137\#page=16}{reduction of observables}
+  from slide~5, developed with C.~Blacker and L.~Ryvkin, then integrate
+  the reduced currents over $\Sigma$. Alternatively, start with the
+  data on $\Sigma$ and reduce by the gauge symmetry there.
+  When do these two procedures give the same brackets?}
 \end{frame}
 
 \section*{Appendix}
@@ -1121,8 +1152,8 @@ lie in the presymplectic kernel on the final constraint manifold.
 \endgroup
 
 % Napoli technical appendix. Continue after the printed Corpus number 28.
-% Sources and conventions: docs/guidelines/napoli-palatini.md and
-% docs/guidelines/napoli-zampini-blohmann.md. No time in the main talk.
+% Sources and conventions: docs/ai-science/2026-Napoli.md
+% (Palatini, Zampini and Blohmann). No time in the main talk.
 \setcounter{framenumber}{28}
 
 % G. Canepa, A. S. Cattaneo and M. Schiavina, section 2.1, equation (1).
@@ -1422,6 +1453,61 @@ lie in the presymplectic kernel on the final constraint manifold.
   Exactness of a current alone does not place the corresponding
   observable in the vanishing ideal. Identifying the integrated
   bracket with a Poisson bracket requires a separate check.}
+\end{frame}
+
+% Appendix 37. Gotay--Nester--Hinds algorithm, strict tangency version.
+% Sign as on slide 2. See Gotay--Nester, section V, and Q&A 2 for Hilbert spaces.
+\begin{frame}{The presymplectic constraint algorithm}
+  \begin{defblock}[Solvability and tangency]
+    \drafttext Take a Hamiltonian $H$ and a closed, possibly degenerate $2$-form $\Omega$ on $M_0$.\\
+    At each step, keep the points that admit a velocity tangent to $M_r$.
+    \[
+      M_{r+1}=\bigl\{x\in M_r\mid
+      \exists\, X\in T_xM_r,\quad \iota_X\Omega_x=-dH_x\bigr\}.
+    \]
+    Test the equation on all of $T_xM_0$. Stop if $M_{r+1}=M_r=:M_\infty$.
+  \end{defblock}
+  \vfill
+  \begin{exblock}[How tangency produces new constraints]
+    \drafttext On $\mathbb R^3$ with coordinates $(q,p,u)$, take
+    $\Omega=dp\wedge dq$ and $H=\tfrac12p^2+uq$.\\
+    Since $\partial_u\in\ker\Omega$, the equation requires $\partial_u H=q=0$.
+    \[
+      \underbrace{q=0}_{\text{solvability}}
+      \ \xrightarrow{\ \dot q=p\ }\
+      \underbrace{p=0}_{\text{preserve }q=0}
+      \ \xrightarrow{\ \dot p=-u\ }\
+      \underbrace{u=0}_{\text{preserve }p=0}
+    \]
+  \end{exblock}
+  \vfill
+  \begin{outlookblock}[Palatini gravity]
+    \drafttext Restrict the two-form on data over $\Sigma$ to the final set $M_\infty$.\\
+    \proposaltext Which Lorentz generators lie in the kernel of this restriction?
+  \end{outlookblock}
+  \note{\drafttext The
+  \href{https://www.pims.math.ca/~gotay/Lowell.pdf\#page=9}{Gotay--Nester--Hinds algorithm}
+  starts with a possibly degenerate two-form. A velocity may fail to exist.
+  If one exists, can we choose it to preserve all constraints found so far?
+  Assume each $M_r$ is a smooth submanifold.
+  \par\smallskip
+  In the example, compare coefficients in Hamilton's equation.
+  \[
+    \dot p\,dq-\dot q\,dp=-p\,dp-u\,dq-q\,du .
+  \]
+  The left side has no $du$ term, so $M_1$ is the plane $q=0$.
+  To stay in this plane we need $\dot q=p=0$, leaving the $u$-axis $M_2$.
+  To stay on that axis we need $\dot p=-u=0$. Thus $M_3$ is the origin.
+  The zero velocity solves the equation there, so $M_4=M_3$.
+  \par\smallskip
+  In \href{https://arxiv.org/pdf/1306.5854\#page=31}{Hilbert spaces},
+  check the domain and range of $\Omega^\flat$ (reserve slide~2).
+  A pointwise solution need not give a smooth flow.
+  \par\smallskip
+  \proposaltext For \href{https://arxiv.org/pdf/2311.15714\#page=11}{Palatini gravity},
+  fix the boundary conditions on $\Sigma$. Test each allowed Lorentz
+  generator against all variations tangent to $M_\infty$.
+  Can a boundary charge survive?}
 \end{frame}
 
 \begin{frame}{How I used AI to prepare this talk}

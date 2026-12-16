@@ -6,6 +6,8 @@ The [pre-AI archive](Archive-Interview/Pre-AI/) holds the earlier interviews. Sa
 
 ## Preparing a 2026 interview
 
+The [documentation index](docs/README.md) links every archived talk to its [scientific dossier](docs/README.md#interazioni-scientifiche). Use the [presentation guidelines](docs/guidelines/README.md) for slide style, timing, content and rehearsal, and the [selection records](docs/selection-guidelines/README.md) for official requirements and approval status.
+
 | Source | Purpose |
 | --- | --- |
 | [Corpus-interview.tex](Corpus-interview.tex) | Author-maintained collection of reusable frames and visual reference for new slides. |

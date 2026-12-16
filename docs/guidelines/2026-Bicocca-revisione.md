@@ -2,7 +2,9 @@
 
 **Bozza del 15 dicembre · Antonio Michele Miti · 15 minuti per l’esposizione**
 
-[Scaletta, fonti e stato delle approvazioni](../selection-guidelines/2026-Bicocca-info.md) · [Sorgente Beamer](../../Archive-Interview/Post-AI/2026-Bicocca-interview.tex)
+[Scaletta e tempi](2026-Bicocca.md) · [Interazioni e fonti](../ai-science/2026-Bicocca.md) · [Stato delle approvazioni](../selection-guidelines/2026-Bicocca-info.md) · [Sorgente Beamer](../../Archive-Interview/Post-AI/2026-Bicocca-interview.tex)
+
+Questa scheda conserva le decisioni prese sulle singole varianti. Nella versione finale approvata la slide 12 mostra Falqui e Lorenzoni nel primo blocco e Ricca nel secondo. Cristadoro compare nelle note.
 
 ## Come usare questa scheda
 
@@ -42,15 +44,7 @@ I divisori occupano le pp. 2, 4, 8, 12 e 16. La parte da esporre finisce a p. 17
 
 ## Prima decisione · quale interazione proporre a Cristadoro?
 
-Il testo attuale passa dalla dispersione ai tempi di uscita senza dire quale informazione viene perduta. Il caso più vicino alla domanda della copertina è un sistema periodico. Due posizioni che differiscono per una cella vengono identificate. Una traiettoria può allora chiudersi nel quoziente pur avendo cambiato cella.
-
-| Punto di contatto | Dato già presente nella letteratura | Possibile contributo da discutere | Valutazione |
-| --- | --- | --- | --- |
-| Trasporto periodico | [R. Artuso e G. Cristadoro, eq. (2)–(7) e fig. 1](https://arxiv.org/pdf/nlin/0302013#page=1) distinguono posizione nella cella e indice della cella. A un’orbita periodica associano lo spostamento intero. | Distinguere le osservabili definite sul quoziente dai dati che richiedono anche i salti lungo la traiettoria. Confrontare lo spostamento netto e il primo attraversamento. | **Prima scelta.** La riduzione è visibile già nel modello. |
-| Mappa che preserva l’area | [R. Artuso, L. Cavallasca e G. Cristadoro, §V, eq. (29)](https://adams.dm.unipi.it/~fismat/papers/Cristadoro/paper.pdf#page=6) aggiungono un indice intero alla dinamica sul toro. | Usare il modello come esempio per confrontare osservabili della dinamica di base e osservabili del moto tra celle. | Buona riserva se chiedono un esempio esplicito. Non serve proiettare la mappa. |
-| Primo passaggio di passeggiate aleatorie | [M. Radice e G. Cristadoro](https://www.boa.unimib.it/handle/10281/605501) studiano tempo e posizione del primo superamento di una soglia. | Precisare quali dati servono per distinguere i due osservabili prima di tentare un confronto con il caso deterministico. | Collegamento più indiretto. Le ipotesi probabilistiche cambiano. Eviterei di presentarlo come applicazione del formalismo multisimplettico. |
-
-**Esempio per le domande.** Seguendo la posizione modulo una cella, un’orbita può tornare al punto di partenza nella cella di riferimento. Se la traiettoria sollevata termina due celle più avanti, il suo spostamento intero è $+2$. Per sapere *quando* ha superato una soglia lungo il percorso occorre distinguere il totale a fine ciclo dalla sequenza dei salti. È un esempio illustrativo. La rappresentazione mediante salti è già nel lavoro citato. La possibile interazione consiste nel confrontare, per una stessa riduzione, i dati necessari a osservabili diverse. Non si presume una struttura hamiltoniana per la mappa ridotta, né una nuova applicazione già dimostrata delle triple di vincoli.
+Per confrontare le tre piste e riprendere l’esempio dell’orbita chiusa, consulta [Trasporto tra celle](../ai-science/2026-Bicocca.md#trasporto-tra-celle). Le voci C01 e N12 riguardano il testo e le note della variante allora in esame.
 
 <a id="c01"></a>
 
@@ -72,7 +66,7 @@ when viewed in a single cell yet drift across the lattice.
 \end{itemize}
 ```
 
-[Anteprima locale della sola proposta C01](../../build/Bicocca-C01-review.png). La scheda resta leggibile anche senza i file di compilazione locali.
+Anteprima locale della proposta C01 in `build/Bicocca-C01-review.png`. La scheda resta leggibile anche senza i file di compilazione locali.
 
 - [x] Approvo
 - [ ] Mantieni la versione attuale
@@ -116,7 +110,7 @@ Il collegamento con Spera è già inserito. La seconda domanda passa direttament
   use the same constraint triple to reduce both?
 ```
 
-Nel [teorema 4.2 di Miti e Spera](https://iris.uniroma1.it/retrieve/03fd01a5-96fb-4d15-a4ea-38ed342ecc90/Miti_A-hydrodynamical-homotopy_2022.pdf#page=17) le 1-forme della costruzione sono conservate e in involuzione. Il [§5](https://iris.uniroma1.it/retrieve/03fd01a5-96fb-4d15-a4ea-38ed342ecc90/Miti_A-hydrodynamical-homotopy_2022.pdf#page=18) lascia spazio alla domanda sull’integrabilità. Il confronto con le [parentesi compatibili di Falqui e Lorenzoni](https://arxiv.org/abs/1106.1546) è una proposta distinta.
+Tieni separati il risultato con Spera e la domanda sulle due parentesi. La [scheda scientifica](../ai-science/2026-Bicocca.md#fasci-di-poisson) riporta i riferimenti al teorema 4.2, al §5 e al lavoro di Falqui e Lorenzoni.
 
 - [x] Approvo
 - [ ] Mantieni la versione attuale
@@ -527,7 +521,7 @@ Nel primo blocco compare “fibre rotation”, nell’ultimo “homotopy fibers�
 
 **Solo PDF extras · p. 9**
 
-Dopo la rimozione dell’esercizio dalla slide 12, “both routes” non ha più un antecedente visibile. Sostituire la prima frase nella sola riserva. La formula resta un controllo locale. Evitare di presentarlo come validazione numerica dell’intero schema.
+Dopo la rimozione dell’esercizio dalla slide 12, “both routes” non ha più un antecedente visibile. Sostituire la prima frase nella sola riserva. La formula resta un [controllo locale](../ai-science/2026-Bicocca.md#riduzione-e-discretizzazione). Evitare di presentarlo come validazione numerica dell’intero schema.
 
 ```latex
 For Klein--Gordon on a circle, compare restricting to even fields

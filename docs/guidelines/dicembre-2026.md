@@ -4,7 +4,7 @@
 
 ## Milano-Bicocca · 16 dicembre
 
-La convocazione prevede circa 15 minuti più domande su Webex e consente di condividere un file. **Presentazione approvata il 15 dicembre 2026**, con 12:40 di contenuto stimato. Vedi la [scaletta](../interview-structure.md). [Istruzioni della selezione](../selection-guidelines/2026-Bicocca-info.md)
+La convocazione prevede circa 15 minuti più domande su Webex e consente di condividere un file. **Presentazione approvata il 15 dicembre 2026**, con 12:40 di contenuto stimato. Vedi la [scaletta](2026-Bicocca.md) e le [interazioni scientifiche](../ai-science/2026-Bicocca.md). [Istruzioni della selezione](../selection-guidelines/2026-Bicocca-info.md)
 
 ### Variante precedente per ripassare le slide di riserva
 
@@ -14,19 +14,11 @@ La convocazione prevede circa 15 minuti più domande su Webex e consente di cond
 | 1:15-3:30 | Passare dall'analogia al problema. Quando si identificano stati per simmetria, quali operazioni sulle osservabili rimangono ben definite? | In un modello con vincolo $p_2=0$, $q_1$ è costante lungo $q_2$, mentre $q_2$ dipende dal rappresentante. |
 | 3:30-7:30 | Un solo risultato con Leonid Ryvkin. Per un'algebra di Gerstenhaber e un modulo BV con vincoli e un cociclo ammissibile, le osservabili formano un'algebra $L_\infty$ con vincoli. | Le operazioni superiori passano al quoziente algebrico. L'esempio dei link motiva l'attenzione alle operazioni superiori, senza identificare il triplo di Milnor con una di queste parentesi. [Teorema C, lemma 4.5](https://arxiv.org/pdf/2506.00234#page=4) |
 | 7:30-11:30 | Idea della prova. Sostituire un ingresso ammissibile con un altro della stessa classe. Per multilinearità, la differenza contiene un ingresso nullo nel quoziente. La compatibilità con i vincoli la rende nulla. | Il lavoro è dimostrare questa compatibilità per le operazioni costruite per contrazione. Precisare a voce il contributo individuale effettivo, da confermare con l'autore. |
-| 11:30-13:30 | Illustrare il test qui sotto. | Quale quantità misurare e come interpretare un esito negativo. |
-
-### Test proposto, ancora da eseguire
-
-Per Klein–Gordon su un cerchio di lunghezza $2L$, restringersi ai campi pari per riflessione. È una riduzione per simmetria al settore invariante. Non c'è un gauge da eliminare. Sul semicerchio $[0,L]$ i campi lisci pari e periodici soddisfano condizioni di Neumann ai due estremi.
-
-- **Prima ridurre.** Discretizzare sul semicerchio imponendo Neumann mediante punti fantasma speculari.
-- **Prima discretizzare.** Usare differenze centrate sulla griglia periodica di $2N$ punti e restringere ai vettori pari.
-- **Confronto.** Indicare con $R$ la restrizione e con $A_h$ l'operatore spaziale. Calcolare $\|R A_h^{per}u-A_h^{Neu}Ru\|_\infty$ per dati pari. Al primo nodo entrambe le seconde differenze devono dare $2(u_1-u_0)/h^2$. Verificare anche l'altro estremo. Uno scarto superiore all'arrotondamento suggerisce di controllare lo stencil al bordo. Per confrontare le forme simplettiche occorre anche pesare i nodi estremi e tener conto del fattore due dovuto alla riflessione.
+| 11:30-13:30 | Illustrare il [test di Klein–Gordon](../ai-science/2026-Bicocca.md#riduzione-e-discretizzazione). | Quale quantità misurare e come interpretare un esito negativo. |
 
 ## Napoli Federico II · 17 dicembre
 
-Il bando verifica l'inglese. Non fissa la durata dell'esposizione né richiede slide. Preparare risposte autonome, utilizzabili nell'ordine delle domande. [Istruzioni della selezione](../selection-guidelines/2026-Napoli-info.md) · [Dossier, fonti e quattro risposte](napoli-palatini.md)
+Il bando verifica l'inglese. Non fissa la durata dell'esposizione né richiede slide. Preparare risposte autonome, utilizzabili nell'ordine delle domande. [Istruzioni della selezione](../selection-guidelines/2026-Napoli-info.md) · [Scaletta e quattro risposte](2026-Napoli.md#quattro-domande-di-prova) · [Dossier e fonti](../ai-science/2026-Napoli.md)
 
 ### Opening in English · about 90 seconds
 

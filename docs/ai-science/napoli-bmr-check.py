@@ -1,7 +1,7 @@
 """Napoli, esempio puntuale BMR per Palatini (Python 3, sola libreria standard).
 
 Verifica di componenti per il dossier, 16 dicembre 2026. Codex, su richiesta
-di Antonio Miti. Le formule e le ipotesi sono in napoli-palatini.md, punto 6.
+di Antonio Miti. Le formule e le ipotesi sono in 2026-Napoli.md, punto 6.
 Firma (-,+,+,+), grafico di Legendre esteso. Confronto tra il riferimento
 normalizzato e una tetrade non diagonale con connessione non nulla.
 Il calcolo non riguarda i dati già ristretti a un'ipersuperficie.
