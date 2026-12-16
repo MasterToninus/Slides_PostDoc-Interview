@@ -25,19 +25,19 @@ La tabella determina l'ordine della [base generica](../2026-15mins-interview.tex
 
 ## Varianti e anteprima
 
-Le prime quattro sezioni sono comuni. La quinta si adatta alla sede. Nella base generica, modifica `\date`, `\interviewlocation` e, se necessario, `\HostName`, `\HostContactA` e `\HostContactB`. Lasciando vuoti gli ultimi tre campi, la versione generica non indica interlocutori. Personalizza i due blocchi e le note di `\TalkFit` in base alle ricerche della sede.
+La base e Bicocca condividono le prime quattro sezioni. Napoli omette il profilo, lascia i dati di Cauchy in appendice e dedica due slide a Palatini nella quarta sezione. Nella base generica, modifica `\date`, `\interviewlocation` e, se necessario, `\HostName`, `\HostContactA` e `\HostContactB`. Lasciando vuoti gli ultimi tre campi, la versione generica non indica interlocutori. Personalizza i due blocchi e le note di `\TalkFit` in base alle ricerche della sede.
 
 | Versione | Divisori numerati | Risultati | Sede | Appendix | Disclosure |
 | --- | --- | --- | --- | --- | --- |
 | Generica e Bicocca, 48 pagine | 2, 4, 8, 12, 16 | 9-11 | 17 | 18, sintesi a p. 19, sette frame del Corpus con overlay 20-47 | 48 |
-| Napoli, 22 pagine | 2, 4, 9, 14, 18 | 10-13 | 19-20 | 21 | 22 |
+| Napoli, 48 pagine | 2, 6, 10, 14 | 7–9 | 15–16 | 17, sintesi a p. 18, otto frame del Corpus con overlay 19–47 | 48 |
 
 Per Bicocca, i 5:15 della sezione 3 sono distribuiti su tre slide. La slide 6 (2:00) confronta riduzione geometrica e triple di vincoli, la 7 (1:45) parte dalla prequantizzazione per motivare i due risultati sugli algebroidi di Courant superiori e la 8 (1:30) presenta i nodi come filamenti vorticosi. La [scheda di Bicocca](selection-guidelines/2026-Bicocca-info.md) riporta la corrispondenza fra numeri del Corpus e pagine dell'appendice. La base generica conserva una sola pagina per la sede.
 
 - **[Milano-Bicocca](selection-guidelines/2026-Bicocca-info.md)**. Presentazione approvata. Nella slide 12 compaiono Falqui e Lorenzoni per la geometria di Poisson e Ricca per la fluidodinamica topologica. Cristadoro resta nelle note orali.
-- **[Napoli Federico II](selection-guidelines/2026-Napoli.md)**. Palatini, esercitazione su Stokes e calcolo di bordo per Maxwell. In riserva il confronto fra Peierls e dati di Cauchy per Klein-Gordon. Per un colloquio senza presentazione usare le pp. 11-12 e 19-20 come traccia orale.
+- **[Napoli Federico II](selection-guidelines/2026-Napoli-info.md)**. La slide 11 presenta le parole chiave del progetto e la 12 confronta Palatini con la mappa momento di Blohmann. Le pp. 4–7 della riserva sviluppano il [collegamento con la riduzione delle osservabili](guidelines/napoli-zampini-blohmann.md). Per un colloquio senza presentazione usare le pp. 7 e 15–16 come traccia orale. Il diagramma GIMMSY (Corpus 28) è a p. 47. Maxwell e Stokes sono a p. 3 della riserva.
 
-Per riordinare una delle due presentazioni, sposta il blocco da `\begin{frame}` a `\end{frame}` insieme al commento sulla fonte. Le note sono già nel frame. Per spostare una sezione, includi `\section{...}` e i frame che la seguono. Dopo `\else % Q&A slides only` trovi le slide di riserva, nove per Bicocca e quattro per Napoli.
+Per riordinare una delle due presentazioni, sposta il blocco da `\begin{frame}` a `\end{frame}` insieme al commento sulla fonte. Le note sono già nel frame. Per spostare una sezione, includi `\section{...}` e i frame che la seguono. Dopo `\else % Q&A slides only` trovi le slide di riserva, nove per Bicocca e sedici per Napoli.
 
 Per compilare dalla root in PowerShell, scegli la sede e ripeti i comandi se LaTeX chiede un secondo passaggio.
 

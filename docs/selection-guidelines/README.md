@@ -9,6 +9,6 @@ Use the record to recover the call, host group, interview requirements and prepa
 | Interview (CET) | Selection |
 | --- | --- |
 | 16 December 2026, 09:00 | [Milano-Bicocca, 2026-IPD-071/01](2026-Bicocca-info.md) |
-| 17 December 2026, 09:30 | [Napoli Federico II, IPD-07-2026-DMA](2026-Napoli.md) |
+| 17 December 2026, 09:30 | [Napoli Federico II, IPD-07-2026-DMA](2026-Napoli-info.md) |
 
 [Commissioni dei colloqui di dicembre 2026](commissioni-colloqui-dicembre-2026.md) · [Guida e prove per i colloqui](../guidelines/README.md)

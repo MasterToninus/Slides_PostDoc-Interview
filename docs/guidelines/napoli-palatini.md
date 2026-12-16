@@ -2,7 +2,7 @@
 
 *Hamiltonian analysis of the Einstein’s equations in General Relativity* · 17 dicembre 2026
 
-[Convocazione](../selection-guidelines/2026-Napoli.md) · [Apertura in inglese](dicembre-2026.md) · [Commissione](../selection-guidelines/commissioni-colloqui-dicembre-2026.md)
+[Zampini, Blohmann e riduzione delle osservabili](napoli-zampini-blohmann.md) · [Convocazione](../selection-guidelines/2026-Napoli-info.md) · [Apertura in inglese](dicembre-2026.md) · [Commissione](../selection-guidelines/commissioni-colloqui-dicembre-2026.md)
 
 ## A. Sintesi di una pagina
 

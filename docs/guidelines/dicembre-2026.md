@@ -26,7 +26,7 @@ Per Klein–Gordon su un cerchio di lunghezza $2L$, restringersi ai campi pari p
 
 ## Napoli Federico II · 17 dicembre
 
-Il bando verifica l'inglese. Non fissa la durata dell'esposizione né richiede slide. Preparare risposte autonome, utilizzabili nell'ordine delle domande. [Istruzioni della selezione](../selection-guidelines/2026-Napoli.md) · [Dossier, fonti e quattro risposte](napoli-palatini.md)
+Il bando verifica l'inglese. Non fissa la durata dell'esposizione né richiede slide. Preparare risposte autonome, utilizzabili nell'ordine delle domande. [Istruzioni della selezione](../selection-guidelines/2026-Napoli-info.md) · [Dossier, fonti e quattro risposte](napoli-palatini.md)
 
 ### Opening in English · about 90 seconds
 

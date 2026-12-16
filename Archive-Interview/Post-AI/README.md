@@ -1,8 +1,8 @@
 # AI-assisted interview talks
 
-[2026 Napoli Federico II](2026-Napoli-interview.tex) · [Call and oral preparation](../../docs/selection-guidelines/2026-Napoli.md). Optional review draft for 17 December.
+[2026 Napoli Federico II](2026-Napoli-interview.tex) · [Call and oral preparation](../../docs/selection-guidelines/2026-Napoli-info.md). Optional review draft for 17 December.
 
-The two December talks share a [five-part outline](../../docs/interview-structure.md). Each archived source has its own running order.
+The [outline](../../docs/interview-structure.md) lists five sections for Bicocca and four for Napoli. Each archived source has its own running order.
 
 [2026 Milano-Bicocca](2026-Bicocca-interview.tex) · [Timing and comparison with 2025](../../docs/selection-guidelines/2026-Bicocca-info.md). Approved on 15 December for the interview on 16 December. This talk is the basis for the [15-minute template](../../2026-15mins-interview.tex).
 
